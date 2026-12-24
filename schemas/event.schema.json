@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific Evolution Event",
+  "type": "object",
+  "required": ["id", "type", "at", "parents", "payload"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^E[0-9]{6}$"},
+    "type": {
+      "enum": [
+        "GENESIS",
+        "ROOT_DEFINED",
+        "GAP_OPENED",
+        "STEP_PROPOSED",
+        "STEP_ADJUDICATED",
+        "LICENSE_GRANTED",
+        "CONSTRAINT_RELAXED",
+        "TRANSITION_APPLIED",
+        "CAPABILITY_WRITTEN"
+      ]
+    },
+    "at": {"type": "string", "format": "date-time"},
+    "parents": {"type": "array", "items": {"type": "string"}},
+    "payload": {"type": "object"}
+  }
+}

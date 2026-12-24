@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "root": {
+    "status": "UNRESOLVED",
+    "question": null,
+    "boundary": null
+  },
+  "mainline": null,
+  "active_step": null,
+  "steps": [],
+  "gaps": [
+    {
+      "id": "ROOT_QUESTION_UNRESOLVED",
+      "statement": "Root question and boundary are not yet defined.",
+      "scope": "ROOT",
+      "status": "OPEN",
+      "opened_by": "E000000"
+    }
+  ],
+  "constraints": [],
+  "capabilities": [],
+  "branches": [],
+  "licenses": [],
+  "negative_results": [],
+  "archived_mainlines": [],
+  "last_event_id": "E000000"
+}

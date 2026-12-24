@@ -1,0 +1,8 @@
+[submodule "qlib"]
+	path = qlib
+	url = https://github.com/www51cy/qlib.git
+	branch = main
+[submodule "nautilus_trader"]
+	path = nautilus_trader
+	url = https://github.com/www51cy/nautilus_trader.git
+	branch = develop
