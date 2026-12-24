@@ -1,35 +1,38 @@
 # Scientific Evolution
 
-> **对象契约**：类型=科学推演主仓库；初衷=从空白开始，建设一个能够自主、持续实现科学演化的系统；职责=维护科研发生史、事件账本、判据、约束、许可和证据边界；边界=不承载第三方实现、不承载子项目实验细节、不预装结论；维护/验收见 [GOVERNANCE.md](GOVERNANCE.md)。
+> **对象契约**：类型=项目入口说明；初衷=说明项目当前起点与阅读顺序；职责=指向当前活跃文档与目录；边界=不替代文书本身，不记录科学结论或运行状态。
 
-本仓库只保存科学推演本身。两个第三方实现和首个验收试验床作为 Git submodule 存在：
+## 元目标
 
-- [qlib](qlib/)：`https://github.com/www51cy/qlib.git`
-- [nautilus_trader](nautilus_trader/)：`https://github.com/www51cy/nautilus_trader.git`
-- [scientific_evolution_pilot](scientific_evolution_pilot/)：`https://github.com/www51cy/scientific-evolution-pilot.git`
+见 [CHARTER.md](CHARTER.md)：
 
-子项目的实验协议、代码、数据、回测和原始证据留在各自仓库；主仓库只通过固定 commit、证据引用和事件记录消费它们。
-
-## 阅读顺序
-
-1. [CHARTER.md](CHARTER.md)：项目元目标、机器根问题与边界。
-2. [AGENTS.md](AGENTS.md)：执行约束与禁止事项。
-3. [GOVERNANCE.md](GOVERNANCE.md)：状态、判据、约束、许可、禁令、纪律和校验规则。
-4. [CURRENT.md](CURRENT.md)：当前状态的派生视图。
-5. [PROJECT_MAP.md](PROJECT_MAP.md)：推演关系的派生视图。
-6. [history/PROVENANCE.md](history/PROVENANCE.md)：从元目标重建的节点发生史。
-7. [templates/NODE.md](templates/NODE.md)：九问节点契约。
-8. [ledger/events.jsonl](ledger/events.jsonl)：唯一不可变历史账本。
+> 从空白开始，建设一个能够自主、持续实现科学演化的系统。
 
 ## 当前阶段
 
-[D002](decisions/D002-provenance-audit.md) 已按九问重建 `N0–N4`，将项目元目标明确为“从空白开始，建设一个能够自主、持续实现科学演化的系统”，并采用九问节点契约。[D003](decisions/D003-evidence-and-hierarchy-review.md) 二次复核后确认：D002 方向有效但整体为有限通过（`PARTIAL`），并修正 N2/N3/N4 的证据边界、保持 `G004` 方案开放；D002/D003 仍待外部独立复核。现行机器 `ROOT` 仍由 [D001](decisions/D001-root-adjudication.md) 固定为机制验收问题，其与元目标的层级方案登记为 `G004`，不预设替换或迁移，未修改旧事件。
+旧阶段在“科学演化”尚未定义之前形成的治理、账本、状态、裁定与校验结构已从活跃目录删除，仅保留元目标、顶层目录与子项目结构。
 
-主线 `M001` 已初始化。PR001 受控验收步骤 `S001` 已执行并裁定为 `REFUTED`（仅限 PR001 合成基准）：随机干预差值 0.075878，95% CI [-0.158995, 0.310750]，证据绑定 `scientific_evolution_pilot@52cd4c1`；本地验证器复算、SHA256 校验与确定性重生成通过，工程复核为 `PARTIAL`（尚无 CI 或外部独立审计），阴性记录 `N001` 已留存。`G002` 保留为试验床局部缺口，不作为项目下一主线；`G001`、`G003`、`G004`、`G005` 仍未关闭。尚无机器能力、关系权重或真实领域科学结论。
+当前节点是 **N001：定义科学演化**。其[预注册](nodes/N001-define-scientific-evolution/PREREGISTRATION.md)与[定义草案](DEFINITION.md)已形成，[结果裁定](nodes/N001-define-scientific-evolution/RESULT.md)为工程/治理 `PARTIAL`（尚缺独立复核与固定提交）。项目尚未被证明具备科学演化能力。
 
-校验命令：
+## 目录与待建文档
 
-```bash
-python3 -B tools/check_state.py
-python3 -B -m unittest tools.test_check_state -v
+```text
+CHARTER.md         项目元目标与修订原则
+README.md          本入口说明
+templates/NODE.md  九问节点骨架
+nodes/             各节点预注册与结果记录
+qlib/              子项目（固定 commit；职责待 N003 结构节点裁定）
+nautilus_trader/   子项目（固定 commit；职责待 N003 结构节点裁定）
+scientific_evolution_pilot/  子项目（固定 commit；职责待 N003 结构节点裁定）
 ```
+
+后续产物按因果顺序生成，不提前建设：
+
+1. `DEFINITION.md`：由 N001 产出，定义科学演化及其边界与判据；
+2. `GOVERNANCE.md`：由 N002 从定义推出；
+3. `STRUCTURE.md`：由 N003 推出顶层目录与子项目的职责；
+4. 首个由真实问题驱动的研究节点。
+
+## 阅读顺序
+
+`CHARTER.md` → 当前节点的 `PREREGISTRATION.md` → 当前已生效的定义/治理/结构文档（若有）→ 当前节点结果与证据。
