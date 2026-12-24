@@ -9,11 +9,11 @@ ROOT (DEFINED)
   outgoing:   none
 
 Active mainline: M001
-Steps: 0
+Steps: 1 (S001 PROPOSED)
 Branches: 0
 Nodes: 0
 Edges: 0
 Gaps:  G001 (OPEN)
 ```
 
-本视图不预装节点、边、关系权重或语义映射。根问题与主线来自已追加事件；步骤节点只能由后续合法实验与裁定产生。
+本视图不预装节点、边、关系权重或语义映射。`S001` 仅记录预注册，尚无证据和裁定；只有实际运行与独立复算后才能形成结论节点。

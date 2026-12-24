@@ -2,10 +2,11 @@
 
 > **对象契约**：类型=科学推演主仓库；初衷=让认识从唯一根问题出发，经判据、干预、反事实、约束和许可合法演化；职责=维护推演状态、事件账本、许可、禁令与纪律；边界=不承载第三方实现、不承载子项目实验细节、不预装结论；维护/验收见 [GOVERNANCE.md](GOVERNANCE.md)。
 
-本仓库只保存科学推演本身。两个第三方实现作为 Git submodule 存在：
+本仓库只保存科学推演本身。两个第三方实现和首个验收试验床作为 Git submodule 存在：
 
 - [qlib](qlib/)：`https://github.com/www51cy/qlib.git`
 - [nautilus_trader](nautilus_trader/)：`https://github.com/www51cy/nautilus_trader.git`
+- [scientific_evolution_pilot](scientific_evolution_pilot/)：`https://github.com/www51cy/scientific-evolution-pilot.git`
 
 子项目的实验协议、代码、数据、回测和原始证据留在各自仓库；主仓库只通过固定 commit、证据引用和事件记录消费它们。
 
@@ -20,7 +21,7 @@
 
 ## 当前阶段
 
-根问题已按 [D001](decisions/D001-root-adjudication.md) 固定，主线 `M001` 已初始化。当前唯一未决缺口为 `G001`：尚无真实运行证据证明该闭环能产生可独立复核、可反驳并驱动后继步骤的认识增量。尚无步骤、能力、关系权重或研究结论。
+根问题已按 [D001](decisions/D001-root-adjudication.md) 固定，主线 `M001` 已初始化。当前唯一未决缺口为 `G001`，已围绕它预注册步骤 `S001`：在固定子项目提交 `2dce311` 上运行 PR001 受控验收实验。步骤等待执行与裁定；尚无能力、关系权重或研究结论。
 
 校验命令：
 

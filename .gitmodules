@@ -6,3 +6,7 @@
 	path = nautilus_trader
 	url = https://github.com/www51cy/nautilus_trader.git
 	branch = develop
+[submodule "scientific_evolution_pilot"]
+	path = scientific_evolution_pilot
+	url = https://github.com/www51cy/scientific-evolution-pilot.git
+	branch = main

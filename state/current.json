@@ -10,8 +10,36 @@
     "parent": "ROOT",
     "status": "ACTIVE"
   },
-  "active_step": null,
-  "steps": [],
+  "active_step": "S001",
+  "steps": [
+    {
+      "id": "S001",
+      "parent": "M001",
+      "pressure": "G001",
+      "question": "在存在混杂的受控数据中，随机干预 X 后 Y 的平均处理效应是否至少为 0.5？",
+      "intervention": "在 scientific_evolution_pilot@2dce311a1473b5995faa6d64479877435f6ec92f 的 PR001 随机干预臂中由外部随机分配 X（N=400），观测臂（N=200）作为混杂对照；生成与裁定规则固定在 preregistrations/PR001.md。",
+      "counterfactual": "若 X 的因果效应低于 0.5，随机干预后的组间差值 95% 置信区间上界应低于 0.5，即使观测臂因混杂出现较大相关。",
+      "predicted_outcomes": [
+        "随机干预臂 95% 置信区间下界不低于 0.5",
+        "随机干预臂 95% 置信区间上界低于 0.5，而观测臂仍显示较大相关"
+      ],
+      "decision_rule": "按 PR001 预注册规则：balance_gap > 0.15 则 BLOCKED；ci_low >= 0.5 则 SUPPORTED；ci_high < 0.5 则 REFUTED；否则 INCONCLUSIVE。",
+      "budget": {
+        "runs": 1,
+        "observational": 200,
+        "randomized": 400,
+        "network": false
+      },
+      "status": "PROPOSED",
+      "verdict": null,
+      "evidence_refs": [],
+      "consumed_by": [],
+      "capability_candidates": [],
+      "constraint_delta": [],
+      "negative_id": null,
+      "proposed_by": "E000004"
+    }
+  ],
   "gaps": [
     {
       "id": "ROOT_QUESTION_UNRESOLVED",
@@ -35,5 +63,5 @@
   "licenses": [],
   "negative_results": [],
   "archived_mainlines": [],
-  "last_event_id": "E000003"
+  "last_event_id": "E000004"
 }
