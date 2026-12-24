@@ -2,7 +2,7 @@
 
 > **对象契约**：类型=结构职责说明；初衷=明确顶层仓库与子项目的职责、证据衔接与变更条件；职责=说明什么工作放哪一层、证据如何固定与引用；边界=不裁定具体研究领域问题，不预判子项目间关系或价值，不把结构视为科学演化证据。
 >
-> **状态**：N003 修订稿（回应独立复核意见）；来源见 [nodes/N003-structure/PREREGISTRATION.md](nodes/N003-structure/PREREGISTRATION.md)。
+> **状态**：N003 产物（工程/治理 `PASS`；独立上下文 AI 复核，非外部人类审计）；来源见 [nodes/N003-structure/PREREGISTRATION.md](nodes/N003-structure/PREREGISTRATION.md)。
 
 ## 1. 结构原则
 
