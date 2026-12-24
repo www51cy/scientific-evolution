@@ -12,7 +12,7 @@
 
 旧阶段在“科学演化”尚未定义之前形成的治理、账本、状态、裁定与校验结构已从活跃目录删除，仅保留元目标、顶层目录与子项目结构。
 
-当前节点是 **N001：定义科学演化**。其[预注册](nodes/N001-define-scientific-evolution/PREREGISTRATION.md)与[定义草案](DEFINITION.md)已形成，[结果裁定](nodes/N001-define-scientific-evolution/RESULT.md)为工程/治理 `PARTIAL`（尚缺独立复核与固定提交）。项目尚未被证明具备科学演化能力。
+当前节点是 **N001：定义科学演化**。其[预注册](nodes/N001-define-scientific-evolution/PREREGISTRATION.md)、[定义](DEFINITION.md)、[固定案例集](nodes/N001-define-scientific-evolution/CASES.md)与[复核记录](nodes/N001-define-scientific-evolution/REVIEW.md)已完成，[结果裁定](nodes/N001-define-scientific-evolution/RESULT.md)为工程/治理 `PASS`（独立上下文 AI 复核，非外部人类审计）。项目尚未被证明具备科学演化能力。
 
 ## 目录与待建文档
 
