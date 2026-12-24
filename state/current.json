@@ -10,7 +10,7 @@
     "parent": "ROOT",
     "status": "ACTIVE"
   },
-  "active_step": "S001",
+  "active_step": null,
   "steps": [
     {
       "id": "S001",
@@ -30,14 +30,23 @@
         "randomized": 400,
         "network": false
       },
-      "status": "PROPOSED",
-      "verdict": null,
-      "evidence_refs": [],
-      "consumed_by": [],
+      "status": "ADJUDICATED",
+      "verdict": "REFUTED",
+      "evidence_refs": [
+        "scientific_evolution_pilot@2dce311a1473b5995faa6d64479877435f6ec92f:preregistrations/PR001.md",
+        "scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/result.json",
+        "scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/SHA256SUMS",
+        "scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/observational.csv",
+        "scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/randomized.csv"
+      ],
+      "consumed_by": [
+        "G002"
+      ],
       "capability_candidates": [],
       "constraint_delta": [],
-      "negative_id": null,
-      "proposed_by": "E000004"
+      "negative_id": "N001",
+      "proposed_by": "E000004",
+      "adjudicated_by": "E000005"
     }
   ],
   "gaps": [
@@ -55,13 +64,29 @@
       "scope": "M001",
       "status": "OPEN",
       "opened_by": "E000003"
+    },
+    {
+      "id": "G002",
+      "statement": "在 N001 表明 X 的随机干预效应未达到 0.5 后，观测臂中 1.086782 的相关由什么混杂结构产生，以及下一步应检验哪个可干预因素对 Y 的效应？",
+      "scope": "M001",
+      "status": "OPEN",
+      "opened_by": "E000006"
     }
   ],
   "constraints": [],
   "capabilities": [],
   "branches": [],
   "licenses": [],
-  "negative_results": [],
+  "negative_results": [
+    {
+      "id": "N001",
+      "step_id": "S001",
+      "scope": "PR001 controlled acceptance benchmark; H1: randomized average treatment effect >= 0.5",
+      "conditions": "seed=20261224; observational N=200; randomized N=400; confounder effect 1.5; true beta 0.0; 95% Welch CI using z=1.96; balance_gap=0.013463",
+      "result": "Randomized difference=0.075878; 95% CI [-0.158995, 0.310750]; upper bound 0.310750 < 0.5, so H1 is REFUTED. Observational difference=1.086782 does not establish a causal effect of X.",
+      "recorded_by": "E000005"
+    }
+  ],
   "archived_mainlines": [],
-  "last_event_id": "E000004"
+  "last_event_id": "E000006"
 }

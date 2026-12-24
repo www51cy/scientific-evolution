@@ -9,11 +9,12 @@ ROOT (DEFINED)
   outgoing:   none
 
 Active mainline: M001
-Steps: 1 (S001 PROPOSED)
+Steps: 1 (S001 REFUTED)
 Branches: 0
-Nodes: 0
+Nodes: 1
 Edges: 0
-Gaps:  G001 (OPEN)
+Gaps:  G001 (OPEN), G002 (OPEN)
+Negative: N001
 ```
 
-本视图不预装节点、边、关系权重或语义映射。`S001` 仅记录预注册，尚无证据和裁定；只有实际运行与独立复算后才能形成结论节点。
+本视图不预装节点、边、关系权重或语义映射。`S001` 由预注册、随机干预、原始证据与独立复算形成一个受控验收节点；其结论为阴性，并产生 `G002`，不构成真实领域的科学结论。
