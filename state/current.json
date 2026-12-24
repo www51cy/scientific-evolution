@@ -71,6 +71,20 @@
       "scope": "M001",
       "status": "OPEN",
       "opened_by": "E000006"
+    },
+    {
+      "id": "G003",
+      "statement": "从初始元目标到目录结构、qlib/nautilus_trader、scientific_evolution_pilot 与 PR001 的形成链缺少逐节点证据；部分历史节点没有运行前验收标准，无法判断其能力增量。",
+      "scope": "PROJECT",
+      "status": "OPEN",
+      "opened_by": "E000007"
+    },
+    {
+      "id": "G004",
+      "statement": "现行机器 ROOT 已由 E000001 一次性固定为机制验收问题；项目元目标与 ROOT/研究根问题之间的层级关系尚未对齐，且治理没有提供保留原事件历史的 ROOT/层级修订机制。",
+      "scope": "ROOT",
+      "status": "OPEN",
+      "opened_by": "E000008"
     }
   ],
   "constraints": [],
@@ -88,5 +102,5 @@
     }
   ],
   "archived_mainlines": [],
-  "last_event_id": "E000006"
+  "last_event_id": "E000008"
 }
