@@ -1,11 +1,15 @@
 {
   "schema_version": 1,
   "root": {
-    "status": "UNRESOLVED",
-    "question": null,
-    "boundary": null
+    "status": "DEFINED",
+    "question": "在固定代码版本、预算和可核验证据条件下，预注册的判据—干预—反事实闭环能否使主仓库产生可独立复核、可反驳且能驱动后继步骤的认识增量，而不只是合法的状态记录？",
+    "boundary": "仅限科学演化主仓库的治理闭环及其与固定子项目提交的单步证据衔接；不预设研究领域结论、注意力/关系权重、语义映射或目标关系表；首个验证周期限一个可复现的最小步骤，不授权批量实验或机器能力写入。"
   },
-  "mainline": null,
+  "mainline": {
+    "id": "M001",
+    "parent": "ROOT",
+    "status": "ACTIVE"
+  },
   "active_step": null,
   "steps": [],
   "gaps": [
@@ -13,8 +17,16 @@
       "id": "ROOT_QUESTION_UNRESOLVED",
       "statement": "Root question and boundary are not yet defined.",
       "scope": "ROOT",
+      "status": "CLOSED",
+      "opened_by": "E000000",
+      "closed_by": "E000001"
+    },
+    {
+      "id": "G001",
+      "statement": "尚无可运行证据表明预注册闭环能产生可独立复核、可反驳并驱动后继步骤的认识增量，而非仅通过状态校验。",
+      "scope": "M001",
       "status": "OPEN",
-      "opened_by": "E000000"
+      "opened_by": "E000003"
     }
   ],
   "constraints": [],
@@ -23,5 +35,5 @@
   "licenses": [],
   "negative_results": [],
   "archived_mainlines": [],
-  "last_event_id": "E000000"
+  "last_event_id": "E000003"
 }

@@ -1,1 +1,4 @@
 {"id":"E000000","type":"GENESIS","at":"2026-12-24T09:19:24Z","parents":[],"payload":{"initial_root_status":"UNRESOLVED"}}
+{"id":"E000001","type":"ROOT_DEFINED","at":"2026-12-24T12:28:04Z","parents":["E000000"],"payload":{"question":"在固定代码版本、预算和可核验证据条件下，预注册的判据—干预—反事实闭环能否使主仓库产生可独立复核、可反驳且能驱动后继步骤的认识增量，而不只是合法的状态记录？","boundary":"仅限科学演化主仓库的治理闭环及其与固定子项目提交的单步证据衔接；不预设研究领域结论、注意力/关系权重、语义映射或目标关系表；首个验证周期限一个可复现的最小步骤，不授权批量实验或机器能力写入。"}}
+{"id":"E000002","type":"TRANSITION_APPLIED","at":"2026-12-24T12:28:17Z","parents":["E000001"],"payload":{"transition_id":"T001","transition_type":"INITIALIZE_MAINLINE","from":"ROOT","to":"M001","reason":"科研经理裁决 D001：以根问题初始化唯一主线，先验证闭环而非扩展治理字段"}}
+{"id":"E000003","type":"GAP_OPENED","at":"2026-12-24T12:28:31Z","parents":["E000002"],"payload":{"gap_id":"G001","statement":"尚无可运行证据表明预注册闭环能产生可独立复核、可反驳并驱动后继步骤的认识增量，而非仅通过状态校验。","scope":"M001"}}
