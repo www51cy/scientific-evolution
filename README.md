@@ -30,8 +30,8 @@ scientific_evolution_pilot/  子项目（固定 commit；职责待 N003 结构�
 
 1. `DEFINITION.md`：已由 N001 产出（工程/治理 `PASS`，独立上下文 AI 复核）；
 2. `GOVERNANCE.md`：已由 N002 推出（工程/治理 `PASS`，独立上下文 AI 复核）；
-3. `STRUCTURE.md`：待 N003 推出顶层目录与子项目的职责；
-4. 首个由真实问题驱动的研究节点。
+3. `STRUCTURE.md`：已由 N003 推出（工程/治理 `PASS`，独立上下文 AI 复核）；
+4. 首个由真实问题驱动的研究或建设节点（尚未预注册）。
 
 ## 阅读顺序
 
