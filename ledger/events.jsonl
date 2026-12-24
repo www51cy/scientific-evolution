@@ -7,3 +7,4 @@
 {"id":"E000006","type":"GAP_OPENED","at":"2026-12-24T13:01:16Z","parents":["E000005"],"payload":{"gap_id":"G002","statement":"在 N001 表明 X 的随机干预效应未达到 0.5 后，观测臂中 1.086782 的相关由什么混杂结构产生，以及下一步应检验哪个可干预因素对 Y 的效应？","scope":"M001"}}
 {"id":"E000007","type":"GAP_OPENED","at":"2026-12-24T13:33:22Z","parents":["E000006"],"payload":{"gap_id":"G003","statement":"从初始元目标到目录结构、qlib/nautilus_trader、scientific_evolution_pilot 与 PR001 的形成链缺少逐节点证据；部分历史节点没有运行前验收标准，无法判断其能力增量。","scope":"PROJECT"}}
 {"id":"E000008","type":"GAP_OPENED","at":"2026-12-24T13:33:38Z","parents":["E000007"],"payload":{"gap_id":"G004","statement":"现行机器 ROOT 已由 E000001 一次性固定为机制验收问题；项目元目标与 ROOT/研究根问题之间的层级关系尚未对齐，且治理没有提供保留原事件历史的 ROOT/层级修订机制。","scope":"ROOT"}}
+{"id":"E000009","type":"GAP_OPENED","at":"2026-12-24T14:27:52Z","parents":["E000008"],"payload":{"gap_id":"G005","statement":"PR001 已通过本地验证器复算、SHA256 校验与确定性重生成，但仍缺少直接覆盖 verify_evidence 的自动化测试、CI/持久运行日志和外部独立复核；N3 工程验收不能视为完整独立验证。","scope":"M001"}}

@@ -85,6 +85,13 @@
       "scope": "ROOT",
       "status": "OPEN",
       "opened_by": "E000008"
+    },
+    {
+      "id": "G005",
+      "statement": "PR001 已通过本地验证器复算、SHA256 校验与确定性重生成，但仍缺少直接覆盖 verify_evidence 的自动化测试、CI/持久运行日志和外部独立复核；N3 工程验收不能视为完整独立验证。",
+      "scope": "M001",
+      "status": "OPEN",
+      "opened_by": "E000009"
     }
   ],
   "constraints": [],
@@ -102,5 +109,5 @@
     }
   ],
   "archived_mainlines": [],
-  "last_event_id": "E000008"
+  "last_event_id": "E000009"
 }
