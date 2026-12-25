@@ -118,4 +118,6 @@ python3 -B -m unittest tools.test_check_docs -v
 
 ## 阅读顺序
 
-`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前节点记录。跨窗口接力另读 `handoffs/README.md` 与指定任务文件。
+`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前节点记录。
+
+跨窗口接力时，另读 `handoffs/README.md` 与指定任务文件。
