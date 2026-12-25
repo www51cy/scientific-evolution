@@ -5,27 +5,37 @@
 ## 5. 实施
 
 - 预注册：`e52ba3795002e626685502dfeced5fec55072a3f`
-- 产物（待复核绑定）：
-  - `HANDOFF.md`、`AGENTS.md`、`GOVERNANCE.md`：补充角色由委方/科研经理指派；未指定默认只读恢复并确认，不得写入；
-  - 新增 `tools/check_docs.py`、`tools/__init__.py`、`tools/test_check_docs.py`：检查相对链接、commit+path+SHA-256、节点目录完整性、README/CURRENT 节点状态与 RESULT 一致性及过期占位词；
-  - `README.md`：补充检查命令与 tools 目录说明，纳入 N013 状态；
-  - `CURRENT.md`：纳入 N013 状态。
+- 产物：`4dfa58d882a6b5b20b026018444d2f950036a4c2`
+  - `HANDOFF.md#sha256:9022082f59209dc4cd3ef4e66676fec97f50612c2373b57ec75c2498d9dc79ba`、`AGENTS.md#sha256:b1ebe98c92ddf4cf96effc668e5c31842978955a663dd215599a91ac97f74ba2`、`GOVERNANCE.md#sha256:f2f3fbfde3c1abe20fea61519c5c70ec7448145067fc3c4784d1d104950f342d`：补充角色由委方/科研经理指派；未指定默认只读恢复并确认，不得写入；
+  - `tools/check_docs.py#sha256:8b49f157619109a090621bf26f48581571fbbae93e7e9e44a5b63e050e1952ed`：检查相对链接、commit+path+SHA-256（含子项目）、节点完整性、README/CURRENT 状态与 RESULT 一致性及过期词；
+  - `tools/test_check_docs.py#sha256:15ddd4b969fd7dbadf383f3244fbf2fbec6498cc388e8b37f1812c00ac1c273f`：5 个测试覆盖断链、坏哈希、缺文件、状态不一致/过期词与当前仓库通过；
+  - `README.md#sha256:74d2449a4ead56b0fc53bef139d11280c74a7c2c2f6fbd35f816bf400399e3a1`：检查命令与 tools 说明、状态；
+  - `CURRENT.md#sha256:bca10730baa976830c3727b0b6eea879202a16830e4b0d87c213104fbb8d08e0`：状态纳入 N013。
 
 ## 6. 实际结果与直接证据
 
-待独立复核后填写。
+- 独立上下文 AI 复核：`PASS`（1 轮预算内），见 [REVIEW.md](REVIEW.md)。
+- 复核实际运行：
+  - `python3 -B tools/check_docs.py` → `OK`，退出 0；
+  - `python3 -B -m unittest tools.test_check_docs -v` → 5 项通过。
+- 复核确认三处角色规则一致，检查器与测试能捕获故意错误，受保护文件/历史节点/子项目未改。
+- 非阻断观察：`check_status_tables` 在 RESULT 无法解析验收时跳过比较；README 复核前 PENDING 概述文字略不精确（收尾已同步）。
+- 独立性：独立上下文 AI 复核，非外部人类审计。
 
 ## 7. 结果裁定
 
-- 工程/治理验收：`PENDING`
+- 工程/治理验收：`PASS`（范围：角色默认规则、文档检查器与测试；不含外部人类审计；工具通过不代表科学演化成立）
 - 科学/经验裁定：`N/A`
 
-理由：待独立上下文复核确认。
+理由：七条预注册成功标准满足；预注册 `e52ba37`，产物 `4dfa58d`。
 
 ## 8. 认识变化
 
-待复核后填写。
+- 多窗口默认行为已定义：未获指派默认只读恢复并确认，避免未授权写入。
+- 文档链接/哈希/状态漂移可由本地最小检查器重复检出；检查器是工程辅助，不构成科学演化证据或运行授权。
 
 ## 9. 能力增量、目标距离与下一步
 
-待复核后填写。
+- 能力增量：增加文档一致性与多窗口默认安全规则；未增加科学演化能力。
+- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。
+- 下一步：下次编辑后运行 `python3 -B tools/check_docs.py` 与测试；按 `GOVERNANCE.md` §3 从真实问题/缺口预注册首个经验节点；历史预算偏差、N010/N011 来源历史、子项目 UNKNOWN 与 E5 边缘项保持保留。
