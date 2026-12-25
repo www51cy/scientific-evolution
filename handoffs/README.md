@@ -7,7 +7,7 @@
 | 任务 | 状态 | 任务定义 | 结果/证据 | 当前边界 |
 |---|---|---|---|---|
 | MW-001 独立复核 | 结果已形成；端到端双窗口接力未证明 | [任务说明](MW-001-independent-review.md)，源任务基于主分支提交 `e84b3752c8724fec7523599ea407e445043163c7` | [复核结果](https://github.com/www51cy/scientific-evolution/blob/6b3a076fe26448e3666fc6992cadc06c1b828691/handoffs/MW-001-independent-review-result.md)，提交 `6b3a076fe26448e3666fc6992cadc06c1b828691` | 复核报告由科研经理写入独立分支；不能算作复核窗口直接写回 |
-| N024 远端 handoff 闭环修正 | 实施已提交，等待独立复核窗口 | [预注册](../nodes/N024-handoff-relay-closure/PREREGISTRATION.md)；[独立复核任务](N024-independent-review.md) | [PR #1](https://github.com/www51cy/scientific-evolution/pull/1)；实施对象固定为 `24e1e4768a26711d249891496c0e11dbc30719bc` | 检查器/单测尚未实跑；不改变 MW-001 的未验证状态 |
+| N024 远端 handoff 闭环修正 | `CLOSED`；工程/治理 `PASS`（限定范围，独立意见 `LIMITED PASS`） | [预注册](../nodes/N024-handoff-relay-closure/PREREGISTRATION.md)；[复核任务](N024-independent-review.md) | [最终结果](../nodes/N024-handoff-relay-closure/RESULT.md)；[独立复核报告](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)；合并提交 `a7f0977e813ff84764702f5b42c61a985aa253c0` | STRUCTURE.md 目录职责与后继窗口消费仍待补；MW-001 保持 `RECORDED` |
 
 ## 窗口接力约定
 
