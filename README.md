@@ -18,7 +18,7 @@
 
 旧阶段在“科学演化”尚未定义之前形成的治理、账本、状态、裁定与校验结构已从活跃目录删除，仅保留元目标、顶层目录与子项目结构。
 
-以下节点均已执行独立上下文 AI 复核并形成裁定（非外部人类审计）：
+节点复核与裁定以下表及各节点 `RESULT.md`/`REVIEW.md` 为准（独立上下文 AI 复核，非外部人类审计）：
 
 | 节点 | 产物 | 裁定 |
 |---|---|---|
@@ -46,7 +46,7 @@
 | N022 统一入口待复核/升级表述 | [CURRENT.md](CURRENT.md)、[PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（[RESULT](nodes/N022-state-cleanup/RESULT.md)） |
 | N023 建立 science 资产层与方法跨轮继承 | [science/README.md](science/README.md)、[science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)、[CURRENT.md](CURRENT.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（[RESULT](nodes/N023-science-collab/RESULT.md)） |
 | N024 远端 handoff 发现与回写闭环修正 | [handoffs/README.md](handoffs/README.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PASS`（限定范围）；已合并，完整 main 复跑通过（[RESULT](nodes/N024-handoff-relay-closure/RESULT.md)） |
-| N025 在 STRUCTURE.md 定义 handoffs 职责 | [STRUCTURE.md](STRUCTURE.md)、[README.md](README.md)、[CURRENT.md](CURRENT.md) | `PENDING`；最小结构修订待独立复核（[RESULT](nodes/N025-handoffs-structure/RESULT.md)） |
+| N025 在 STRUCTURE.md 定义 handoffs 职责 | [STRUCTURE.md](STRUCTURE.md)、[README.md](README.md)、[CURRENT.md](CURRENT.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（限定范围）；最小结构修订与独立复核通过（[RESULT](nodes/N025-handoffs-structure/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
