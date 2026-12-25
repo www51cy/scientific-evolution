@@ -19,7 +19,7 @@ git branch --show-current
 
 - **元目标/根科学问题**：见 `CHARTER.md`；根问题“科学演化系统如何实现自主、持续的科学演化？”
 - **运行模式**：科学演化系统自身的规则/判据/证据/基线演化就是当前科学演化内容；不是等待“空”子项目才成立。
-- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；N001–N024 为科学演化系统自身演化历史。
+- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029 已登记（N027/N028 为 handoff 任务编号，不是节点；见 `CURRENT.md` 节点状态与 `PROJECT_MAP.md`）。
 - **领域/子项目应用线**：尚未开始（`GAP-01`）；首个真实领域问题出现时按 `GOVERNANCE.md` §6.3 从候选线/支线进入。
 
 ## 已确立科研事实与边界
@@ -31,8 +31,8 @@ git branch --show-current
 | 证据绑定 | 强制完整 40 位 commit + 路径 + 64 位小写 SHA-256；哈希仅证明内容/版本一致，不证明结论成立 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[N007/N008 RESULT](nodes/N008-hash-template-fix/RESULT.md) |
 | 拒绝性判断 | 不得以当前规则/复核通过/当前无证据作为不可变边界；拒绝须给出当前依据、否证/反例条件、复评触发 | [GOVERNANCE.md](GOVERNANCE.md) §6.4、[N009 RESULT](nodes/N009-revision-openness/RESULT.md) |
 | 首个经验周期 | 固定快照缺陷注入：检查器检出 D1–D5（断链/坏 SHA-256/缺 RESULT/状态不一致/过期占位词），未检出 D6–D9（阅读顺序/语义措辞/短哈希/上游来源段缺失）；`SUPPORTED` 仅限九类与固定快照 | [N015 EXPERIMENT](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json) |
-| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018；E/D/I/N 关系与 GAP-01–06；线规则与旧线保留 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N018–N022 记录](nodes/N022-state-cleanup/RESULT.md) |
-| 基线 | 基线 v1→v4 演化；升级/回退须按 `BASELINE.md`；旧版本保留 | [BASELINE.md](BASELINE.md) |
+| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018 并补登记 N020–N026、N029；E/D/I/N 关系与 GAP-01–06；线规则与旧线保留 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N030 RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md) |
+| 基线 | 基线 v1→v5 演化；N030 按升级规则建立 v6 并保留 v5；升级/回退须按 `BASELINE.md` | [BASELINE.md](BASELINE.md) |
 
 ## 当前未解问题 / GAP
 
@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026 与 N029 均已裁定或按预算停止；当前没有已登记的科学节点处于实施中。
+- **科学节点状态**：N001–N026 与 N029 均已裁定或按预算停止；N030 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -92,3 +92,4 @@ git branch --show-current
 | N025 | `PASS`（限定范围）；STRUCTURE.md 补充 `handoffs/` 目录职责，独立复核通过（见 [RESULT](nodes/N025-handoffs-structure/RESULT.md)） |
 | N026 | `PASS`（工程/治理，限定范围）；科学/经验 `REFUTED`；由 PR001 阴性结果驱动的后继经验周期，独立复核通过（见 [RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
 | N029 | `PASS`（限定范围）；按 chatgpt_asm 模式修正 handoff 索引状态协议，独立复核通过（见 [RESULT](nodes/N029-handoff-state-protocol/RESULT.md)） |
+| N030 | `PENDING`；修复基线 v5 漂移并补登记 PROJECT_MAP N020–N026/N029，待独立复核（见 [RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md)） |
