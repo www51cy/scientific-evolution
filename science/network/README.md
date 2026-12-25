@@ -4,7 +4,7 @@
 
 ## 文件
 
-- `network.json`：种子网络数据（39 节点、40 边、7 分支、8 能力节点）；每条 `source_refs` 为完整 `commit:path#sha256:`。
+- `network.json`：种子网络数据（39 节点、40 边、7 分支、7 个能力节点/8 个探针命令）；每条 `source_refs` 为完整 `commit:path#sha256:`。
 - `query.py`：只读查询/校验 CLI：
   - `python3 -B science/network/query.py position`：根初衷、主线、开放问题、失败/停止路径、分支、能力概览；
   - `path --to <ID>`：从根到目标的证据/推导路径；
@@ -15,6 +15,7 @@
   - `node --id <ID>`：节点及入/出边；
   - `validate`：结构、可达性、分支引用与证据哈希校验；
   - `verify-capabilities`：实际运行各能力探针（检查器/单测/N026/N034/N035/N037/N038/N039 脚本）。
+- `make_counterfactual.py`：生成反事实网络变体（如 `--mode ablate_pr001` 移除 PR001/N026/N039 相关节点/边），配合 `query.py --network <path>` 做上下文反事实测试；只生成到指定路径，不修改主网络。
 - `test_network.py`：unittest 覆盖校验、位置、路径、反例、能力与查询 CLI。
 
 ## 数据模型

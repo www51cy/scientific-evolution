@@ -1,5 +1,6 @@
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -57,6 +58,28 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertIn("E6b", p.stdout)
         self.assertIn("INCOMING:", p.stdout)
+
+    def test_unknown_capability_fails(self):
+        p = run("verify-capabilities", "--id", "NO_SUCH_CAP")
+        self.assertNotEqual(p.returncode, 0)
+        self.assertIn("UNKNOWN capability", p.stdout)
+
+    def test_counterfactual_ablation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "cf.json"
+            gen = subprocess.run(
+                [sys.executable, "-B", str(ROOT / "science" / "network" / "make_counterfactual.py"),
+                 "--mode", "ablate_pr001", "--output", str(out)],
+                cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(gen.returncode, 0, gen.stderr)
+            v = subprocess.run([sys.executable, "-B", str(QUERY), "--network", str(out), "validate"],
+                               cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(v.returncode, 0, v.stderr)
+            pos = subprocess.run([sys.executable, "-B", str(QUERY), "--network", str(out), "position"],
+                                 cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(pos.returncode, 0, pos.stderr)
+            self.assertNotIn("R_PR001", pos.stdout)
+            self.assertIn("反事实变体", pos.stdout)
 
 
 if __name__ == "__main__":
