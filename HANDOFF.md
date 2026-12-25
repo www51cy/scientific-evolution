@@ -9,7 +9,7 @@
 - **当前关键事实**：定义 E1–E6/E6a/E6b 与 X1–X4 盲评；自主+出处双维度目标；强制 commit+SHA-256；N015 检器检出边界（D1–D5 检出、D6–D9 未检出；`SUPPORTED` 仅限九类/固定快照）；基线 v5；GAP-02 自主 E6b 未真实验证；§58 `INCONCLUSIVE`（GAP-03）。
 - **方法资产**：`MW-001` [多窗口科研协作](science/MULTI_WINDOW_COLLABORATION.md) 状态 `RECORDED`（未在本仓库 `REUSED`）；开工前按 `GOVERNANCE.md` §2.2 读取适用方法/反证，节点记录继承方法、消费证据/代码、改变决定；无适用写 `N/A`。
 - **当前协作任务**：先读 [`handoffs/README.md`](handoffs/README.md)。当前登记 MW-001 任务及其结果；N024 已合并到 main；工程/治理最终裁定 `PASS`（限定范围；独立意见 `LIMITED PASS`，完整 main 工作树复跑通过；见 `nodes/N024-handoff-relay-closure/RESULT.md` 与 `handoffs/README.md`）。任务写入远端后，读取同一仓库的窗口即可看到任务，不要求自动 consumer/trigger。任务存在/可见不等于后继窗口已实际消费并改变决定。
-- **科学节点状态**：N001–N024 均已裁定或按预算停止；当前没有已登记的科学节点处于实施中。此表述不代表没有协作交接任务。
+- **科学节点状态**：N001–N024 均已裁定或按预算停止；N025 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）；此表述不代表没有协作交接任务。
 - **角色/授权**：角色由委方/科研经理指派；未指定前默认只读恢复并确认，不得写入。获得指派后，执行窗口按本文件 §2–§4 操作。
 - **入口**：`README` → `CHARTER` → `DEFINITION` → `GOVERNANCE` → `STRUCTURE` → `AGENTS` → `templates/NODE` → `PROJECT_MAP` → `science/README` → `CURRENT` → `HANDOFF` → `handoffs/README` → `BASELINE` → 当前节点。
 
