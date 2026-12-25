@@ -79,7 +79,7 @@
 
 ## 12. 线与关系（必答）
 
-- `line_role`：`mainline | branch | candidate | non_science_history`（建设/治理/工具历史用 `non_science_history`，不得冒充科学主线/支线）。
+- `line_role`：`mainline | branch | candidate`（本系统的机制/定义/治理/工具/基线演化也属于科学演化对象，按实际问题线归类，不得以“非科学”排除）。
 - `line_id` / `parent_line`（如适用）/ 来源问题、缺口、证据或主线结果：
 - 本节点与线的状态（active / returned / promoted / archived / stopped / unknown）：
 - `line_transition`：`none | open_branch | return | promote_to_mainline | demote_or_archive`
