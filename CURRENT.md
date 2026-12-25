@@ -17,11 +17,11 @@ git branch --show-current
 
 ## 当前状态摘要
 
-- N001–N017 均已裁定或按预算停止；N018 本轮待复核（以 `nodes/N018-map-lines/RESULT.md` 为准），不存在其他进行中的节点。
+- N001–N018 均已裁定或按预算停止；当前没有进行中的节点。
 - 现行元目标：见 `CHARTER.md`（要求“自主、持续实现科学演化”，同时要求每个新开始有可核验出处；N016/N017 修订，基线 v2）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
-- 当前周期参照基线：`BASELINE.md` v2（固定提交 `61326bdac3bb10d535982f266fbe09c621cc9530`；v1 保留于历史基线，可依证据升级/回退，不是永久冻结）。
-- 当前科学演化线：**尚无科学主线/支线/候选线**；N001–N017 为建设/治理/工具历史（见 `PROJECT_MAP.md`）；N018 复核 PASS 后按 `BASELINE.md` 升级 v3。
+- 当前周期参照基线：`BASELINE.md` v3（固定提交 `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4`；v1/v2 保留于历史基线，可依证据升级/回退，不是永久冻结）。
+- 当前科学演化线：**尚无科学主线/支线/候选线**；N001–N018 为建设/治理/工具与地图规则历史（见 `PROJECT_MAP.md`）；基线 v3 见 `BASELINE.md`。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
 
 ## 节点状态
@@ -45,7 +45,7 @@ git branch --show-current
 | N015 | `PASS`；首个经验周期：检查器检出边界实验（科学/经验 `SUPPORTED`，仅限九类缺陷与固定快照；见 `nodes/N015-first-empirical-cycle/RESULT.md`） |
 | N016 | `PARTIAL` 停止；恢复自主与出处双维度并拆分 E6（见 `nodes/N016-autonomy-e6/RESULT.md`） |
 | N017 | `PASS`；修复 N016 入口一致性并完成双维度修订（基线 v2；见 `nodes/N017-autonomy-e6-fix/RESULT.md`） |
-| N018 | `PENDING`；科学演化关系图与主线/支线规则（待独立复核） |
+| N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3；见 `nodes/N018-map-lines/RESULT.md`） |
 
 ## 未决/暂定判断
 

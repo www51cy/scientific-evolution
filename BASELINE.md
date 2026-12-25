@@ -1,10 +1,29 @@
 # Baseline
 
-> **对象契约**：类型=周期参照基线；初衷=为真实经验周期提供可复现的固定规则版本，同时保留有据升级/回退的演化能力；职责=记录基线 v1 的固定文件与 SHA-256、升级/回退规则与记录表；边界=不是不可变公理、不替代 `CHARTER.md`/`DEFINITION.md`/`GOVERNANCE.md`、不是运行授权或状态机、不自动等于科学演化成果。
+> **对象契约**：类型=周期参照基线；初衷=为真实经验周期提供可复现的固定规则版本，同时保留有据升级/回退的演化能力；职责=记录各基线版本的固定文件与 SHA-256、升级/回退规则与记录表；边界=不是不可变公理、不替代 `CHARTER.md`/`DEFINITION.md`/`GOVERNANCE.md`、不是运行授权或状态机、不自动等于科学演化成果。
 
-## 当前基线：v2
+## 当前基线：v3
 
 - 状态：`ACTIVE`
+- 固定提交：`5eb0c5ffce4ad3c4b592d236eab5a95a296096e4`
+- 建立节点：N018（`nodes/N018-map-lines/`；经 N018 独立复核 PASS）
+- 与 v2 差异：新增 `PROJECT_MAP.md` 科学演化关系图（派生非权威，当前无科学主线/支线/候选线，N001–N017 为 `non_science_history`）；`GOVERNANCE.md` §6.3 加入主线/支线/候选线最小规则；`templates/NODE.md` 增加 §12 线与关系字段；`HANDOFF.md` 阅读顺序与状态同步；其余规范文件与 v2 相同。
+- 说明：以下列出构成基线 v3 的规范、执行与关系图文件；每个引用的 SHA-256 对固定提交中的文件字节计算。`README.md`/`CURRENT.md` 为入口/派生视图，不列入规范基线；`BASELINE.md` 自身由节点与基线记录管理。
+
+### 基线 v3 文件清单
+
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1ac2110090555487a4306688e52074a0`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:GOVERNANCE.md#sha256:163dd7ca2aa5be7217a9b4ddc9294cbb22218c34fed3d72b57cee160b3988d28`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:STRUCTURE.md#sha256:bc2de1a20fc745e2ef202943dd7225c1ec2b8b7517c0f4e49c8f50023f6ff559`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:AGENTS.md#sha256:b1ebe98c92ddf4cf96effc668e5c31842978955a663dd215599a91ac97f74ba2`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:HANDOFF.md#sha256:f231f2802ba5753dd5f8ca7a997ba284805a12cdcdcbe291defe6fcbcba3ee55`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:templates/NODE.md#sha256:e63fc664ee7b525a2c2f9c4d0f310305cce8fd5081afdf6425b98d587f3d2dbd`
+- `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4:PROJECT_MAP.md#sha256:9a514d0496b1655e934f99b965b6bb90c44cb2fdbdb2e6b1b23c12f946729821`
+
+## 历史基线：v2（已被 v3 取代，保留可查）
+
+- 状态：`SUPERSEDED`（原 v2 清单与哈希保留）
 - 固定提交：`61326bdac3bb10d535982f266fbe09c621cc9530`
 - 建立节点：N017（`nodes/N017-autonomy-e6-fix/`；承接 N016 核心修订，经 N017 复核 PASS）
 - 与 v1 差异：`CHARTER.md` 恢复“自主、持续”双维度目标（自主生成/选择后继 + 可核验出处）；`DEFINITION.md` 将 E6 拆为 E6a/E6b 并给出合成规则；`README.md`/`CURRENT.md` 入口与状态同步；其余规范文件与 v1 相同。
@@ -64,6 +83,7 @@
 | 时间 | 旧基线 | 新基线 | 变动对象/差异 | 事实与反事实依据 | 验证方法 | 独立复核/裁定 | 提交 |
 |---|---|---|---|---|---|---|---|
 | 2026-12-25 | v1（`9b106f9`） | v2（`61326bd`） | `CHARTER.md` 恢复自主+出处双维度；`DEFINITION.md` E6→E6a/E6b+合成；`README/CURRENT` 同步 | 事实：N004/N006 以 `REPORTED` 会话输入删除自主且只做内部复核；X2 表明全外部指定但出处完整在旧 E6 可得 `met`；当前委方明确认同自主理解；原初来源 `UNKNOWN/REPORTED`。反事实：仅出处无法区分外部全指定与系统自主选择；新规则 E6b `not_met`→E6 `not_met` | X1–X4 盲评（X1 met/met/met；X2 met/not_met/not_met；X3 met/partial/partial；X4 na/na/na）+ N016/N017 独立复核 | N016 `PARTIAL`（入口问题）→ N017 独立上下文 AI 复核 `PASS`（非外部人类审计） | `61326bdac3bb10d535982f266fbe09c621cc9530` |
+| 2026-12-25 | v2（`61326bd`） | v3（`5eb0c5f`） | 新增 `PROJECT_MAP.md` 与线记录格式；`GOVERNANCE` §6.3 主线/支线/候选线规则；`templates/NODE` §12 线与关系字段；入口/状态同步 | 事实：N001–N017 只能平铺为节点，旧 `eb39fae:GOVERNANCE.md` 的主线/支线在 `5aea496` 被删；当前无科学主线/支线/候选线。反事实：继续平铺无法表达支线开启/返回/变主线及旧主线归档；`PROJECT_MAP` 与模板字段可记录而不恢复旧许可/账本状态机 | 独立复核模拟“主线→支线→返回/晋升→旧主线归档”可记录；检查器与 5 项测试通过 | N018 独立上下文 AI 复核 `PASS`（非外部人类审计） | `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4` |
 
 ## 与检查器的关系
 
