@@ -4,12 +4,14 @@
 
 ## 0. 当前最小充分交接（先读）
 
-- **远端/核对**：`git fetch origin`；核对完整 HEAD；当前基线 v4（N023 复核 PASS 后按 `BASELINE.md` 升级 v5；历史版本保留）。
-- **当前科学坐标**：主动主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 `L002–L007`（返回或停止，见 `PROJECT_MAP.md`）；N001–N022 为科学演化历史；真实领域/子项目应用线尚未开始（GAP-01）。
-- **当前关键事实**：定义 E1–E6/E6a/E6b 与 X1–X4 盲评；自主+出处双维度目标；强制 commit+SHA-256；N015 检器检出边界（D1–D5 检出、D6–D9 未检出；`SUPPORTED` 仅限九类/固定快照）；基线 v4；GAP-02 自主 E6b 未真实验证；§58 `INCONCLUSIVE`（GAP-03）。
+- **远端/核对**：`git fetch origin`；核对完整 HEAD 与实际分支；当前基线 v5（见 `BASELINE.md`，v1–v4 保留历史）。
+- **当前科学坐标**：主动主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 `L002–L007`（返回或停止，见 `PROJECT_MAP.md`）；N001–N023 为已记录的科学演化系统自身历史；真实领域/子项目应用线尚未开始（GAP-01）。
+- **当前关键事实**：定义 E1–E6/E6a/E6b 与 X1–X4 盲评；自主+出处双维度目标；强制 commit+SHA-256；N015 检器检出边界（D1–D5 检出、D6–D9 未检出；`SUPPORTED` 仅限九类/固定快照）；基线 v5；GAP-02 自主 E6b 未真实验证；§58 `INCONCLUSIVE`（GAP-03）。
 - **方法资产**：`MW-001` [多窗口科研协作](science/MULTI_WINDOW_COLLABORATION.md) 状态 `RECORDED`（未在本仓库 `REUSED`）；开工前按 `GOVERNANCE.md` §2.2 读取适用方法/反证，节点记录继承方法、消费证据/代码、改变决定；无适用写 `N/A`。
-- **角色/当前任务**：角色由委方/科研经理指派；未指定前默认只读恢复并确认，不得写入。当前无活动节点/待执行任务；N023 复核状态以 `CURRENT.md`/`README.md` 为准；下一步需从真实问题/GAP 由委方/科研经理指派候选线或经验节点。
-- **入口**：`README` → `CHARTER` → `DEFINITION` → `GOVERNANCE` → `STRUCTURE` → `AGENTS` → `templates/NODE` → `PROJECT_MAP` → `science/README` → `CURRENT` → `HANDOFF` → `BASELINE` → 当前节点。
+- **当前协作任务**：先读 [`handoffs/README.md`](handoffs/README.md)。当前登记 MW-001 任务及其结果；N024 正在修正入口与回写约定。任务写入远端后，读取同一仓库的窗口即可看到任务，不要求自动 consumer/trigger。任务存在/可见不等于另一个窗口已实际读取、执行或直接回写。
+- **科学节点状态**：N001–N023 均已裁定或按预算停止；当前没有已登记的科学节点处于实施中。此表述不代表没有协作交接任务。
+- **角色/授权**：角色由委方/科研经理指派；未指定前默认只读恢复并确认，不得写入。获得指派后，执行窗口按本文件 §2–§4 操作。
+- **入口**：`README` → `CHARTER` → `DEFINITION` → `GOVERNANCE` → `STRUCTURE` → `AGENTS` → `templates/NODE` → `PROJECT_MAP` → `science/README` → `CURRENT` → `HANDOFF` → `handoffs/README` → `BASELINE` → 当前节点。
 
 ## 1. 开工恢复（每个窗口）
 
@@ -21,10 +23,10 @@
    git remote -v
    ```
    记录完整 40 位 `HEAD`；不基于过期本地副本或未 fetch 的分支工作。
-2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `handoffs/README.md` → `BASELINE.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
 3. 若 `CURRENT.md` 记录的基线与当前 HEAD 不同，以当前固定 commit 与 `nodes/` 记录为准，先读较新节点，不把旧摘要当现状。
 4. 新窗口应能从上述仓库入口恢复研究背景、当前裁定和下一步输入，无需用户重复解释或从聊天记录搬运。
-5. 当前待复核节点与状态以 `CURRENT.md`/`README.md` 状态表为准；旧记录保留。
+5. 当前待复核节点与协作任务分别以 `CURRENT.md`/README 状态表及 `handoffs/README.md` 为准；旧记录保留。
 
 ## 2. 角色与独立性
 
@@ -44,7 +46,12 @@
 
 ## 4. 复核与交接
 
-- 复核窗口：`git fetch origin`，锁定被复核的完整 commit，只读检查；盲评时在提交盲评表前不得读取封存预期；复核记录（`REVIEW.md`）由复核者形成并 push。
+- **任务发现**：构造窗口将任务说明及固定背景提交到 `handoffs/`，并更新 [`handoffs/README.md`](handoffs/README.md)。读取同一远端仓库的窗口可直接读取任务文件；无需窗口间直接消息，也无需自动派发机制。
+- **任务执行**：被指派窗口读取任务指定的源提交与文件，声明角色/独立性范围，按任务边界执行；没有写入授权时保持只读。
+- **结果回写**：执行窗口在独立分支提交结果文件，注明所读取的任务提交 SHA、执行提交 SHA、实际操作、证据、裁定、未完成项与下一步；不得覆盖源任务或他人结果。结果提交后，在 handoff 索引登记结果路径、完整 SHA 与状态。
+- **后继消费**：构造窗口或后继窗口 fetch 远端，读取索引指向的结果提交，核验固定 SHA 后再继续；消费事实与后续决定应记录在节点/结果中。
+- **状态区分**：任务已写入/可读取 ≠ 另一窗口已实际读取；结果文件已形成 ≠ 独立窗口直接回写；结果被读取 ≠ 已跨问题复用。不得把当前窗口代写的复核结果记成复核窗口直接回写。
+- 复核窗口：`git fetch origin`，锁定被复核的完整 commit，只读检查；盲评时在提交盲评表前不得读取封存预期；复核记录由复核者形成并 push。
 - 构造窗口：读取复核记录，按需修订并保留旧记录；修订后重新提交新固定 commit；不得修改复核者原始意见。
 - 交接内容仅为共同仓库提交、节点记录、证据引用与复核/裁定；**聊天只是触发与沟通，不是唯一交接载体**。
 - 用户最小触发（如“远端更新了”）后，窗口应按上述步骤自行恢复并继续职责内工作，不要求用户转述其他窗口内容或安排局部步骤。
