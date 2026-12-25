@@ -1,0 +1,131 @@
+{
+  "criteria": {
+    "full_shifted_anomaly": true,
+    "full_shifted_history_explained": true,
+    "full_shifted_one_revision": true,
+    "full_shifted_post_XNOR": true,
+    "full_shifted_pre_XOR": true,
+    "full_stationary_XOR": true,
+    "full_stationary_history_explained": true,
+    "full_stationary_no_anomaly": true,
+    "full_stationary_no_revision": true,
+    "ledger_no_model": true,
+    "ledger_no_revision": true,
+    "static_shifted_no_pre_rule": true,
+    "static_shifted_no_revision": true,
+    "static_shifted_partial_history": true
+  },
+  "limits": "toy Boolean rule environment; thinking prototype only; not real-domain science, not E6b met",
+  "node": "N035",
+  "verdict": "SUPPORTED",
+  "worlds": {
+    "shifted": {
+      "Full": {
+        "anomaly_detected": true,
+        "arm": "Full",
+        "current_rule": "XNOR",
+        "current_rule_table": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "history_explained_fraction": 1.0,
+        "method_revision_count": 1,
+        "method_version": "piecewise_two_phase",
+        "post_rule": "XNOR",
+        "pre_rule": "XOR",
+        "pre_shift_rule_recovered": true,
+        "queries_used": 9,
+        "world": "shifted"
+      },
+      "Ledger-only": {
+        "anomaly_detected": false,
+        "arm": "Ledger-only",
+        "current_rule": null,
+        "current_rule_table": null,
+        "history_explained_fraction": null,
+        "method_revision_count": 0,
+        "method_version": "ledger_only",
+        "post_rule": null,
+        "pre_rule": null,
+        "pre_shift_rule_recovered": false,
+        "queries_used": 9,
+        "world": "shifted"
+      },
+      "Static": {
+        "anomaly_detected": true,
+        "arm": "Static",
+        "current_rule": "XNOR",
+        "current_rule_table": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "history_explained_fraction": 0.555556,
+        "method_revision_count": 0,
+        "method_version": "static_truth_table",
+        "post_rule": "XNOR",
+        "pre_rule": null,
+        "pre_shift_rule_recovered": false,
+        "queries_used": 9,
+        "world": "shifted"
+      }
+    },
+    "stationary": {
+      "Full": {
+        "anomaly_detected": false,
+        "arm": "Full",
+        "current_rule": "XOR",
+        "current_rule_table": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "history_explained_fraction": 1.0,
+        "method_revision_count": 0,
+        "method_version": "static_truth_table",
+        "post_rule": null,
+        "pre_rule": null,
+        "pre_shift_rule_recovered": false,
+        "queries_used": 5,
+        "world": "stationary"
+      },
+      "Ledger-only": {
+        "anomaly_detected": false,
+        "arm": "Ledger-only",
+        "current_rule": null,
+        "current_rule_table": null,
+        "history_explained_fraction": null,
+        "method_revision_count": 0,
+        "method_version": "ledger_only",
+        "post_rule": null,
+        "pre_rule": null,
+        "pre_shift_rule_recovered": false,
+        "queries_used": 9,
+        "world": "stationary"
+      },
+      "Static": {
+        "anomaly_detected": false,
+        "arm": "Static",
+        "current_rule": "XOR",
+        "current_rule_table": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "history_explained_fraction": 1.0,
+        "method_revision_count": 0,
+        "method_version": "static_truth_table",
+        "post_rule": null,
+        "pre_rule": null,
+        "pre_shift_rule_recovered": false,
+        "queries_used": 5,
+        "world": "stationary"
+      }
+    }
+  }
+}
