@@ -47,7 +47,7 @@ git branch --show-current
 | N017 | `PASS`；修复 N016 入口一致性并完成双维度修订（基线 v2；见 `nodes/N017-autonomy-e6-fix/RESULT.md`） |
 | N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3；见 `nodes/N018-map-lines/RESULT.md`） |
 | N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正（见 `nodes/N019-map-actual-evolution/RESULT.md`） |
-| N020 | `PENDING`；地图证据字段与入口状态修复（待独立复核） |
+| N020 | `PARTIAL` 停止；地图证据字段与入口状态修复（见 `nodes/N020-map-evidence-fix/RESULT.md`） |
 
 ## 未决/暂定判断
 
