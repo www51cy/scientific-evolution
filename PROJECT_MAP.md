@@ -12,19 +12,19 @@
 
 ## 2. 科学主线与分支
 
-N001–N018 为首次追溯节点；N020–N026、N029–N035 由 N030/N031/N036 依据节点预注册/结果补登记与修正（旧记录不改写）。每条线记录最小字段：`line_id / line_type / parent_line / question / origin_ref / status / node_refs / current_state / transition_ref`。
+N001–N018 为首次追溯节点；N019–N026、N029–N042 由 N030/N031/N036/N043 依据节点预注册/结果补登记与修正（N043 补 N036–N042 节点行与 L007 的 N019 引用；旧记录不改写）。每条线记录最小字段：`line_id / line_type / parent_line / question / origin_ref / status / node_refs / current_state / transition_ref`。
 
 | line_id | 类型 | 父线 | 承载问题 | `origin_ref`（来源） | 状态 | 节点 | 当前状态 | `transition_ref`（转换/结果） |
 |---|---|---|---|---|---|---|---|---|
-| `L001` | mainline | 根科学问题 | 科学演化系统自身机制/规则/证据/基线如何持续演化 | `CHARTER.md` 元目标与根科学问题；`nodes/N001-define-scientific-evolution/PREREGISTRATION.md`、`nodes/N002-governance/PREREGISTRATION.md`、`nodes/N003-structure/PREREGISTRATION.md` | `active` | N001, N002, N003, N023, N025, N026, N029, N030, N031, N032, N033, N034, N035 | 定义 E1–E6、治理、结构职责已建立；N023 建立 science 资产层/方法继承；N025/N029 依固定结果自述归主线；N026 PR001 `REFUTED`；N030 PARTIAL→N031 基线 v6；N032 完整性审计；N033 设计提案；N034 合成因果闭环 `SUPPORTED`；N035 思维自修订原型 `SUPPORTED`；主线继续 active | 奠基节点 `N001/N002/N003 RESULT.md`；`N023/N025/N026/N029/N030/N031/N032/N033/N034/N035 RESULT.md`；当前 active，无归档主线；分支返回按 L002–L007 `transition_ref` |
+| `L001` | mainline | 根科学问题 | 科学演化系统自身机制/规则/证据/基线如何持续演化 | `CHARTER.md` 元目标与根科学问题；`nodes/N001-define-scientific-evolution/PREREGISTRATION.md`、`nodes/N002-governance/PREREGISTRATION.md`、`nodes/N003-structure/PREREGISTRATION.md` | `active` | N001, N002, N003, N023, N025, N026, N029, N030, N031, N032, N033, N034, N035, N036, N037, N038, N039, N040, N041, N042 | 定义 E1–E6、治理、结构职责已建立；N023 建立 science 资产层/方法继承；N025/N029 依固定结果自述归主线；N026 PR001 `REFUTED`；N030 PARTIAL→N031 基线 v6；N032 完整性审计（PARTIAL）；N033 设计提案；N034 合成因果闭环 `SUPPORTED`；N035 思维自修订原型 `SUPPORTED`；N036 一致性合并/基线 v7；N037/N038/N039 限域 `SUPPORTED`；N040 科研推演网络种子；N041 网络修正/反事实 `INCONCLUSIVE`；N042 历史重建审计（限定 PASS）；主线继续 active | 奠基节点 `N001/N002/N003 RESULT.md`；`N023/N025/N026/N029/N030/N031/N032/N033/N034/N035/N036/N037/N038/N039/N040/N041/N042 RESULT.md` 与各自 REVIEW；当前 active，无归档主线；分支返回按 L002–L007 `transition_ref` |
 | `L002` | branch | L001 | 出处与自主性：如何区分并同时保留“可核验出处”和“系统自主生成/选择后继” | `nodes/N004-provenance-revision/PREREGISTRATION.md`（委方纠正，REPORTED/记录）；`nodes/N016-autonomy-e6/PREREGISTRATION.md`（目标偏差独立裁定） | `returned` | N004, N005, N006, N016, N017 | N004/N005 失败并停止；N006 PASS 返回出处规则；N016 失败、N017 PASS 恢复自主+出处双维度并更新基线 v2 | `N006 RESULT.md`、`N017 RESULT.md` 结果返回 L001；`N016 REVIEW.md`/`N017 REVIEW.md` 复核记录；旧线/失败记录保留 |
 | `L003` | branch | L001 | 证据与版本完整性：如何强制固定 commit + SHA-256、防止模板遗漏 | `nodes/N007-hash-evidence-binding/PREREGISTRATION.md`（委方指出的固定版本/哈希要求） | `returned` | N007, N008 | N007 核心规则通过但模板缺口 PARTIAL 停止；N008 PASS 修复模板，规则返回主线 | `N007 RESULT.md`、`N008 RESULT.md` 与 `N007/N008 REVIEW.md`；旧失败记录保留 |
 | `L004` | branch | L001 | 拒绝性判断与修订开放性：如何避免用“当前无证据/现行规则”冻结改变 | `nodes/N009-revision-openness/PREREGISTRATION.md`（实际错误与 N009 复核） | `returned` | N009 | N009 PASS，加入暂定判断、拒绝性结论可推翻规则，返回主线 | `N009 RESULT.md`/`REVIEW.md`；规则并入 `GOVERNANCE.md` §6.4、`AGENTS.md`、模板 §11 |
 | `L005` | branch | L001 | 是否吸收上游 §58 五问：差异、失败审计与决策规则 | `nodes/N010-five-question-evaluation/PREREGISTRATION.md`（上游 `/root/chatgpt_asm/AGENTS.md` §58，REPORTED；N009 后评估需求） | `stopped` | N010, N011 | N010 PARTIAL 停止；N011 PASS 修复精度，科学/经验裁定 `INCONCLUSIVE`；暂不直接吸收，保留复评条件 | `N010 RESULT.md`、`N011 RESULT.md`、`N011 EVALUATION-FIXED.md`；停止不等于永久关闭，复评触发见修正版 §5 |
 | `L006` | branch | L001 | 远端多窗口协作、默认只读与文档检查器能力边界 | `nodes/N012-multi-window-collaboration/PREREGISTRATION.md`（上游多窗口经验 + 当前缺口）；`nodes/N024-handoff-relay-closure/PREREGISTRATION.md` | `returned` | N012, N013, N015, N024 | N012 PASS 多窗口入口；N013 PASS 角色默认只读与检查器；N015 PASS 首经验周期测得检查器检出边界；N024 PASS（限定范围）handoff 闭环，结果返回主线 | `N012/N013/N015/N024 RESULT.md` 与复核记录；N013 fail-open/D6–D9 漏检保留 GAP-04；多窗口经验未宣称 REUSED |
-| `L007` | branch | L001 | 参照基线版本、可升级/回退与科学演化关系图 | `nodes/N014-baseline-v1/PREREGISTRATION.md`（基线/升级裁决）；`nodes/N018-map-lines/PREREGISTRATION.md`（用户指出节点与主线/支线不契合、需要 map）；`nodes/N020-map-evidence-fix/PREREGISTRATION.md`、`nodes/N021-entry-fix/PREREGISTRATION.md`、`nodes/N022-state-cleanup/PREREGISTRATION.md` | `returned` | N014, N018, N020, N021, N022 | N014 PASS 基线 v1→N017 v2；N018 PASS 关系图/线规则并建立 v3；N019/N020/N021 为 PARTIAL 停止记录；N022 PASS 统一入口表述并建立基线 v4 | `N014/N018/N020/N021/N022 RESULT.md` 与 N022 REVIEW；`BASELINE.md` 升级记录；旧失败记录保留 |
+| `L007` | branch | L001 | 参照基线版本、可升级/回退与科学演化关系图 | `nodes/N014-baseline-v1/PREREGISTRATION.md`（基线/升级裁决）；`nodes/N018-map-lines/PREREGISTRATION.md`（用户指出节点与主线/支线不契合、需要 map）；`nodes/N019-map-actual-evolution/PREREGISTRATION.md`、`nodes/N020-map-evidence-fix/PREREGISTRATION.md`、`nodes/N021-entry-fix/PREREGISTRATION.md`、`nodes/N022-state-cleanup/PREREGISTRATION.md` | `returned` | N014, N018, N019, N020, N021, N022 | N014 PASS 基线 v1→N017 v2；N018 PASS 关系图/线规则并建立 v3；N019 修正“系统自身演化也是科学对象”；N019/N020/N021 为 PARTIAL 停止记录；N022 PASS 统一入口表述并建立基线 v4 | `N014/N018/N019/N020/N021/N022 RESULT.md` 与各自 REVIEW；`BASELINE.md` 升级记录；旧失败记录保留 |
 
-> 线归属最初是对 N001–N018 记录的**首次追溯派生**；N020–N026、N029–N035 的归属由 N030/N031/N036 依据其预注册/结果补登记与修正；旧节点原始记录未改。若未来证据显示某归属或关系不成立，按 `GOVERNANCE.md` §6.2/§6.3 修订并保留旧图。`L005` 为 `stopped`，不代表问题永久关闭；复评触发条件见 `nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md`。
+> 线归属最初是对 N001–N018 记录的**首次追溯派生**；N019–N026、N029–N042 的归属由 N030/N031/N036/N043 依据其预注册/结果补登记与修正；旧节点原始记录未改。N043 仅补 N036–N042 活动节点/关系与 N019 线表引用，仍不完整迁移 N001–N003、N010–N018、N023–N025、N029、N034–N035 等全部活动。若未来证据显示某归属或关系不成立，按 `GOVERNANCE.md` §6.2/§6.3 修订并保留旧图。`L005` 为 `stopped`，不代表问题永久关闭；复评触发条件见 `nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md`。
 
 ## 3. 关系类型与已登记关系
 
@@ -56,6 +56,16 @@ N001–N018 为首次追溯节点；N020–N026、N029–N035 由 N030/N031/N036
 | N032 → N033 | D/I | N032 审计下一步与 N028 复核缺口引出 N033 运行与自演化设计提案 | `N033 PREREGISTRATION.md` §1；`N032 RESULT.md` §6/§7 |
 | N033 → N034 | D/I | N033 的 E1–E6 核验矩阵/因果干预要求引出 N034 受控闭环对照实验 | `N034 PREREGISTRATION.md` §1；`N033 DESIGN.md` §5/§9 |
 | N034 → N035 | D/I | N034 的受控闭环结果与“科学演化是思维过程”澄清引出 N035 反例/反思/自修订原型 | `N035 PREREGISTRATION.md` §1；`N034 RESULT.md` §7 |
+| N018 → N019 | D 纠正 | N018 地图把系统自身历史标 `non_science_history`；委方纠正后 N019 修正为科学演化对象 | `N019 PREREGISTRATION.md` §1；`N018/N019 RESULT.md` |
+| N032/审计 → N036 | D/I | N032 审计下一步与远端审计 D1–D4 引出 N036 合并修复、N033 九项修订裁决与基线 v7 | `N036 PREREGISTRATION.md` §1；`N032/N036 RESULT.md`；`handoffs/AUDIT-20261225-a21c2f1.md` |
+| N033 → N036 | I/D | N036 消费 N033 REVIEW 九项修订并作裁决；未采纳 N033 设计为权威 | `N036 PREREGISTRATION.md`；`N036 RESULT.md`；`N033 REVIEW.md` |
+| N036 → N037 | D/I | N036 下一步：停止纯治理、推进多候选问题/表示/方法选择；委方“思维过程”要求并行输入 | `N037 PREREGISTRATION.md` §1；`N036 RESULT.md` §7 |
+| N037 → N038 | D/I | N037 审计指出变化固定第 5 次/边际 EIG 耦合；N038 做未知变化时点/全联合 EIG | `N038 PREREGISTRATION.md` §1；`N037 RESULT.md` |
+| N038 → N039 | D/I | N038 审计建议停止同构玩具、拆分 A/B、优先 PR001 固定阴性证据 | `N039 PREREGISTRATION.md` §1；`N038 RESULT.md`；`handoffs/AUDIT-20261225-8b06ae2.md` |
+| N039/审计 + 委方网络定义 → N040 | D（外部主导候选） | N039 审计建议停止 PR001 微调并拆 A/B；委方科研推演网络定义为并行决定性新出处 | `N040 PREREGISTRATION.md` §1；`N039 RESULT.md` |
+| N040 → N041 | D/I | N040 结果下一步：修正网络、AI 使用与上下文反事实 | `N041 PREREGISTRATION.md` §1；`N040 RESULT.md` §7 |
+| N041 + 远端交接 → N042 | D/I | N041 PARTIAL/INCONCLUSIVE 与远端归档任务交接历史重建审计；委方触发执行 | `N042 PREREGISTRATION.md` §1；`handoffs/20261226-network-history-reconstruction.md` |
+| N015/N026/N034/N035/N037/N038/N039 → N040 | I（能力/原型进入清单） | N040 将检查器/固定数据分析/原型脚本登记能力节点并实际探针运行；不等于科学能力 | `N040 PREREGISTRATION.md` §2；`N040 RESULT.md`；`science/network/network.json` |
 | 分支返回 L001 | I | L002–L007 通过/停止结果进入主线规则、判据、基线或复评条件 | 各节点 `RESULT.md`；`BASELINE.md` 升级记录 |
 
 **未知/未证实关系**：不登记为实线；保留为 `GAP/UNKNOWN`，不补造边、权重或完整因果图。
@@ -97,8 +107,15 @@ N001–N018 为首次追溯节点；N020–N026、N029–N035 由 N030/N031/N036
 | N033 | L001 | [`nodes/N033-scientific-evolution-design/PREREGISTRATION.md`](nodes/N033-scientific-evolution-design/PREREGISTRATION.md) | [`nodes/N033-scientific-evolution-design/RESULT.md`](nodes/N033-scientific-evolution-design/RESULT.md) | PASS（限定范围，提案）；运行与自演化详细设计，未采纳 |
 | N034 | L001 | [`nodes/N034-causal-loop-experiment/PREREGISTRATION.md`](nodes/N034-causal-loop-experiment/PREREGISTRATION.md) | [`nodes/N034-causal-loop-experiment/RESULT.md`](nodes/N034-causal-loop-experiment/RESULT.md) | 工程/治理 PASS（限定范围）；科学/经验 `SUPPORTED`（仅合成任务）；最小因果闭环对照 |
 | N035 | L001 | [`nodes/N035-thinking-evolution-prototype/PREREGISTRATION.md`](nodes/N035-thinking-evolution-prototype/PREREGISTRATION.md) | [`nodes/N035-thinking-evolution-prototype/RESULT.md`](nodes/N035-thinking-evolution-prototype/RESULT.md) | 工程/治理 PASS（限定范围）；科学/经验 `SUPPORTED`（仅受控原型）；从空白思维/自修订原型 |
+| N036 | L001 | [`nodes/N036-consistency-merge/PREREGISTRATION.md`](nodes/N036-consistency-merge/PREREGISTRATION.md) | [`nodes/N036-consistency-merge/RESULT.md`](nodes/N036-consistency-merge/RESULT.md) | 工程/治理 PASS（限定）；地图/入口一致性、N033 九项裁决与基线 v7 |
+| N037 | L001 | [`nodes/N037-method-question-selection/PREREGISTRATION.md`](nodes/N037-method-question-selection/PREREGISTRATION.md) | [`nodes/N037-method-question-selection/RESULT.md`](nodes/N037-method-question-selection/RESULT.md) | 工程/治理 PASS（限定）；科学/经验 `SUPPORTED`（仅受控原型）；方法/问题选择 |
+| N038 | L001 | [`nodes/N038-full-joint-change-detection/PREREGISTRATION.md`](nodes/N038-full-joint-change-detection/PREREGISTRATION.md) | [`nodes/N038-full-joint-change-detection/RESULT.md`](nodes/N038-full-joint-change-detection/RESULT.md) | 工程/治理 PASS（限定）；科学/经验 `SUPPORTED`（仅合成任务）；全联合变化检测/EIG |
+| N039 | L001 | [`nodes/N039-pr001-method-selection/PREREGISTRATION.md`](nodes/N039-pr001-method-selection/PREREGISTRATION.md) | [`nodes/N039-pr001-method-selection/RESULT.md`](nodes/N039-pr001-method-selection/RESULT.md) | 工程/治理 PASS（限定）；科学/经验 `SUPPORTED`（仅 PR001 固定数据）；候选方法选择 |
+| N040 | L001 | [`nodes/N040-research-network-core/PREREGISTRATION.md`](nodes/N040-research-network-core/PREREGISTRATION.md) | [`nodes/N040-research-network-core/RESULT.md`](nodes/N040-research-network-core/RESULT.md) | 工程/治理 PASS（限定）；科研推演网络种子、查询与能力清单；科学/经验 N/A |
+| N041 | L001 | [`nodes/N041-network-use-counterfactual/PREREGISTRATION.md`](nodes/N041-network-use-counterfactual/PREREGISTRATION.md) | [`nodes/N041-network-use-counterfactual/RESULT.md`](nodes/N041-network-use-counterfactual/RESULT.md) | 工程/治理 PARTIAL（1/1 复核 PARTIAL）；科学/经验 `INCONCLUSIVE`；AI 上下文反事实负向/限域 |
+| N042 | L001 | [`nodes/N042-history-reconstruction-audit/PREREGISTRATION.md`](nodes/N042-history-reconstruction-audit/PREREGISTRATION.md) | [`nodes/N042-history-reconstruction-audit/RESULT.md`](nodes/N042-history-reconstruction-audit/RESULT.md) | 工程/治理 PASS（限定）；科学/经验 N/A；N001–N041 历史重建证据审计与迁移建议 |
 
-N019–N021、N030 为 PARTIAL 停止记录；N029 为协作协议修订；`N027`/`N028` 是 handoff 任务编号，不是本表节点；当前状态以 `CURRENT.md`/`README.md` 与固定节点结果为准。
+N019–N021、N030 为 PARTIAL 停止记录；N032、N041 为 PARTIAL；N029 为协作协议修订；`N027`/`N028` 是 handoff 任务编号，不是本表节点；N036–N042 已由 N043 补登记（N043 自身尚未入图）；当前状态以 `CURRENT.md`/`README.md` 与固定节点结果为准。
 
 ## 3.2 科研成果与方法资产
 
@@ -110,6 +127,7 @@ N019–N021、N030 为 PARTIAL 停止记录；N029 为协作协议修订；`N027
 | 受控后继经验周期 N026 | PR001 固定数据上 C 调整 OLS 检验得到 `REFUTED`；仅限固定合成数据与预注册规则 | [N026 RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)、[EXPERIMENT](nodes/N026-pr001-successor-cycle/EXPERIMENT.md)、[results.json](nodes/N026-pr001-successor-cycle/results.json) |
 | 证据与基线 v1–v5 | 完整 commit+SHA-256；基线版本升级/回退与历史保留；v6 由 N031 承接 N030 PARTIAL 依规则建立；v7 由 N036 后续建立 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[BASELINE.md](BASELINE.md)、[N014 RESULT](nodes/N014-baseline-v1/RESULT.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N023 RESULT](nodes/N023-science-collab/RESULT.md)、[N031 RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md) |
 | 根项目科研资产索引 | 科研内容/方法经验/审计入口 | [science/README.md](science/README.md) |
+| 科研推演网络与历史迁移 N040–N043 | 网络种子/只读查询/能力探针；N042 审计与 N043 迁入 N032/N033/N036–N042 活动节点、关系与能力继承；仍非完整历史 | [science/network/README.md](science/network/README.md)、[network.json](science/network/network.json)、[N040 RESULT](nodes/N040-research-network-core/RESULT.md)、[N042 RESULT](nodes/N042-history-reconstruction-audit/RESULT.md)、[N043 RESULT](nodes/N043-history-network-map-migration/RESULT.md) |
 
 - 这些成果/方法挂在 L001–L007 演化线中；不新增虚构边/权重。方法 `MW-001` 尚未在本仓库实际复用，不得标 `REUSED`；节点如需继承，按 `GOVERNANCE.md` §2.2/模板 §13 记录。
 
@@ -118,11 +136,12 @@ N019–N021、N030 为 PARTIAL 停止记录；N029 为协作协议修订；`N027
 | ID | 内容 | 状态/边界 |
 |---|---|---|
 | GAP-01 | 首个真实领域/子项目应用科学主线尚未开始；当前科学演化对象是根系统自身机制 | 不是“无科学演化”；未来从真实领域问题开启候选/支线 |
-| GAP-02 | E6b（系统自主生成并选择至少部分后继）尚无真实经验周期检验 | X1–X4 仅为规则盲评；N001–N018 多由外部纠正/审计触发；N026 在 PR001 固定数据记录候选选择与 `REFUTED` 经验周期，N034/N035 仅合成/玩具机制证据，E6b 仍仅 `partial`，仍缺无前史独立窗口与多轮自主选择证据 |
+| GAP-02 | E6b（系统自主生成并选择至少部分后继）尚无真实经验周期检验 | X1–X4 仅为规则盲评；N001–N018 多由外部纠正/审计触发；N026 在 PR001 固定数据记录候选选择与 `REFUTED` 经验周期，N034/N035/N037/N038 仅合成/玩具机制证据，N041 AI 反事实为 `INCONCLUSIVE`，E6b 仍仅 `partial`，仍缺无前史独立窗口与多轮自主选择证据 |
 | GAP-03 | §58 五问吸收为 `INCONCLUSIVE`，无已记录失败/决策改变证据 | 暂不吸收；复评触发见 N011 `EVALUATION-FIXED.md` |
 | GAP-04 | N013 文档检查器存在 fail-open 及 D6–D9 漏检（阅读顺序、语义措辞、短哈希、来源段缺失） | N015 已测边界；若升级基线须按规则候选改进，不能以检查器通过替代独立复核 |
 | GAP-05 | N001–N003 复核轮次 3/2/2 对预算 1/1/1，历史偏差未追认 | 保留原记录，不追溯补造；后续遵守 §5.5 |
 | GAP-06 | L001–L007 线归属为对既有节点的追溯派生，旧节点原记录未包含 line_id | 关系证据见上表；如证据不足按 §6.2/§6.3 修订并保留旧图 |
+| GAP-07 | 科研推演网络仍非完整历史：N032/N033/N036–N042 活动已迁入，但 N001–N003、N010–N018、N023–N025、N029、N034–N035 等缺完整活动节点；N043 自身未入图/网；N015/N040 网络工具与 N041 反事实工具未入能力清单 | 见 N042 审计与 N043 迁移；后续按固定证据逐项迁移，不补造边/能力 |
 
 ## 5. 维护与权威
 

@@ -19,7 +19,7 @@ git branch --show-current
 
 - **元目标/根科学问题**：见 `CHARTER.md`；根问题“科学演化系统如何实现自主、持续的科学演化？”
 - **运行模式**：科学演化系统自身的规则/判据/证据/基线演化就是当前科学演化内容；不是等待“空”子项目才成立。
-- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029–N040 见本文件节点状态；`PROJECT_MAP` 地图登记范围为 N001–N018 与 N020–N026、N029–N035（N036–N040 自身未入地图；N027/N028 为 handoff 任务编号，不是节点）。
+- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029–N043 见本文件节点状态；`PROJECT_MAP` 地图登记范围为 N001–N026、N029–N042（N043 当前实施、尚未入图；N027/N028 为 handoff 任务编号，不是节点）。
 - **领域/子项目应用线**：尚未开始（`GAP-01`）；首个真实领域问题出现时按 `GOVERNANCE.md` §6.3 从候选线/支线进入。
 
 ## 已确立科研事实与边界
@@ -31,7 +31,7 @@ git branch --show-current
 | 证据绑定 | 强制完整 40 位 commit + 路径 + 64 位小写 SHA-256；哈希仅证明内容/版本一致，不证明结论成立 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[N007/N008 RESULT](nodes/N008-hash-template-fix/RESULT.md) |
 | 拒绝性判断 | 不得以当前规则/复核通过/当前无证据作为不可变边界；拒绝须给出当前依据、否证/反例条件、复评触发 | [GOVERNANCE.md](GOVERNANCE.md) §6.4、[N009 RESULT](nodes/N009-revision-openness/RESULT.md) |
 | 首个经验周期 | 固定快照缺陷注入：检查器检出 D1–D5（断链/坏 SHA-256/缺 RESULT/状态不一致/过期占位词），未检出 D6–D9（阅读顺序/语义措辞/短哈希/上游来源段缺失）；`SUPPORTED` 仅限九类与固定快照 | [N015 EXPERIMENT](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json) |
-| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018，并补登记 N020–N026、N029–N035（N027/N028 为 handoff 任务非节点）；E/D/I/N 关系与 GAP-01–06；v6 归因与地图覆盖由 N036 合并修复 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N031 RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)、[N036 RESULT](nodes/N036-consistency-merge/RESULT.md) |
+| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018，并补登记 N019–N026、N029–N042（N027/N028 为 handoff 任务非节点）；E/D/I/N 关系与 GAP-01–07；v6 归因与地图覆盖由 N036 合并修复，N043 补 N036–N042 与 N019 线表引用 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N031 RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)、[N036 RESULT](nodes/N036-consistency-merge/RESULT.md)、[N043 RESULT](nodes/N043-history-network-map-migration/RESULT.md) |
 | 基线 | 基线 v1→v6 演化；N036 按升级规则建立 v7 并保留 v6；升级/回退须按 `BASELINE.md` | [BASELINE.md](BASELINE.md) |
 
 ## 当前未解问题 / GAP
@@ -42,6 +42,7 @@ git branch --show-current
 - `GAP-04` N013 检查器 fail-open 与 D6–D9 漏检；N015 已测边界，检查器通过不能替代独立复核。
 - `GAP-05` N001–N003 复核轮次 3/2/2 对预算 1/1/1，历史偏差未追认。
 - `GAP-06` L001–L007 线归属为对既有 N001–N018 节点记录的追溯派生，旧记录未含 line_id。
+- `GAP-07` 网络仍非完整历史：N032/N033/N036–N042 活动已迁入，但 N001–N003、N010–N018、N023–N025、N029、N034–N035 等缺完整活动节点；N043 自身未入图/网；N015/N040/N041 工具未入能力清单。
 - 详见 [PROJECT_MAP.md](PROJECT_MAP.md) §4。
 
 ## 科研方法资产（当前输入）

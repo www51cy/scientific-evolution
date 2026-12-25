@@ -59,6 +59,18 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn("E6b", p.stdout)
         self.assertIn("INCOMING:", p.stdout)
 
+    def test_history_migration_nodes_and_path(self):
+        p = run("path", "--to", "N042")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("N040 --derives--> N041", p.stdout)
+        self.assertIn("N041 --informs--> N042", p.stdout)
+        n = run("node", "--id", "N036")
+        self.assertEqual(n.returncode, 0, n.stderr)
+        self.assertIn("N036", n.stdout)
+        pos = run("position")
+        self.assertIn("N036–N042", pos.stdout)
+        self.assertIn("N043 自身未入网", pos.stdout)
+
     def test_unknown_capability_fails(self):
         p = run("verify-capabilities", "--id", "NO_SUCH_CAP")
         self.assertNotEqual(p.returncode, 0)
