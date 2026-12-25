@@ -18,7 +18,7 @@ git branch --show-current
 ## 当前状态摘要
 
 - N001–N015 均已裁定或按预算停止；当前没有遗留进行中的节点（N012–N015 已收尾，见各自 `RESULT.md`）。
-- 现行元目标：见 `CHARTER.md`（已去掉“自主”，要求每个新开始有可核验出处）。
+- 现行元目标：见 `CHARTER.md`（要求“自主、持续实现科学演化”，同时要求每个新开始有可核验出处；N016 修订）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
 - 当前周期参照基线：`BASELINE.md` v1（固定提交 `9b106f949938ed8d486655993f1691b17f88d01c`；可依证据升级/回退，不是永久冻结）。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
@@ -42,6 +42,7 @@ git branch --show-current
 | N013 | `PASS`；角色默认只读规则与文档校验器（`tools/check_docs.py`；见 `nodes/N013-root-docs-check/RESULT.md`） |
 | N014 | `PASS`；基线 v1 与升级/回退规则（`BASELINE.md`；见 `nodes/N014-baseline-v1/RESULT.md`） |
 | N015 | `PASS`；首个经验周期：检查器检出边界实验（科学/经验 `SUPPORTED`，仅限九类缺陷与固定快照；见 `nodes/N015-first-empirical-cycle/RESULT.md`） |
+| N016 | `PENDING`；恢复自主与出处双维度并拆分 E6（待独立复核） |
 
 ## 未决/暂定判断
 
