@@ -2,7 +2,7 @@
 
 > **对象契约**：类型=项目内操作性定义；初衷=为判断候选过程是否属于科学演化提供可复核判据；职责=定义必要条件、边界、分类方法、反证与修订条款；边界=不宣称穷尽一切可能的科学演化形式，不裁定具体机制（包括版本控制）是否足够，不替代后续治理与结构文档。
 >
-> **状态**：N006 修订产物（工程/治理 `PASS`；独立上下文 AI 复核，非外部人类审计；N004/N005 为未通过前置记录）；见 N006 [RESULT](nodes/N006-provenance-completion/RESULT.md) 与 [REVIEW](nodes/N006-provenance-completion/REVIEW.md)。
+> **状态**：N007 修订稿（增加强制 commit + SHA-256 证据引用规则引用，待独立复核）；基础为 N006 修订产物，见 [N007 PREREGISTRATION](nodes/N007-hash-evidence-binding/PREREGISTRATION.md) 与 N006 [RESULT](nodes/N006-provenance-completion/RESULT.md)。
 
 ## 1. 目的与性质
 
@@ -123,7 +123,7 @@
 对候选过程：
 
 1. 声明分析单元与系统边界（第 2.1 节），并固定其代码、数据与证据版本；
-2. 收集可核验事实，标明证据状态：  
+2. 收集可核验事实，标明证据状态；证据引用须按 `GOVERNANCE.md` §4.1 绑定完整 commit/版本、路径与 SHA-256（哈希一致只证明内容/版本一致，不证明结论成立或科学演化）：  
    - `DOCUMENTED`：可回链到固定版本文件或提交；  
    - `REPRODUCED`：当前环境可复算或重生成；  
    - `REPORTED`：仅有报告、对话或外部转述，仓库内不可回链；  

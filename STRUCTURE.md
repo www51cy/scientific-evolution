@@ -2,7 +2,7 @@
 
 > **对象契约**：类型=结构职责说明；初衷=明确顶层仓库与子项目的职责、证据衔接与变更条件；职责=说明什么工作放哪一层、证据如何固定与引用；边界=不裁定具体研究领域问题，不预判子项目间关系或价值，不把结构视为科学演化证据。
 >
-> **状态**：N003 产物（工程/治理 `PASS`；独立上下文 AI 复核，非外部人类审计）；来源见 [nodes/N003-structure/PREREGISTRATION.md](nodes/N003-structure/PREREGISTRATION.md)。
+> **状态**：N007 修订稿（SHA-256 强制证据绑定，待独立复核）；基础为 N003 产物，见 [N007 PREREGISTRATION](nodes/N007-hash-evidence-binding/PREREGISTRATION.md)。
 
 ## 1. 结构原则
 
@@ -46,24 +46,26 @@
 
 3.1 原始证据保留在子项目固定版本中；顶层只保存引用、裁定与必要摘要，不复制覆盖原始证据。（来源：GOVERNANCE §4.1、§4.3）
 
-3.2 跨仓库证据引用格式：
+3.2 跨仓库证据引用格式（SHA-256 强制，非可选）：
 
 ```text
-<subproject>@<40位完整commit SHA>:<path>[#sha256:<file hash>]
+<subproject>@<40位完整commit SHA>:<path>#sha256:<64位小写十六进制>
 ```
 
 - `<commit>` 必须为完整 40 位提交哈希，不得用短哈希、分支名或工作区替代；
 - `<subproject>` 通过引用所在顶层提交的 `.gitmodules` 与 gitlink（或等价仓库地址记录）解析到具体仓库；文档中应可回链到该顶层提交；
-- 文件哈希算法为 SHA-256，必要时附上。
+- `#sha256:` 必须附上，算法为 SHA-256，对固定提交中的文件字节计算，64 位小写十六进制；不得省略或标为“必要时”；
+- 多个证据文件须逐一引用；`SHA256SUMS` 清单自身也必须按此格式绑定 SHA-256，清单条目可用于核验同提交中的对应文件（规则见 `GOVERNANCE.md` §4.1.1）。
 
-示例（固定证据）：
+示例（固定证据，哈希经 `git show <commit>:<path> | sha256sum` 计算）：
 
 ```text
-scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:preregistrations/PR001.md
-scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/result.json
+scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:preregistrations/PR001.md#sha256:a01e623206dd263019e2f2bf030ac4dd42dcca4e8e560715888615f7bb2203ab
+scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/result.json#sha256:5e7d49fc84dd274c4fd25f98c809fbe78229e00adcda20374e775f1025be2d34
+scientific_evolution_pilot@52cd4c1cf7a5560c6321bbde7caf8c706b46727c:evidence/PR001/SHA256SUMS#sha256:091206cdaf7d6a19d431d5d6a3a5c5bd6089625454f1c76d7e8b0ed8cc8441c2
 ```
 
-（来源：GOVERNANCE §4.1；格式与哈希算法为实现选择）
+（来源：GOVERNANCE §4.1、§4.1.1；具体路径解析与示例选择为实现选择）
 
 3.3 证据状态沿用 `DOCUMENTED` / `REPRODUCED` / `REPORTED` / `INFERRED` / `UNKNOWN`，不得互相替代。仅有分支、工作区或未固定时间的版本不得作为固定证据；须先固定提交，否则相关引用不属于固定证据；仅有报告、对话或外部转述才记为 `REPORTED`，无证据记为 `UNKNOWN`。（来源：DEFINITION §6）
 
