@@ -48,7 +48,7 @@ git branch --show-current
 | N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3；见 `nodes/N018-map-lines/RESULT.md`） |
 | N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正（见 `nodes/N019-map-actual-evolution/RESULT.md`） |
 | N020 | `PARTIAL` 停止；地图证据字段与入口状态修复（见 `nodes/N020-map-evidence-fix/RESULT.md`） |
-| N021 | `PENDING`；N020 残留入口矛盾与升级表述修复（待独立复核） |
+| N021 | `PARTIAL` 停止；N020 残留入口矛盾与升级表述修复（见 `nodes/N021-entry-fix/RESULT.md`） |
 
 ## 未决/暂定判断
 
