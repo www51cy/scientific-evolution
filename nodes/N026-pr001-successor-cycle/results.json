@@ -1,0 +1,50 @@
+{
+  "abs_diff_to_randomized": 0.629935,
+  "adjusted": {
+    "ci_high": -0.073007,
+    "ci_low": -1.035108,
+    "coef_c": 2.081978,
+    "coef_x_adjusted": -0.554057,
+    "intercept": -0.026256,
+    "n": 200,
+    "rss": 220.34921,
+    "se_x": 0.245434,
+    "sigma2": 1.118524
+  },
+  "conditions": {
+    "ci_high_below_0_5": true,
+    "shrink_within_threshold": false
+  },
+  "crude_obs_diff_fixed_json": 1.086782,
+  "crude_obs_diff_recomputed": 1.086782,
+  "inputs": {
+    "observational.csv": {
+      "matches_expected": true,
+      "path": "scientific_evolution_pilot/evidence/PR001/observational.csv",
+      "sha256": "77910e24d858e96f987ec379951f50738ff895bfc94baf3a40dbfe09964c041f"
+    },
+    "randomized.csv": {
+      "matches_expected": true,
+      "path": "scientific_evolution_pilot/evidence/PR001/randomized.csv",
+      "sha256": "030488ae2f9dede1a4799313395f4ada4746c306dbbfcc3fc637ca80ffd6177e"
+    },
+    "result.json": {
+      "matches_expected": true,
+      "path": "scientific_evolution_pilot/evidence/PR001/result.json",
+      "sha256": "5e7d49fc84dd274c4fd25f98c809fbe78229e00adcda20374e775f1025be2d34"
+    }
+  },
+  "node": "N026",
+  "notes": "ground_truth field in result.json is not read or used for adjudication",
+  "observational_n": 200,
+  "randomized_diff_fixed_json": 0.075878,
+  "randomized_diff_recomputed": 0.075878,
+  "randomized_n": 400,
+  "reason": "pre-registered N026 rule applied",
+  "thresholds": {
+    "effect_threshold": 0.5,
+    "shrink_threshold": 0.510904,
+    "z": 1.96
+  },
+  "verdict": "REFUTED"
+}
