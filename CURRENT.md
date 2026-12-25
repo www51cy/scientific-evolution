@@ -32,7 +32,7 @@ git branch --show-current
 | 拒绝性判断 | 不得以当前规则/复核通过/当前无证据作为不可变边界；拒绝须给出当前依据、否证/反例条件、复评触发 | [GOVERNANCE.md](GOVERNANCE.md) §6.4、[N009 RESULT](nodes/N009-revision-openness/RESULT.md) |
 | 首个经验周期 | 固定快照缺陷注入：检查器检出 D1–D5（断链/坏 SHA-256/缺 RESULT/状态不一致/过期占位词），未检出 D6–D9（阅读顺序/语义措辞/短哈希/上游来源段缺失）；`SUPPORTED` 仅限九类与固定快照 | [N015 EXPERIMENT](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json) |
 | 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018 并补登记 N020–N026、N029；E/D/I/N 关系与 GAP-01–06；线规则与旧线保留 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N030 RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md) |
-| 基线 | 基线 v1→v5 演化；N030 按升级规则建立 v6 并保留 v5；升级/回退须按 `BASELINE.md` | [BASELINE.md](BASELINE.md) |
+| 基线 | 基线 v1→v6 演化；N031 按升级规则建立 v6 并保留 v5；升级/回退须按 `BASELINE.md` | [BASELINE.md](BASELINE.md) |
 
 ## 当前未解问题 / GAP
 
@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029 已裁定；N030 复核 PARTIAL 停止；N031 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）。
+- **科学节点状态**：N001–N026、N029、N031 已裁定；N030 复核 PARTIAL 停止；当前无实施中节点。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -93,4 +93,4 @@ git branch --show-current
 | N026 | `PASS`（工程/治理，限定范围）；科学/经验 `REFUTED`；由 PR001 阴性结果驱动的后继经验周期，独立复核通过（见 [RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
 | N029 | `PASS`（限定范围）；按 chatgpt_asm 模式修正 handoff 索引状态协议，独立复核通过（见 [RESULT](nodes/N029-handoff-state-protocol/RESULT.md)） |
 | N030 | `PARTIAL`；地图 N025/N029 线归属与节点结果冲突，独立复核阻断，未建基线 v6（见 [RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md)） |
-| N031 | `PENDING`；修正 N025/N029 地图线归属并建立基线 v6（保留 v5），待独立复核（见 [RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
+| N031 | `PASS`（限定范围）；修正 N025/N029 地图线归属并建立基线 v6（保留 v5），独立复核通过（见 [RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
