@@ -16,8 +16,9 @@ DATA = Path(__file__).resolve().parent / "network.json"
 REF_RE = re.compile(r"^([0-9a-f]{40}):([^#]+)#sha256:([0-9a-f]{64})$")
 
 
-def load():
-    return json.loads(DATA.read_text(encoding="utf-8"))
+def load(path=None):
+    p = Path(path) if path else DATA
+    return json.loads(p.read_text(encoding="utf-8"))
 
 
 def index(net):
@@ -44,6 +45,10 @@ def cmd_position(net):
         print(f"  - {b['id']} [{b['status']}]: {b['title']} — {b['reason']}")
     print("VERIFIED_CAPABILITIES:", ", ".join(pos["verified_capabilities"]))
     print("PROTOTYPE_CAPABILITIES:", ", ".join(pos["prototype_capabilities"]))
+    if net.get("meta", {}).get("known_gaps"):
+        print("KNOWN_GAPS:")
+        for gap in net["meta"]["known_gaps"]:
+            print("  -", gap)
 
 
 def cmd_path(net, target):
@@ -152,7 +157,7 @@ def validate(net, check_hashes=True):
         if e.get("from") not in nodes_by_id or e.get("to") not in nodes_by_id:
             errors.append(f"edge endpoint missing: {e}")
     for b in net.get("branches", []):
-        for ref in b.get("node_refs", []):
+        for ref in b.get("node_refs", []) + b.get("origin_refs", []):
             if ref not in nodes_by_id:
                 errors.append(f"branch {b.get('id')} unknown node {ref}")
     # reachability from ROOT for non-capability nodes
@@ -193,13 +198,14 @@ def validate(net, check_hashes=True):
 
 
 def cmd_verify_capabilities(net, only=None):
-    cache = {}
+    matched = 0
     failed = 0
     for n in net["nodes"]:
         if n["kind"] != "capability":
             continue
         if only and n["id"] != only:
             continue
+        matched += 1
         for cmd in n.get("probe_commands", []):
             p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
             ok = p.returncode == 0
@@ -208,6 +214,9 @@ def cmd_verify_capabilities(net, only=None):
                 failed += 1
                 if p.stderr:
                     print(p.stderr[-1000:])
+    if only and matched == 0:
+        print(f"UNKNOWN capability: {only}")
+        return 1
     if failed:
         print(f"FAIL: {failed} capability probes failed")
         return 1
@@ -217,6 +226,7 @@ def cmd_verify_capabilities(net, only=None):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--network", default=str(DATA))
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("position")
     p = sub.add_parser("path"); p.add_argument("--to", required=True)
@@ -228,7 +238,7 @@ def main():
     sub.add_parser("validate")
     p = sub.add_parser("verify-capabilities"); p.add_argument("--id")
     args = parser.parse_args()
-    net = load()
+    net = load(args.network)
     if args.cmd == "position": cmd_position(net)
     elif args.cmd == "path": return cmd_path(net, args.to)
     elif args.cmd == "branches": cmd_branches(net)

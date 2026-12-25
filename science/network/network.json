@@ -3,7 +3,13 @@
     "version": "0.1",
     "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection"
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection",
+    "known_gaps": [
+      "种子网络，非完整历史迁移；未迁移节点/关系保持缺失，不补造",
+      "E6b 仅 partial；无开放候选生成/无前史窗口验证",
+      "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
+      "N036–N041 等后续节点未全部入网/地图；迁移需逐项固定证据"
+    ]
   },
   "nodes": [
     {
@@ -776,7 +782,7 @@
       "origin_refs": [
         "Q_E6B"
       ],
-      "reason": "N034–N038 在合成/受控环境检验因果闭环、思维自修订、方法/问题选择与全联合推断；限域 SUPPORTED，不构成真实科学或 E6b met",
+      "reason": "N034/N035/N037/N038 在合成/受控环境检验因果闭环、思维自修订、方法/问题选择与全联合推断；限域 SUPPORTED，不构成真实科学或 E6b met",
       "node_refs": [
         "BR_PROTO",
         "R_N034",
@@ -791,7 +797,7 @@
       "status": "open_partial",
       "origin_refs": [
         "ROOT",
-        "DEFINITION.md"
+        "C_DEF"
       ],
       "reason": "尚无开放式候选生成/无前史窗口验证；E6b 仅 partial",
       "node_refs": [
@@ -813,7 +819,7 @@
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验与 N034–N038 受控机制原型；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；当前重建重点转向科研推演网络与可执行能力继承。",
+    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验与 N034/N035/N037/N038 受控机制原型；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；当前重建重点转向科研推演网络与可执行能力继承。",
     "open_questions": [
       "Q_E6B",
       "Q_DOMAIN"
