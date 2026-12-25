@@ -1,0 +1,187 @@
+{
+  "arms": {
+    "A": {
+      "by_hypothesis": {
+        "H0": {
+          "map_accuracy": 0.5,
+          "mean_final_entropy": 1.092012,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.336855,
+          "n": 20
+        },
+        "H1": {
+          "map_accuracy": 0.75,
+          "mean_final_entropy": 0.77552,
+          "mean_steps_to_0.9": 19.95,
+          "mean_true_post": 0.632398,
+          "n": 20
+        },
+        "H2": {
+          "map_accuracy": 0.65,
+          "mean_final_entropy": 0.716139,
+          "mean_steps_to_0.9": 18.5,
+          "mean_true_post": 0.621211,
+          "n": 20
+        },
+        "H3": {
+          "map_accuracy": 0.45,
+          "mean_final_entropy": 0.982618,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.442951,
+          "n": 20
+        }
+      },
+      "map_accuracy": 0.5875,
+      "mean_final_entropy": 0.891572,
+      "mean_steps_to_0.9": 20.1125,
+      "mean_true_post": 0.508354,
+      "n_tasks": 80
+    },
+    "B": {
+      "by_hypothesis": {
+        "H0": {
+          "map_accuracy": 0.15,
+          "mean_final_entropy": 1.231034,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.247544,
+          "n": 20
+        },
+        "H1": {
+          "map_accuracy": 0.6,
+          "mean_final_entropy": 1.162702,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.396999,
+          "n": 20
+        },
+        "H2": {
+          "map_accuracy": 0.55,
+          "mean_final_entropy": 1.174609,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.413625,
+          "n": 20
+        },
+        "H3": {
+          "map_accuracy": 0.5,
+          "mean_final_entropy": 1.214679,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.335822,
+          "n": 20
+        }
+      },
+      "map_accuracy": 0.45,
+      "mean_final_entropy": 1.195756,
+      "mean_steps_to_0.9": 21.0,
+      "mean_true_post": 0.348498,
+      "n_tasks": 80
+    },
+    "C": {
+      "by_hypothesis": {
+        "H0": {
+          "map_accuracy": 0.2,
+          "mean_final_entropy": 1.154801,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.280709,
+          "n": 20
+        },
+        "H1": {
+          "map_accuracy": 0.5,
+          "mean_final_entropy": 1.13002,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.358078,
+          "n": 20
+        },
+        "H2": {
+          "map_accuracy": 0.9,
+          "mean_final_entropy": 1.051971,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.507531,
+          "n": 20
+        },
+        "H3": {
+          "map_accuracy": 0.45,
+          "mean_final_entropy": 1.199384,
+          "mean_steps_to_0.9": 21.0,
+          "mean_true_post": 0.351502,
+          "n": 20
+        }
+      },
+      "map_accuracy": 0.5125,
+      "mean_final_entropy": 1.134044,
+      "mean_steps_to_0.9": 21.0,
+      "mean_true_post": 0.374455,
+      "n_tasks": 80
+    }
+  },
+  "counterfactual_policy_sensitivity": {
+    "changed_decisions": 156,
+    "mean_true_post_l1_diff_under_outcome_flip": 0.117256,
+    "policy_sensitivity": 0.0975,
+    "total_decisions": 1600
+  },
+  "criteria": {
+    "A_entropy_lower_than_B_by_0.10": true,
+    "A_entropy_lower_than_C_by_0.10": true,
+    "A_map_higher_than_B_by_0.05": true,
+    "A_map_higher_than_C_by_0.05": true,
+    "policy_sensitivity_at_least_0.05": true
+  },
+  "limits": "controlled synthetic hypothesis-selection test; not real-domain science, not E6b met",
+  "node": "N034",
+  "parameters": {
+    "action_seed_base": 2000000,
+    "actions": 8,
+    "budget": 20,
+    "env_seed_base": 1000000,
+    "hypotheses": [
+      "H0",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "n_tasks": 80,
+    "probs": {
+      "H0": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "H1": [
+        0.5,
+        0.7,
+        0.3,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "H2": [
+        0.5,
+        0.3,
+        0.7,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "H3": [
+        0.5,
+        0.5,
+        0.5,
+        0.7,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "seed_start": 1000
+  },
+  "verdict": "SUPPORTED"
+}

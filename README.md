@@ -53,6 +53,7 @@
 | N031 修正 N025/N029 地图线归属并完成基线 v6 | [PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md)、[BASELINE.md](BASELINE.md)、[CURRENT.md](CURRENT.md) | `PASS`（限定范围）；修正归属、建立基线 v6（保留 v5），独立复核通过（[RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
 | N032 全项目完整性审计 | [README.md](README.md)、[CURRENT.md](CURRENT.md)、全根仓库跟踪树及节点/接力/工具记录 | `PARTIAL`（限定范围）；修复派生入口遗漏；未执行本地检查器/测试，待独立复核（[RESULT](nodes/N032-repository-integrity-audit/RESULT.md)） |
 | N033 科学演化运行与自演化详细设计 | [DESIGN.md](nodes/N033-scientific-evolution-design/DESIGN.md) | `PASS`（限定范围，提案）；运行与自演化详细设计，独立上下文复核通过，未采纳（[RESULT](nodes/N033-scientific-evolution-design/RESULT.md)） |
+| N034 最小因果闭环与结果驱动后继对照实验 | [EXPERIMENT.md](nodes/N034-causal-loop-experiment/EXPERIMENT.md)、[results.json](nodes/N034-causal-loop-experiment/results.json) | `PENDING`；合成任务 `SUPPORTED`（阶段），待独立复核（[RESULT](nodes/N034-causal-loop-experiment/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -104,6 +105,7 @@ nodes/N030-baseline-v6-map-sync/          基线 v6 与 PROJECT_MAP 补登记：
 nodes/N031-baseline-v6-map-fix/            修正 N025/N029 地图归属与基线 v6：预注册、复核、结果
 nodes/N032-repository-integrity-audit/   全项目完整性审计：预注册、结果、待独立复核
 nodes/N033-scientific-evolution-design/  科学演化运行与自演化详细设计：预注册、DESIGN、复核、结果
+nodes/N034-causal-loop-experiment/       最小因果闭环与结果驱动后继对照实验：预注册、脚本、结果
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
