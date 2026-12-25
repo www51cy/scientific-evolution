@@ -38,6 +38,7 @@ git branch --show-current
 | N010 | `PARTIAL` 停止；§58 五问评估 `INCONCLUSIVE` |
 | N011 | `PASS`；修复评估精度，最终裁定 `INCONCLUSIVE` |
 | N012 | `PASS`；远端多窗口协作入口（CURRENT/HANDOFF/AGENTS/GOVERNANCE；见 `nodes/N012-multi-window-collaboration/RESULT.md`） |
+| N013 | `PENDING`；角色默认只读规则与文档校验器（待独立复核） |
 
 ## 未决/暂定判断
 
