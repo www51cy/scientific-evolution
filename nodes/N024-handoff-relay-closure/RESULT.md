@@ -26,8 +26,8 @@
 - 独立复核报告：[`handoffs/N024-independent-review-result.md`](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)，固定引用 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63:handoffs/N024-independent-review-result.md#sha256:fd60d27be1fe98da4025ea4fa841259eedd19459c1005ef1f9c5983060234385`。
 - 报告提交：`db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`。
 - 复核者声明：独立上下文 AI 复核，未参与 N024 起草/实施；非外部人类/第三方审计。
-- 复核报告对固定实施提交 `24e1e47` 记录 `python3 -B tools/check_docs.py` 通过，输出为 `OK: links, evidence hash refs, node files and status tables valid`，并记录 `python3 -B -m unittest tools.test_check_docs -v` 通过（5 tests OK）。
-- **证据不一致已核实为记录误读，而非报告缺陷**：复核任务固定提交 `1eba228472fb8bfcc8fd14de4aedc8251c100ce3` 的 `handoffs/N024-independent-review.md`（`1eba228472fb8bfcc8fd14de4aedc8251c100ce3:handoffs/N024-independent-review.md#sha256:523ea3d066b742fa847bf1095da3afe813ef362590dff19677381b6dc26a87eb`）第 31 行要求 `tools.test_check_docs`；复核报告 `db941cb` 第 23 行同样写 `tools.test_check_docs`。报告中不存在 `tools.test_docs` 命令。合并后若干记录（如 `390aeda`）写成“报告记录 `tools.test_docs`”，该转述不成立；旧提交保留，更正见 §7。
+- 复核报告对固定实施提交 `24e1e4768a26711d249891496c0e11dbc30719bc` 记录 `python3 -B tools/check_docs.py` 通过，输出为 `OK: links, evidence hash refs, node files and status tables valid`，并记录 `python3 -B -m unittest tools.test_check_docs -v` 通过（5 tests OK）。
+- **证据不一致已核实为记录误读，而非报告缺陷**：复核任务固定提交 `1eba228472fb8bfcc8fd14de4aedc8251c100ce3` 的 `handoffs/N024-independent-review.md`（`1eba228472fb8bfcc8fd14de4aedc8251c100ce3:handoffs/N024-independent-review.md#sha256:523ea3d066b742fa847bf1095da3afe813ef362590dff19677381b6dc26a87eb`）第 31 行要求 `tools.test_check_docs`；复核报告 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63` 第 23 行同样写 `tools.test_check_docs`。报告中不存在 `tools.test_docs` 命令。合并后若干记录（如 `390aeda20e37565c600e6e7dea6d9183dc8ec224`）写成“报告记录 `tools.test_docs`”，该转述不成立；旧提交保留，更正见 §7。
 - 本轮在当前完整 `main` 工作树实际复跑（固定提交 `ad0aba8da260d4facee0f942155667046b708ac4`；`tools/check_docs.py` 为 `ad0aba8da260d4facee0f942155667046b708ac4:tools/check_docs.py#sha256:8b49f157619109a090621bf26f48581571fbbae93e7e9e44a5b63e050e1952ed`，`tools/test_check_docs.py` 为 `ad0aba8da260d4facee0f942155667046b708ac4:tools/test_check_docs.py#sha256:15ddd4b969fd7dbadf383f3244fbf2fbec6498cc388e8b37f1812c00ac1c273f`）：
 
   ```text
@@ -76,8 +76,8 @@
 
 ## 7. 修订记录：旧裁定 → 新裁定
 
-- **旧状态（保留）**：合并后主线提交 `ad0aba8da260d4facee0f942155667046b708ac4` 中，本文件 §5 记为 `PARTIAL`（“独立复核建议 LIMITED PASS；单测命令证据待纠正并在完整 main 工作树复跑”），§3 称独立报告记录 `tools.test_docs` 并因此判为证据不一致；合并后原提交 `390aeda`、`48e0635` 等保留在 git 历史中。
+- **旧状态（保留）**：合并后主线提交 `ad0aba8da260d4facee0f942155667046b708ac4` 中，本文件 §5 记为 `PARTIAL`（“独立复核建议 LIMITED PASS；单测命令证据待纠正并在完整 main 工作树复跑”），§3 称独立报告记录 `tools.test_docs` 并因此判为证据不一致；合并后原提交 `390aeda20e37565c600e6e7dea6d9183dc8ec224`、`48e0635c29d22391291cb12b43956e7a31cef65e` 等保留在 git 历史中。
 - **新状态**：§5 改为 `PASS`（限定范围）；单测模块与报告内容经固定 git 对象核对，完整 main 工作树复跑通过。
-- **因果与事实依据**：`1eba228` 任务与 `db941cb` 报告原文均为 `tools.test_check_docs`；仓库存在 `tools/test_check_docs.py` 且不存在 `tools/test_docs.py`；固定提交 `ad0aba8` 上两条命令实际执行均 exit 0（完整输出见 §3）。原 `PARTIAL` 所依赖的“报告使用 `tools.test_docs`”事实不成立，且完整工作树复跑障碍已由本地完整工作树与子模块初始化消除。
-- **旧记录保留**：`390aeda` 之前的原始 `PASS` 记录、`390aeda` 后的 `PARTIAL` 记录及错误转述均保留在 git 历史；本轮追加本节而非删除旧提交。此前在 `handoffs/N024-independent-review.md` 追加的错误“更正”段也保留于 `28867ca` 历史，并在任务文件中追加事实更正。
+- **因果与事实依据**：`1eba228472fb8bfcc8fd14de4aedc8251c100ce3` 任务与 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63` 报告原文均为 `tools.test_check_docs`；仓库存在 `tools/test_check_docs.py` 且不存在 `tools/test_docs.py`；固定提交 `ad0aba8da260d4facee0f942155667046b708ac4` 上两条命令实际执行均 exit 0（完整输出见 §3）。原 `PARTIAL` 所依赖的“报告使用 `tools.test_docs`”事实不成立，且完整工作树复跑障碍已由本地完整工作树与子模块初始化消除。
+- **旧记录保留**：`390aeda20e37565c600e6e7dea6d9183dc8ec224` 之前的原始 `PASS` 记录、该提交后的 `PARTIAL` 记录及错误转述均保留在 git 历史；本轮追加本节而非删除旧提交。此前在 `handoffs/N024-independent-review.md` 追加的错误“更正”段也保留于 `28867cad70c39e3ee7c048a3a316184c54423bf3` 历史，并在任务文件中追加事实更正。
 - **否证条件与复评触发**：若在 `ad0aba8da260d4facee0f942155667046b708ac4` 且子模块正确初始化的完整工作树中，上述任一命令失败或报告字节与 `fd60d27b...` 不一致，则撤销本裁定并恢复 `PARTIAL`/重新复核。任何新证据按 `GOVERNANCE.md` §5.4、§6.2 追加记录，不覆盖本节。
