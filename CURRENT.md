@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N032 已裁定或按预算停止；N033 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）。
+- **科学节点状态**：N001–N026、N029–N033 已裁定或按预算停止；当前无实施中节点；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -95,4 +95,4 @@ git branch --show-current
 | N030 | `PARTIAL`；地图 N025/N029 线归属与节点结果冲突，独立复核阻断，未建基线 v6（见 [RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md)） |
 | N031 | `PASS`（限定范围）；修正 N025/N029 地图线归属并建立基线 v6（保留 v5），独立复核通过（见 [RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
 | N032 | `PARTIAL`（限定范围）；全项目静态完整性审计与确定性入口修复；本轮未能运行本地检查器/测试，待独立复核（见 [RESULT](nodes/N032-repository-integrity-audit/RESULT.md)） |
-| N033 | `PENDING`；科学演化运行与自演化详细设计提案，待独立复核（见 [RESULT](nodes/N033-scientific-evolution-design/RESULT.md)） |
+| N033 | `PASS`（限定范围，提案）；科学演化运行与自演化详细设计，独立上下文复核通过，未采纳（见 [RESULT](nodes/N033-scientific-evolution-design/RESULT.md)） |
