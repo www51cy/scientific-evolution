@@ -2,7 +2,7 @@
 
 > **对象契约**：类型=项目内操作性定义；初衷=为判断候选过程是否属于科学演化提供可复核判据；职责=定义必要条件、边界、分类方法、反证与修订条款；边界=不宣称穷尽一切可能的科学演化形式，不裁定具体机制（包括版本控制）是否足够，不替代后续治理与结构文档。
 >
-> **状态**：N006 修订稿（修复 N005 复核问题，待独立复核；见 [N006 PREREGISTRATION](nodes/N006-provenance-completion/PREREGISTRATION.md) 与 [N005 RESULT](nodes/N005-provenance-fix/RESULT.md)）。
+> **状态**：N006 修订产物（工程/治理 `PASS`；独立上下文 AI 复核，非外部人类审计；N004/N005 为未通过前置记录）；见 N006 [RESULT](nodes/N006-provenance-completion/RESULT.md) 与 [REVIEW](nodes/N006-provenance-completion/REVIEW.md)。
 
 ## 1. 目的与性质
 
