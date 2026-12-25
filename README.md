@@ -61,7 +61,7 @@
 | N039 PR001 固定半真实数据上的候选方法选择 | [EXPERIMENT.md](nodes/N039-pr001-method-selection/EXPERIMENT.md)、[results.json](nodes/N039-pr001-method-selection/results.json) | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅 PR001 固定数据），独立复核通过（[RESULT](nodes/N039-pr001-method-selection/RESULT.md)） |
 | N040 科研推演网络最小核心、查询接口与能力清单 | [science/network/README.md](science/network/README.md)、[network.json](science/network/network.json) | `PASS`（工程/治理，限定范围）；科研推演网络/查询/能力探针，独立复核通过（[RESULT](nodes/N040-research-network-core/RESULT.md)） |
 | N041 网络修正、AI 实际使用与上下文反事实测试 | [science/network/network.json](science/network/network.json)、[make_counterfactual.py](science/network/make_counterfactual.py) | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核；科学/经验 `INCONCLUSIVE`；见 [REVIEW](nodes/N041-network-use-counterfactual/REVIEW.md)、[RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
-| N042 N001–N041 科研历史重建第一轮证据审计 | [PREREGISTRATION](nodes/N042-history-reconstruction-audit/PREREGISTRATION.md) | `PENDING`；实施中（[RESULT](nodes/N042-history-reconstruction-audit/RESULT.md)） |
+| N042 N001–N041 科研历史重建第一轮证据审计 | [PREREGISTRATION](nodes/N042-history-reconstruction-audit/PREREGISTRATION.md) | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；见 [REVIEW](nodes/N042-history-reconstruction-audit/REVIEW.md)、[RESULT](nodes/N042-history-reconstruction-audit/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -121,6 +121,7 @@ nodes/N038-full-joint-change-detection/   全联合模型/变化点推断与查�
 nodes/N039-pr001-method-selection/       PR001 固定半真实数据候选方法选择：预注册、脚本、结果
 nodes/N040-research-network-core/         科研推演网络最小核心与能力清单：预注册、复核、结果
 nodes/N041-network-use-counterfactual/    网络修正、AI 使用与上下文反事实测试：预注册、结果、复核
+nodes/N042-history-reconstruction-audit/  N001–N041 科研历史重建证据审计：预注册、活动账、关系/能力/位置草案、复核
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
