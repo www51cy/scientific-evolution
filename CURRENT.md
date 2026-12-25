@@ -19,7 +19,7 @@ git branch --show-current
 
 - **元目标/根科学问题**：见 `CHARTER.md`；根问题“科学演化系统如何实现自主、持续的科学演化？”
 - **运行模式**：科学演化系统自身的规则/判据/证据/基线演化就是当前科学演化内容；不是等待“空”子项目才成立。
-- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029 已登记（N027/N028 为 handoff 任务编号，不是节点；见 `CURRENT.md` 节点状态与 `PROJECT_MAP.md`）。
+- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029–N032 已登记（N027/N028 为 handoff 任务编号，不是节点；见本文件节点状态与 `PROJECT_MAP.md`）。
 - **领域/子项目应用线**：尚未开始（`GAP-01`）；首个真实领域问题出现时按 `GOVERNANCE.md` §6.3 从候选线/支线进入。
 
 ## 已确立科研事实与边界
@@ -31,7 +31,7 @@ git branch --show-current
 | 证据绑定 | 强制完整 40 位 commit + 路径 + 64 位小写 SHA-256；哈希仅证明内容/版本一致，不证明结论成立 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[N007/N008 RESULT](nodes/N008-hash-template-fix/RESULT.md) |
 | 拒绝性判断 | 不得以当前规则/复核通过/当前无证据作为不可变边界；拒绝须给出当前依据、否证/反例条件、复评触发 | [GOVERNANCE.md](GOVERNANCE.md) §6.4、[N009 RESULT](nodes/N009-revision-openness/RESULT.md) |
 | 首个经验周期 | 固定快照缺陷注入：检查器检出 D1–D5（断链/坏 SHA-256/缺 RESULT/状态不一致/过期占位词），未检出 D6–D9（阅读顺序/语义措辞/短哈希/上游来源段缺失）；`SUPPORTED` 仅限九类与固定快照 | [N015 EXPERIMENT](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json) |
-| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018 并补登记 N020–N026、N029；E/D/I/N 关系与 GAP-01–06；线规则与旧线保留 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N030 RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md) |
+| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018 并补登记 N020–N026、N029；N030/N031 尚未列入 PROJECT_MAP 节点表，虽两节点结果均自述 L001，待按基线升级规则处理；E/D/I/N 关系与 GAP-01–06 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N031 RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md) |
 | 基线 | 基线 v1→v6 演化；N031 按升级规则建立 v6 并保留 v5；升级/回退须按 `BASELINE.md` | [BASELINE.md](BASELINE.md) |
 
 ## 当前未解问题 / GAP
@@ -94,3 +94,4 @@ git branch --show-current
 | N029 | `PASS`（限定范围）；按 chatgpt_asm 模式修正 handoff 索引状态协议，独立复核通过（见 [RESULT](nodes/N029-handoff-state-protocol/RESULT.md)） |
 | N030 | `PARTIAL`；地图 N025/N029 线归属与节点结果冲突，独立复核阻断，未建基线 v6（见 [RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md)） |
 | N031 | `PASS`（限定范围）；修正 N025/N029 地图线归属并建立基线 v6（保留 v5），独立复核通过（见 [RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
+| N032 | `PARTIAL`（限定范围）；全项目静态完整性审计与确定性入口修复；本轮未能运行本地检查器/测试，待独立复核（见 [RESULT](nodes/N032-repository-integrity-audit/RESULT.md)） |
