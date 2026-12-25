@@ -12,7 +12,7 @@
 
 ## 2. 科学主线与分支
 
-N001–N018 为首次追溯节点；N020–N026、N029 由 N030 依据节点预注册/结果补登记（旧记录不改写）。每条线记录最小字段：`line_id / line_type / parent_line / question / origin_ref / status / node_refs / current_state / transition_ref`。
+N001–N018 为首次追溯节点；N020–N026、N029 由 N030/N031 依据节点预注册/结果补登记与修正（旧记录不改写）。每条线记录最小字段：`line_id / line_type / parent_line / question / origin_ref / status / node_refs / current_state / transition_ref`。
 
 | line_id | 类型 | 父线 | 承载问题 | `origin_ref`（来源） | 状态 | 节点 | 当前状态 | `transition_ref`（转换/结果） |
 |---|---|---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ N001–N018 为首次追溯节点；N020–N026、N029 由 N030 依据节点预�
 | `L006` | branch | L001 | 远端多窗口协作、默认只读与文档检查器能力边界 | `nodes/N012-multi-window-collaboration/PREREGISTRATION.md`（上游多窗口经验 + 当前缺口）；`nodes/N024-handoff-relay-closure/PREREGISTRATION.md` | `returned` | N012, N013, N015, N024 | N012 PASS 多窗口入口；N013 PASS 角色默认只读与检查器；N015 PASS 首经验周期测得检查器检出边界；N024 PASS（限定范围）handoff 闭环，结果返回主线 | `N012/N013/N015/N024 RESULT.md` 与复核记录；N013 fail-open/D6–D9 漏检保留 GAP-04；多窗口经验未宣称 REUSED |
 | `L007` | branch | L001 | 参照基线版本、可升级/回退与科学演化关系图 | `nodes/N014-baseline-v1/PREREGISTRATION.md`（基线/升级裁决）；`nodes/N018-map-lines/PREREGISTRATION.md`（用户指出节点与主线/支线不契合、需要 map）；`nodes/N020-map-evidence-fix/PREREGISTRATION.md`、`nodes/N021-entry-fix/PREREGISTRATION.md`、`nodes/N022-state-cleanup/PREREGISTRATION.md` | `returned` | N014, N018, N020, N021, N022 | N014 PASS 基线 v1→N017 v2；N018 PASS 关系图/线规则并建立 v3；N019/N020/N021 为 PARTIAL 停止记录；N022 PASS 统一入口表述并建立基线 v4 | `N014/N018/N020/N021/N022 RESULT.md` 与 N022 REVIEW；`BASELINE.md` 升级记录；旧失败记录保留 |
 
-> 线归属最初是对 N001–N018 记录的**首次追溯派生**；N020–N026、N029 的归属由 N030 依据其预注册/结果补登记；旧节点原始记录未改。若未来证据显示某归属或关系不成立，按 `GOVERNANCE.md` §6.2/§6.3 修订并保留旧图。`L005` 为 `stopped`，不代表问题永久关闭；复评触发条件见 `nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md`。
+> 线归属最初是对 N001–N018 记录的**首次追溯派生**；N020–N026、N029 的归属由 N030/N031 依据其预注册/结果补登记与修正；旧节点原始记录未改。若未来证据显示某归属或关系不成立，按 `GOVERNANCE.md` §6.2/§6.3 修订并保留旧图。`L005` 为 `stopped`，不代表问题永久关闭；复评触发条件见 `nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md`。
 
 ## 3. 关系类型与已登记关系
 
