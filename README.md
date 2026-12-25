@@ -51,6 +51,7 @@
 | N029 按 chatgpt_asm 模式修正 handoff 索引状态协议 | [handoffs/README.md](handoffs/README.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PASS`（限定范围）；纯导航 + 构造窗口追加消费记录，独立复核通过（[RESULT](nodes/N029-handoff-state-protocol/RESULT.md)） |
 | N030 修复基线 v5 漂移并补登记 PROJECT_MAP | [BASELINE.md](BASELINE.md)、[PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PARTIAL`；独立复核阻断（地图 N025/N029 线归属与节点结果冲突），未建 v6（[RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md)） |
 | N031 修正 N025/N029 地图线归属并完成基线 v6 | [PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md)、[BASELINE.md](BASELINE.md)、[CURRENT.md](CURRENT.md) | `PASS`（限定范围）；修正归属、建立基线 v6（保留 v5），独立复核通过（[RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
+| N032 全项目完整性审计 | [README.md](README.md)、[CURRENT.md](CURRENT.md)、全根仓库跟踪树及节点/接力/工具记录 | `PARTIAL`（限定范围）；修复派生入口遗漏；未执行本地检查器/测试，待独立复核（[RESULT](nodes/N032-repository-integrity-audit/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -100,6 +101,7 @@ nodes/N026-pr001-successor-cycle/        PR001 后继经验周期：C 调整检�
 nodes/N029-handoff-state-protocol/        handoff 索引单写/追加消费记录协议修订：预注册、复核、结果
 nodes/N030-baseline-v6-map-sync/          基线 v6 与 PROJECT_MAP 补登记：预注册、复核、结果
 nodes/N031-baseline-v6-map-fix/            修正 N025/N029 地图归属与基线 v6：预注册、复核、结果
+nodes/N032-repository-integrity-audit/   全项目完整性审计：预注册、结果、待独立复核
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
@@ -116,4 +118,4 @@ python3 -B -m unittest tools.test_check_docs -v
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `handoffs/README.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前节点记录。跨窗口接力另读 `handoffs/README.md` 与指定任务文件。
