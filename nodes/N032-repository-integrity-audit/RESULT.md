@@ -55,7 +55,7 @@
 |---|---|---|---|---|
 | B1 | 事实归因错误 | `PROJECT_MAP.md` §3.2 | 仍写“v6 由 N030 依规则建立”；N030 RESULT 为 `PARTIAL` 且明确未建 v6；N031 RESULT 记录其修正 N030 阻断并建立 v6 | `PROJECT_MAP.md` 是 v6 固定文件之一。修订它会改变 v6 清单文件字节，必须按 `BASELINE.md` 预注册、复核、显式建立新基线，不能直接改字 |
 | B2 | 关系图覆盖不完整 | `PROJECT_MAP.md` §2、§3.1 | N030 与 N031 均有节点目录、预注册、结果和 `line_id=L001`，但未出现在 L001 node_refs 与节点证据表；N031 RESULT 明确记载“本节点自身未写入地图”。N025/N029 等治理节点则已列入地图 | 需要裁定地图是否应登记所有主线节点，及 N030/N031 是否应补入；不得由审计者按主题猜测关系。修订同样涉及 v6 基线 |
-| B3 | 独立性验收未满足 | `handoffs/N027-independent-review.md`、`handoffs/N027-independent-review-result.md` | N028 结果已于提交 `97c8e4ba14228cba94108c1e0a96ad1b667b5ff5` 写入；执行窗口明确披露参与 N024–N027 相关工作，按任务规则最高只能为 `PARTIAL` | 已读取并按协议消费，保留限域审查意见；真正无前史独立复核仍需另行完成，不覆盖本次结果 |
+| B3 | 独立性验收未满足 | `handoffs/N027-independent-review.md`、`handoffs/N027-independent-review-result.md` | N028 结果已于提交 `97c8e4ba14228cba94108c1e0a96ad1b667b5ff5` 写入；构造窗口消费记录已于 `e099007ca1234af597bc20030d339de7b19959eb` 追加（任务文件 SHA-256 `2d089c678b02cdd235da8ee34b7342d9acb50aa7b4dbaca8672a32aaa48090c7`）；执行窗口明确披露参与 N024–N027 相关工作，按任务规则最高只能为 `PARTIAL` | 已读取并按协议消费，保留限域审查意见；真正无前史独立复核仍需另行完成，不覆盖本次结果 |
 | B4 | 检查器覆盖不足 | `tools/check_docs.py`、`tools/test_check_docs.py`、N015 | 检查器覆盖相对链接存在性、哈希引用、节点 PREREG/RESULT 文件、README/CURRENT 状态表和少量占位词；不检查阅读顺序、PROJECT_MAP 节点/线归属、handoff 任务与结果完整性、基线归因或 Markdown 锚点。N015 固定快照实验已显示 D6–D9 四类缺陷未检出 | 这是已知边界，不应把工具 PASS 当作完整项目审计。扩展检查器需要先明确应检查的语义规则、误报边界和反例，再预注册并测试；本轮不扩大工具范围 |
 | B5 | 状态重复维护 | `README.md`、`CURRENT.md`、`PROJECT_MAP.md` | 节点状态/归属在多个派生入口重复出现，产生同步成本；本次 N030/N031 遗漏与归因漂移说明重复内容会发生分叉 | 各文件职责不同，当前检查器也依赖 README/CURRENT 双表。是否减少重复、改为单一权威状态源，需要设计比较和迁移方案，不应直接删除状态表 |
 | B6 | 自动验证缺失 | 根目录工作流配置 | 根树未发现 `.github/workflows/`；当前可见检查器和测试由人工命令运行 | N013 原本明确不建 CI/平台。是否增加最小自动检查属于架构与维护策略选择，不是无条件修复 |
