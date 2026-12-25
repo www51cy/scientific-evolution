@@ -2,7 +2,7 @@
 
 ## 任务状态
 
-`REVIEWED_WITH_CAVEAT`。独立复核结果由复核窗口直接提交到 `review/N024-independent-review`，提交 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`；报告见 [N024 独立复核结果](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)。PR #1 已合并到 main，合并提交 `a7f0977e813ff84764702f5b42c61a985aa253c0`。独立复核建议 `LIMITED PASS`；构造窗口最终工程/治理裁定为 `PARTIAL`，原因是报告记录的单测模块 `tools.test_docs` 不存在，完整 main 工作树上的正确测试命令仍待复跑。
+`CLOSED`。独立复核结果由复核窗口直接提交到 `review/N024-independent-review`，提交 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`；报告见 [N024 独立复核结果](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)。PR #1 已合并到 main，合并提交 `a7f0977e813ff84764702f5b42c61a985aa253c0`。独立复核建议 `LIMITED PASS`；完整 main 工作树复跑通过后，N024 工程/治理最终裁定为 `PASS`（限定范围）。此前“报告记录 `tools.test_docs`、待复跑”的状态记录为误记，保留于历史并已在下方更正；详见 [N024 RESULT](../nodes/N024-handoff-relay-closure/RESULT.md) §7。
 
 ## 固定复核对象
 
@@ -38,7 +38,7 @@
 
 ## 结果回写
 
-- 更正：原任务模板中的单测模块名 `tools.test_docs` 不存在；正确模块为 `tools.test_check_docs`（对应 `tools/test_check_docs.py`）。独立报告沿用了原拼写，因此该项结果需按 N024 最终结果中的证据边界解释。
+- **更正（已由事实核验推翻前一“更正”）**：前段由 `28867ca` 追加、称“原任务模板使用 `tools.test_docs`、独立报告沿用原拼写”的记录不成立。固定任务提交 `1eba228472fb8bfcc8fd14de4aedc8251c100ce3` 第 31 行与独立报告 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63` 第 23 行均写 `tools.test_check_docs`，仓库实际有 `tools/test_check_docs.py`，不存在 `tools/test_docs.py`。前一“更正”保留于 git 历史，不作为裁定依据。完整 main 工作树复跑结果与更正记录见 `nodes/N024-handoff-relay-closure/RESULT.md` §3、§7。
 
 在独立分支新增 `handoffs/N024-independent-review-result.md`，至少记录：
 - 实际读取的任务提交与被复核的完整实施 SHA；
