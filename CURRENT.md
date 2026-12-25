@@ -18,7 +18,7 @@ git branch --show-current
 
 ## 当前状态摘要
 
-- 当前没有进行中的节点（N001–N011 均已裁定或按预算停止）。
+- N001–N011 均已裁定或按预算停止；当前没有遗留进行中的节点（N012 已按本轮裁定收尾，见 `nodes/N012-multi-window-collaboration/RESULT.md`）。
 - 现行元目标：见 `CHARTER.md`（已去掉“自主”，要求每个新开始有可核验出处）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
@@ -38,7 +38,7 @@ git branch --show-current
 | N009 | `PASS`；暂定判断/拒绝性结论规则 |
 | N010 | `PARTIAL` 停止；§58 五问评估 `INCONCLUSIVE` |
 | N011 | `PASS`；修复评估精度，最终裁定 `INCONCLUSIVE` |
-| N012 | 多窗口协作入口（本轮处理中；以 `nodes/N012-multi-window-collaboration/` 裁定为准） |
+| N012 | `PASS`；远端多窗口协作入口（CURRENT/HANDOFF/AGENTS/GOVERNANCE；见 `nodes/N012-multi-window-collaboration/RESULT.md`） |
 
 ## 未决/暂定判断
 
