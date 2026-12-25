@@ -2,9 +2,28 @@
 
 > **对象契约**：类型=周期参照基线；初衷=为真实经验周期提供可复现的固定规则版本，同时保留有据升级/回退的演化能力；职责=记录各基线版本的固定文件与 SHA-256、升级/回退规则与记录表；边界=不是不可变公理、不替代 `CHARTER.md`/`DEFINITION.md`/`GOVERNANCE.md`、不是运行授权或状态机、不自动等于科学演化成果。
 
-## 当前基线：v4
+## 当前基线：v5
 
 - 状态：`ACTIVE`
+- 固定提交：`7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c`
+- 建立节点：N023（`nodes/N023-science-collab/`；经 N023 独立复核 PASS）
+- 与 v4 差异：新增 `science/` 科研资产层（`science/README.md`、`science/MULTI_WINDOW_COLLABORATION.md` `MW-001 RECORDED`）；`CURRENT.md` 改为科研事实/未解问题/方法资产/执行入口并保留节点状态表；`HANDOFF.md` 增加当前最小充分交接；`STRUCTURE.md` §2.3 定义 science 职责；`GOVERNANCE.md` §2.2 方法资产与跨轮继承；`AGENTS.md` 方法继承约束；`templates/NODE.md` §13 科研方法与继承；`PROJECT_MAP.md` §3.2 科研成果与方法资产；其余规范文件与 v4 相同。
+- 说明：以下列出构成基线 v5 的规范、执行与关系图文件；每个引用的 SHA-256 对固定提交中的文件字节计算。`README.md`/`CURRENT.md` 为入口/派生视图，不列入规范基线；`BASELINE.md` 自身由节点与基线记录管理。
+
+### 基线 v5 文件清单
+
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1ac2110090555487a4306688e52074a0`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:GOVERNANCE.md#sha256:fa4eb3aef1526f9e468c495dfa2d73a54a03f002900a7a4fe899fac71660bb01`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:STRUCTURE.md#sha256:7498abc56070d709cc5bf8ec3c9bc98ecfb3c96e0ab4f70fe73b5088318a9a27`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:AGENTS.md#sha256:6e77337d10683cf413219e94bd4dc884c5ec6a85a22b21f7f31d57805d3bf950`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:HANDOFF.md#sha256:b873b87f73f91a7615aab4d1b3d6838f4ce159d7edc195478576b040fee76010`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:templates/NODE.md#sha256:ce1c6652cbf50acd6275844f61f15f3f56d8f2b6dd35d203e388cf3fd678b15a`
+- `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c:PROJECT_MAP.md#sha256:4ed89618e07b4ebcd263ce91093ed33855e5d5bbe8e92bce480270767cfbb076`
+
+## 历史基线：v4（已被 v5 取代，保留可查）
+
+- 状态：`SUPERSEDED`（原 v4 清单与哈希保留）
 - 固定提交：`b7d2f8d5f4ba386e708494e7a4f7c9284a5ea92e`
 - 建立节点：N022（`nodes/N022-state-cleanup/`；承接 N019/N020/N021 地图重画与证据修复，经 N022 独立复核 PASS）
 - 与 v3 差异：`PROJECT_MAP.md` 改为科学演化系统自身演化真实关系图（根科学问题、主线 L001、分支 L002–L007、E/D/I/N 关系、GAP-01–06）；`GOVERNANCE.md` §6.3 与 `templates/NODE.md` §12 去除 `non_science_history`；`CURRENT.md`/`HANDOFF.md`/`README.md` 入口与待复核/升级表述统一为通用引用；其余规范文件与 v3 相同。
@@ -104,6 +123,7 @@
 | 2026-12-25 | v1（`9b106f9`） | v2（`61326bd`） | `CHARTER.md` 恢复自主+出处双维度；`DEFINITION.md` E6→E6a/E6b+合成；`README/CURRENT` 同步 | 事实：N004/N006 以 `REPORTED` 会话输入删除自主且只做内部复核；X2 表明全外部指定但出处完整在旧 E6 可得 `met`；当前委方明确认同自主理解；原初来源 `UNKNOWN/REPORTED`。反事实：仅出处无法区分外部全指定与系统自主选择；新规则 E6b `not_met`→E6 `not_met` | X1–X4 盲评（X1 met/met/met；X2 met/not_met/not_met；X3 met/partial/partial；X4 na/na/na）+ N016/N017 独立复核 | N016 `PARTIAL`（入口问题）→ N017 独立上下文 AI 复核 `PASS`（非外部人类审计） | `61326bdac3bb10d535982f266fbe09c621cc9530` |
 | 2026-12-25 | v2（`61326bd`） | v3（`5eb0c5f`） | 新增 `PROJECT_MAP.md` 与线记录格式；`GOVERNANCE` §6.3 主线/支线/候选线规则；`templates/NODE` §12 线与关系字段；入口/状态同步 | 事实：N001–N017 只能平铺为节点，旧 `eb39fae:GOVERNANCE.md` 的主线/支线在 `5aea496` 被删；当前无科学主线/支线/候选线。反事实：继续平铺无法表达支线开启/返回/变主线及旧主线归档；`PROJECT_MAP` 与模板字段可记录而不恢复旧许可/账本状态机 | 独立复核模拟“主线→支线→返回/晋升→旧主线归档”可记录；检查器与 5 项测试通过 | N018 独立上下文 AI 复核 `PASS`（非外部人类审计） | `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4` |
 | 2026-12-25 | v3（`5eb0c5f`） | v4（`b7d2f8d`） | `PROJECT_MAP.md` 改为科学演化系统自身演化关系图（L001 主线、L002–L007 分支覆盖 N001–N018、E/D/I/N 关系、GAP-01–06）；`GOVERNANCE §6.3`/`templates/NODE §12` 去除 non_science_history；入口待复核/升级表述通用化 | 事实：委方指出科学演化的演化本身就是科学演化，N001–N018 实为科学演化系统自身演化；N019/N020/N021 PARTIAL 记录保留。反事实：继续把根机制演化标为“非科学/空”会删掉科学演化对象；地图以证据关系表示主线/分支/反证/GAP | 地图线表 origin_ref/transition_ref、N001–N019 节点证据表、检查器与 5 项测试通过 | N019/N020/N021 依次 PARTIAL 停止 → N022 独立上下文 AI 复核 `PASS`（非外部人类审计） | `b7d2f8d5f4ba386e708494e7a4f7c9284a5ea92e` |
+| 2026-12-25 | v4（`b7d2f8d`） | v5（`7c3554b`） | 新增 `science/` 科研资产层与 `MW-001`；`CURRENT` 改为科研事实/未解问题/方法资产/执行入口；`HANDOFF` 增当前最小交接；`STRUCTURE`/`GOVERNANCE`/`AGENTS`/模板加入 science 职责与方法跨轮继承；`PROJECT_MAP` 增科研成果/方法资产 | 事实：委方提供多窗口协作经验文档并要求落位；此前缺 `science/`，CURRENT/HANDOFF 偏状态/流程，方法跨轮继承未建。反事实：仅引用上游文档无法形成可继承科研资产与角色协作；补 MW-001/方法字段/科研入口可支持共同历史协作（仍待实际复用验证） | 独立复核核对 science 资产、CURRENT/HANDOFF 科研/交接内容、结构/治理/模板/地图一致性、保护文件未改；检查器与 5 项测试通过 | N023 独立上下文 AI 复核 `PASS`（非外部人类审计）；MW-001 仍 `RECORDED` 未 `REUSED` | `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c` |
 
 ## 与检查器的关系
 

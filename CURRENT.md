@@ -12,7 +12,7 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随最近节点收尾更新；若 HEAD 与记录不同，先读 `nodes/` 较新 `RESULT.md`/`REVIEW.md` 与 `git log`，不得把本页旧摘要当现状。当前周期基线以 `BASELINE.md` 当前版本为准（现为 v4；v1–v3 保留历史）。
+- 本文件随最近节点收尾更新；若 HEAD 与记录不同，先读 `nodes/` 较新 `RESULT.md`/`REVIEW.md` 与 `git log`，不得把本页旧摘要当现状。当前周期基线以 `BASELINE.md` 当前版本为准（现为 v5；v1–v4 保留历史）。
 - 规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`；方法经验见 [science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)。
 
 ## 当前科研坐标
@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **当前状态**：N001–N022 已裁定或按预算停止；N023 本轮待复核（以 `nodes/N023-science-collab/RESULT.md` 为准）；无其他进行中节点。
+- **当前状态**：N001–N023 均已裁定或按预算停止；当前无进行中节点。
 - **下一步**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - 多窗口接入先读 [HANDOFF.md](HANDOFF.md) 与 [science/README.md](science/README.md)；任何新开始须有可核验出处；任何拒绝/不吸收/不改变按 §6.4 给否证与复评条件。
 - 本仓库尚未被证明具备完整科学演化能力；机器能力/真实领域结论尚未建立。
@@ -85,4 +85,4 @@ git branch --show-current
 | N020 | `PARTIAL` 停止；地图证据字段与入口状态修复 |
 | N021 | `PARTIAL` 停止；N020 残留入口矛盾修复 |
 | N022 | `PASS`；入口待复核/升级表述统一（基线 v4） |
-| N023 | `PENDING`；science 资产层、科研 CURRENT/HANDOFF 与方法继承（待独立复核） |
+| N023 | `PASS`；science 资产层、科研 CURRENT/HANDOFF 与方法继承（基线 v5；见 `nodes/N023-science-collab/RESULT.md`） |
