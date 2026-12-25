@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N040 已裁定或按预算停止；N041 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）；N033 设计仅提案未采纳。
+- **科学节点状态**：N001–N026、N029–N041 已裁定或按预算停止；当前无实施中节点；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -103,4 +103,4 @@ git branch --show-current
 | N038 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅受控合成任务）；未知变化时点/规则下的全联合模型选择与查询 EIG，独立复核通过（见 [RESULT](nodes/N038-full-joint-change-detection/RESULT.md)） |
 | N039 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅 PR001 固定数据）；候选方法选择与随机化留出评估，独立复核通过（见 [RESULT](nodes/N039-pr001-method-selection/RESULT.md)） |
 | N040 | `PASS`（工程/治理，限定范围）；科研推演网络最小核心、查询接口与能力清单，独立复核通过（见 [RESULT](nodes/N040-research-network-core/RESULT.md)） |
-| N041 | `PASS`（工程/治理，限定范围；科学/经验 `INCONCLUSIVE`；独立复核待完成）；网络修正、AI 实际使用与上下文反事实测试（见 [RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
+| N041 | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核；科学/经验 `INCONCLUSIVE`）；网络修正、AI 实际使用与上下文反事实测试（见 [REVIEW](nodes/N041-network-use-counterfactual/REVIEW.md)、[RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
