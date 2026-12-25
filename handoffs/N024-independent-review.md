@@ -38,6 +38,8 @@
 
 ## 结果回写
 
+- 更正：原任务模板中的单测模块名 `tools.test_docs` 不存在；正确模块为 `tools.test_check_docs`（对应 `tools/test_check_docs.py`）。独立报告沿用了原拼写，因此该项结果需按 N024 最终结果中的证据边界解释。
+
 在独立分支新增 `handoffs/N024-independent-review-result.md`，至少记录：
 - 实际读取的任务提交与被复核的完整实施 SHA；
 - 独立性声明与复核范围；
