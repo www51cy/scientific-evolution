@@ -1,0 +1,2353 @@
+{
+  "source_commit": "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb",
+  "node_count": 39,
+  "nodes": [
+    {
+      "node": "N001-define-scientific-evolution",
+      "files": [
+        {
+          "path": "nodes/N001-define-scientific-evolution/CASES.md",
+          "bytes": 2570,
+          "sha256": "50ed5ceabedabcce276325ff631cf1562ae70a9462d2854ec9bf772cad251c41"
+        },
+        {
+          "path": "nodes/N001-define-scientific-evolution/PREREGISTRATION.md",
+          "bytes": 4050,
+          "sha256": "11119de15c7bf133e8de5a412ed1efdd289808636eec4030c6edfd98d264a06e"
+        },
+        {
+          "path": "nodes/N001-define-scientific-evolution/RESULT.md",
+          "bytes": 4455,
+          "sha256": "85b1c10bd1df68ad4b2cf1de44d0dabdb231291a401cc5127e59bd1635ced3d7"
+        },
+        {
+          "path": "nodes/N001-define-scientific-evolution/REVIEW.md",
+          "bytes": 4941,
+          "sha256": "b25eeee95f5fe9548b3886526091176109657acf5e620b184a1f0bf22efb649e"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：定义内容、固定案例集与独立上下文 AI 复核；不包括外部人类独立审计，且 E5 在“有错误修正机会但无阴性结果”组合上的非阻断细化仍开放）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（本节点为规范性操作性定义；具体机制是否等同/支持科学演化仍是待检验经验问题）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：仅增加“可判断性”；未增加科学演化能力。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：推进 N002 治理节点的独立复核与裁定；N001 的 E5 非阻断细化可在后续定义修订中处理。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无经验节点证明系统满足 E1–E6；项目尚未实现科学演化。"
+        ]
+      },
+      "prereg_first_heading": "# N001：定义科学演化"
+    },
+    {
+      "node": "N002-governance",
+      "files": [
+        {
+          "path": "nodes/N002-governance/PREREGISTRATION.md",
+          "bytes": 4066,
+          "sha256": "294d0d2e5a3cbb0e3b97755596950d77226e56f099d1275baf3be923a844f1fe"
+        },
+        {
+          "path": "nodes/N002-governance/RESULT.md",
+          "bytes": 3237,
+          "sha256": "05f6c59ad2360edb09fa72808a15de91de5e8e0638cc68c6b34e8aa663c3ace4"
+        },
+        {
+          "path": "nodes/N002-governance/REVIEW.md",
+          "bytes": 2742,
+          "sha256": "efd66c2ba2c6a4965fa8959d0971819efc230f723f29c1c72c10daa06fb9801a"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定：内容经独立上下文 AI 复核；非外部人类独立审计；证据绑定固定提交 `8a4807ebd35663149de8f319e4ce508316200520`）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（治理规则本身不提出经验主张；具体机制关系仍待经验检验）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：增加“可执行的证据—裁定—修订规则”；未增加科学演化能力。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：进入 N003，由定义与治理推出顶层目录与子项目结构职责。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无经验节点满足 E1–E6；项目尚未实现科学演化。"
+        ]
+      },
+      "prereg_first_heading": "# N002：从定义推出治理"
+    },
+    {
+      "node": "N003-structure",
+      "files": [
+        {
+          "path": "nodes/N003-structure/PREREGISTRATION.md",
+          "bytes": 3593,
+          "sha256": "7fd8a3ebb0dcfd2d21d0bb44e682e2d2009ea6a44d27847e57bea5e8a3356d81"
+        },
+        {
+          "path": "nodes/N003-structure/RESULT.md",
+          "bytes": 3335,
+          "sha256": "cad18735d82b834ba20c8fd676b8c68944995267d5d3ab032b6ae7ec73df114a"
+        },
+        {
+          "path": "nodes/N003-structure/REVIEW.md",
+          "bytes": 2589,
+          "sha256": "7e89e97f657b65c35ccc47f2390ae01cd94536ac8bf00c45ae9660c76b6468d5"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定：独立上下文 AI 复核，非外部人类审计；证据绑定上述固定提交）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（结构文档不提出经验主张；子项目与科学演化的关系仍未经验检验）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：增加“职责与证据衔接的可判断性”；未增加科学演化能力。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：按 GOVERNANCE §3 选择一个由真实问题/缺口驱动的首个研究或建设节点，先预注册，再实施；不把结构搭建本身当作科学演化成果。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无经验节点满足 E1–E6；项目尚未实现科学演化。"
+        ]
+      },
+      "prereg_first_heading": "# N003：推出目录与子项目结构职责"
+    },
+    {
+      "node": "N004-provenance-revision",
+      "files": [
+        {
+          "path": "nodes/N004-provenance-revision/CASES.md",
+          "bytes": 3557,
+          "sha256": "c86216c227296181ada341e0345647767c36dd273408197e7a7b7236dc3892b7"
+        },
+        {
+          "path": "nodes/N004-provenance-revision/ERRATA.md",
+          "bytes": 3260,
+          "sha256": "b99d8264e3c55cdc4c52011d27969adffc956cbfc2769a329d9401cd82af92ca"
+        },
+        {
+          "path": "nodes/N004-provenance-revision/PREREGISTRATION.md",
+          "bytes": 6550,
+          "sha256": "24f90061c35316325c21b3f365bb403a1b19bd55a89e59b6d265a5519f481cc1"
+        },
+        {
+          "path": "nodes/N004-provenance-revision/RESULT.md",
+          "bytes": 3307,
+          "sha256": "f40c771f67f353483bdcb7d171cd3f5be0974e6fd19898a4529d7abbcb69434b"
+        },
+        {
+          "path": "nodes/N004-provenance-revision/REVIEW.md",
+          "bytes": 3310,
+          "sha256": "56bdb1abba96f619eb10651366a63284edeaf5b4ae7cc29c73cbac7d95016af1"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按预注册 1 轮预算停止，不进行第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；未通过复核，未增加科学演化能力。"
+        ],
+        "下一步": [
+          "- 修订 `templates/NODE.md`：出处与承继、继承假设、问题本身反证、复核预算与独立性、偏差/前提审查、下一步出处；",
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方/后继节点决定）：由本轮 `REVIEW.md` 引出一个新节点（如 N005），先预注册修复分级、E6 边界、案例事实与失实修订记录，预算独立，再实施并复核；不得在 N004 预算外继续本轮复核。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：元目标/定义/治理的错误表述尚未正式生效；项目仍未证明具有科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N004：纠正“自主”误读并确立“下一个开始必须有出处”"
+    },
+    {
+      "node": "N005-provenance-fix",
+      "files": [
+        {
+          "path": "nodes/N005-provenance-fix/CASES.md",
+          "bytes": 4385,
+          "sha256": "98bcc575197a3298886e774bdaa61d025ae2f1d89c02cd50f6a41e26dddd29e7"
+        },
+        {
+          "path": "nodes/N005-provenance-fix/PREREGISTRATION.md",
+          "bytes": 4626,
+          "sha256": "f2d77ed95be17b5616caa1e36995fc842f19af4a55a54a11ddafcdf6a75da18e"
+        },
+        {
+          "path": "nodes/N005-provenance-fix/RESULT.md",
+          "bytes": 2517,
+          "sha256": "48410f75258278073dc75e3e81a244a2194b02b32cafb26cd73b8c661baa945c"
+        },
+        {
+          "path": "nodes/N005-provenance-fix/REVIEW.md",
+          "bytes": 4093,
+          "sha256": "d5a17c3bf388351921babc26486d7e2207f9824c81d7ca0523261224cbdaece8"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；未通过复核。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方决定）：若继续，需新节点（如 N006）从本复核引出，修复 E4/E6 初始节点/盲评分离/ERRATA，并给出独立预算；不得在 N004/N005 预算外追加复核。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：元目标/定义修订及 N004 方向尚未生效；项目仍未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N005：修复 N004 复核暴露的 E6、分级与案例歧义"
+    },
+    {
+      "node": "N006-provenance-completion",
+      "files": [
+        {
+          "path": "nodes/N006-provenance-completion/CASES.md",
+          "bytes": 4645,
+          "sha256": "6d750e28684992fb23e26645bc4f5df16a7a2e813b0a1b768b91c7baf0f02c1e"
+        },
+        {
+          "path": "nodes/N006-provenance-completion/EXPECTED.md",
+          "bytes": 711,
+          "sha256": "a18cd0f987c9e364efe8117be042bc47115f7cf0da426b7013052848bb4d36ed"
+        },
+        {
+          "path": "nodes/N006-provenance-completion/PREREGISTRATION.md",
+          "bytes": 5092,
+          "sha256": "b57a3baf321eeb0e247906579aa237b7d556eb8b8512b8417ff8d4d9052db9eb"
+        },
+        {
+          "path": "nodes/N006-provenance-completion/RESULT.md",
+          "bytes": 3012,
+          "sha256": "60be138ab53b572765d847621e1f6a949a3d04f2f622f31852de871aa8f458e9"
+        },
+        {
+          "path": "nodes/N006-provenance-completion/REVIEW.md",
+          "bytes": 2937,
+          "sha256": "f5f6785c1aca05610cd7459af2b136cc4d7575f11154b17396e1f81be60a4ecf"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：N006 修订产物、N004 ERRATA 与 1 轮独立盲评；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（本节点为规范性修订；具体机制与科学演化关系仍待经验检验）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无科学演化能力增量；只完成规范/模板修订与可判定性修复。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：按 `GOVERNANCE.md` §3 预注册首个由真实问题或缺口驱动的节点；下一节点必须写明出处，且其复核预算不得超过预注册上限。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点走完 E1–E6；项目仍未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N006：完成出处修订的 E4/E6、盲评与勘误修复"
+    },
+    {
+      "node": "N007-hash-evidence-binding",
+      "files": [
+        {
+          "path": "nodes/N007-hash-evidence-binding/PREREGISTRATION.md",
+          "bytes": 5295,
+          "sha256": "96ec0f3cd8ed06f7f9aacc81a072bb24978d105f5935710d32cffdd5119fb5e6"
+        },
+        {
+          "path": "nodes/N007-hash-evidence-binding/RESULT.md",
+          "bytes": 2249,
+          "sha256": "bc2ba90c5380301f1c89e9cd22d0bd1212dd988935eaf5d201d0c057dd81a005"
+        },
+        {
+          "path": "nodes/N007-hash-evidence-binding/REVIEW.md",
+          "bytes": 2564,
+          "sha256": "ee1628bd60200588aac795585cb95b8cb8441a96757a8351c772bccacf55b326"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；N007 未通过，规则未生效。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚未证明科学演化能力；下一步由 N008 修复模板字段后重新复核。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚未证明科学演化能力；下一步由 N008 修复模板字段后重新复核。"
+        ]
+      },
+      "prereg_first_heading": "# N007：恢复并强制证据引用中的 commit 哈希与 SHA-256 使用"
+    },
+    {
+      "node": "N008-hash-template-fix",
+      "files": [
+        {
+          "path": "nodes/N008-hash-template-fix/PREREGISTRATION.md",
+          "bytes": 3400,
+          "sha256": "7a9955139654697d8d3b554d238a4aae47919880b4e084f5cf99a362c706ba72"
+        },
+        {
+          "path": "nodes/N008-hash-template-fix/RESULT.md",
+          "bytes": 2560,
+          "sha256": "5dac4007edbe99893bac63e412e23dbd682e04578c00be077d3e36b1eedcc3eb"
+        },
+        {
+          "path": "nodes/N008-hash-template-fix/REVIEW.md",
+          "bytes": 2378,
+          "sha256": "efe992dc1bf3186fce4ed78d3ec873333b36a3e86360126a11492838257b6e21"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：N008 模板修复与 N007 强制哈希规则整体；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无科学演化能力增量；完成证据完整性规则。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：按 `GOVERNANCE.md` §3 预注册首个真实问题/缺口驱动节点，其证据引用须遵守 §4.1.1；合并/推送由委方指示后执行。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实节点证明 E1–E6;项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N008：修复 N007 模板证据字段缺口"
+    },
+    {
+      "node": "N009-revision-openness",
+      "files": [
+        {
+          "path": "nodes/N009-revision-openness/CASES.md",
+          "bytes": 1632,
+          "sha256": "053f61540ee67b860e7f5aee524eaae2bc8cecd89246e72001111cd02f69acce"
+        },
+        {
+          "path": "nodes/N009-revision-openness/EXPECTED.md",
+          "bytes": 832,
+          "sha256": "b90eaf730c7d1fba6c5deb75abfd456fd9354518542d0ab95b4f76acadb8788e"
+        },
+        {
+          "path": "nodes/N009-revision-openness/PREREGISTRATION.md",
+          "bytes": 6225,
+          "sha256": "cac6547ff2e773ec26d69b9f48416cab1aa4906066d241feb9eabc075f644966"
+        },
+        {
+          "path": "nodes/N009-revision-openness/RESULT.md",
+          "bytes": 2920,
+          "sha256": "8903e146be74b1ec1bda526585ffef7043aa3d40b0afd420152a44981e29a3f2"
+        },
+        {
+          "path": "nodes/N009-revision-openness/REVIEW.md",
+          "bytes": 3724,
+          "sha256": "e65962720417445fe620ad131e9c7a5fb8495d051ac532b5c5f2e348b13daad8"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：N009 规则与固定回归案例；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无科学演化能力增量；增加防止“把现状当公理”的执行与复核约束。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：按 `GOVERNANCE.md` §3 预注册首个真实问题/缺口驱动节点；任何拒绝性判断按 §6.4 给出可推翻条件；证据引用按 §4.1.1。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N009：防止把当前规范当作不可修改边界"
+    },
+    {
+      "node": "N010-five-question-evaluation",
+      "files": [
+        {
+          "path": "nodes/N010-five-question-evaluation/EVALUATION.md",
+          "bytes": 8060,
+          "sha256": "5b0349eee4ec239f6db338f87c08d1776678cade693b6d62f663b00ed25124a0"
+        },
+        {
+          "path": "nodes/N010-five-question-evaluation/PREREGISTRATION.md",
+          "bytes": 6670,
+          "sha256": "04114874e5ef1cf9debee5f048ccaa16152b2833e8891feac15aa696694bd3d9"
+        },
+        {
+          "path": "nodes/N010-five-question-evaluation/RESULT.md",
+          "bytes": 2337,
+          "sha256": "333707f7d8fc91161da93bdb9fa9b177efc7fd529f08b94b1d5f997efe1ff25b"
+        },
+        {
+          "path": "nodes/N010-five-question-evaluation/REVIEW.md",
+          "bytes": 2384,
+          "sha256": "d24f9cd38d3dd305edfa2f3a1d55e9c8d002ed8181bd91aed9e7abb4e62171b3"
+        },
+        {
+          "path": "nodes/N010-five-question-evaluation/SOURCE.md",
+          "bytes": 1869,
+          "sha256": "85854cb85bbd66e6182d665712dafd68e7132ad2eb1ecefebf4c56c4e6f35b30"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`INCONCLUSIVE`（§58 五问与现行九问存在部分差异，但无已记录失败/决策改变证据支持或否定吸收；结论可被新证据推翻）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；未修改规范，未增加科学演化能力。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方/后继节点决定）：若继续，由 N011 修复本复核问题并重新独立复核；仍不得直接吸收 §58 五问，除非出现预注册所列支持证据。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N010：评估 §58 五问是否应吸收进九问"
+    },
+    {
+      "node": "N011-five-question-evaluation-fix",
+      "files": [
+        {
+          "path": "nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md",
+          "bytes": 12292,
+          "sha256": "66fb0d2e0afd63b334341ba365a013f56b85962fc540cd574786b0a3f3aa4cd6"
+        },
+        {
+          "path": "nodes/N011-five-question-evaluation-fix/PREREGISTRATION.md",
+          "bytes": 6676,
+          "sha256": "5242cc5f83e4eaa9c55c17294fc7a87982ebcf8b1fc944b356aa63bde410bde4"
+        },
+        {
+          "path": "nodes/N011-five-question-evaluation-fix/RESULT.md",
+          "bytes": 2772,
+          "sha256": "1d47e8c8d74f60923e861ad80709f916be7cbbc62e12347c38ce991be4bc8882"
+        },
+        {
+          "path": "nodes/N011-five-question-evaluation-fix/REVIEW.md",
+          "bytes": 2619,
+          "sha256": "8c9870ce7f33a32d0a3065dd4f9fef36f060803af56cc7c03d55c41e384a42b1"
+        },
+        {
+          "path": "nodes/N011-five-question-evaluation-fix/SOURCE-FIXED.md",
+          "bytes": 2398,
+          "sha256": "79d51529cce0152279b1a07dda58c9ac018905b05ecfe2f5acfb6f62c1965696"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：N010 评估修复与证据精度；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`INCONCLUSIVE`（§58 五问与现行九问存在部分差异，但无已记录失败/决策改变证据支持或否定吸收；保留 N009 §6.4 暂定判断与复评条件）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无科学演化能力增量；获得一份可复核的 §58 五问评估与稳定的暂定判断。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：按 `GOVERNANCE.md` §3 选择首个真实问题/缺口驱动节点并预注册；§58 五问与科研方法跨轮次继承均为待证据复评候选，不自动引入。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N011：修复 N010 五问评估的来源、对照与审计精度"
+    },
+    {
+      "node": "N012-multi-window-collaboration",
+      "files": [
+        {
+          "path": "nodes/N012-multi-window-collaboration/PREREGISTRATION.md",
+          "bytes": 7947,
+          "sha256": "ca0e32668eeaacd802a7caf31fba56d14b0f2aa2f229309abf010111caf8093c"
+        },
+        {
+          "path": "nodes/N012-multi-window-collaboration/RESULT.md",
+          "bytes": 3643,
+          "sha256": "ac66ef68fc00055ab6b589f5a7bbf31bc39aee099b0275187dafb00aba78f7a0"
+        },
+        {
+          "path": "nodes/N012-multi-window-collaboration/REVIEW.md",
+          "bytes": 3196,
+          "sha256": "d6e2ebae116741cbf6f789cbc3fff0d7e79a8ad7eed4e2c4ad199343661cfc7b"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：最小多窗口协作入口与协议；不含外部人类审计；不含真实跨机器复用效果验证）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：增加跨窗口恢复/交接入口；未增加科学演化或机器能力，未证明跨问题复用。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：将本分支及结果 push 到 `origin`，使远端窗口可 fetch；随后按 `GOVERNANCE.md` §3 从真实问题/缺口预注册首个经验节点；多窗口角色默认只读恢复/经指派后写入，实际协作效果留待后续事实检验。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N012：建立远端多窗口协作的最小入口与协议"
+    },
+    {
+      "node": "N013-root-docs-check",
+      "files": [
+        {
+          "path": "nodes/N013-root-docs-check/PREREGISTRATION.md",
+          "bytes": 5887,
+          "sha256": "d5d650680c3c6ee9f525a66160debd782b1227de7db220e124bb08d87900f182"
+        },
+        {
+          "path": "nodes/N013-root-docs-check/RESULT.md",
+          "bytes": 3205,
+          "sha256": "96e96b030724f1babce583d768f4cdfc90e10626819360a78da8135e1c0e360e"
+        },
+        {
+          "path": "nodes/N013-root-docs-check/REVIEW.md",
+          "bytes": 3211,
+          "sha256": "4ce17e6bcf97fb1cd6e266f130cc298420d6a615141d4a21d4fcd9001bdcfed7"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：角色默认规则、文档检查器与测试；不含外部人类审计；工具通过不代表科学演化成立）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：增加文档一致性与多窗口默认安全规则；未增加科学演化能力。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：下次编辑后运行 `python3 -B tools/check_docs.py` 与测试；按 `GOVERNANCE.md` §3 从真实问题/缺口预注册首个经验节点；历史预算偏差、N010/N011 来源历史、子项目 UNKNOWN 与 E5 边缘项保持保留。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N013：补角色默认只读规则并加入最小文档一致性检查器"
+    },
+    {
+      "node": "N014-baseline-v1",
+      "files": [
+        {
+          "path": "nodes/N014-baseline-v1/PREREGISTRATION.md",
+          "bytes": 5944,
+          "sha256": "378034aae68c740a0dc73c61a46db57e447d5866d4ec73abc949675bac0f7fe9"
+        },
+        {
+          "path": "nodes/N014-baseline-v1/RESULT.md",
+          "bytes": 2724,
+          "sha256": "80a4b6ce00154e0fabc4f15cf85f249b3a04ebf1bae30b8e27045aa0a249a51a"
+        },
+        {
+          "path": "nodes/N014-baseline-v1/REVIEW.md",
+          "bytes": 2762,
+          "sha256": "f237f01821f185e1d541fed366e588466af94af8f87e5167a6347816698cb187"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：基线 v1 清单、升级/回退规则与入口同步；不含外部人类审计；不证明基线规则正确或科学演化成立）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：获得可核验的基线 v1 与升级/回退记录机制；未增加科学演化能力。"
+        ],
+        "下一步": [
+          "- `README.md#sha256:07e9e2a5a1d5f68f64b574323033ceaabee720f289426e74ea93789a1063ddbc`、`HANDOFF.md#sha256:d450a7d82e75a3e2d2578f236258b46683df91fc96abfdf9848062250cc241b1`、`CURRENT.md#sha256:0cec0d081de52f1751da3006d0ab767e1f70dc9440f08d87949930fe9b1fdbb1`：入口/阅读顺序与下一步同步；",
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：在基线 v1 下从真实问题/缺口/反证预注册首个真实经验周期；如需变更基线，按 `BASELINE.md` 升级规则产出新版本，旧 v1 保留。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：尚无真实经验节点证明 E1–E6；项目尚未证明具备科学演化能力。"
+        ]
+      },
+      "prereg_first_heading": "# N014：确立基线 v1 与可升级规则"
+    },
+    {
+      "node": "N015-first-empirical-cycle",
+      "files": [
+        {
+          "path": "nodes/N015-first-empirical-cycle/EXPERIMENT.md",
+          "bytes": 3693,
+          "sha256": "8bb8d8a5d24bed953bf1f27ae31b09ebeb68f43186de8b2f8f4fe7fd6a07ae0b"
+        },
+        {
+          "path": "nodes/N015-first-empirical-cycle/PREREGISTRATION.md",
+          "bytes": 6231,
+          "sha256": "5bd67da3474a844e720af884dc88341f8efbd035dc6c622968ac891f5fc9b42c"
+        },
+        {
+          "path": "nodes/N015-first-empirical-cycle/RESULT.md",
+          "bytes": 3210,
+          "sha256": "7ca97dcd8409588119beb0f93ef600a0d7424be8f00f4a2c935f66f806ec181d"
+        },
+        {
+          "path": "nodes/N015-first-empirical-cycle/REVIEW.md",
+          "bytes": 2786,
+          "sha256": "82b49772697fe1fcb5c1170af88ed156ff2c1d95c7a8ba06f1c4006529949a00"
+        },
+        {
+          "path": "nodes/N015-first-empirical-cycle/results.json",
+          "bytes": 3060,
+          "sha256": "e44c522fb980a68d135479583eae29bfa673c959bdb25b92e6bca516eee493d3"
+        },
+        {
+          "path": "nodes/N015-first-empirical-cycle/run_fault_injection.py",
+          "bytes": 5641,
+          "sha256": "f2cda692c5299f56d3723c1950dd4178566608a4804c6353c44a66c2674be21b"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（实验可复现、预测未改、证据固定；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`SUPPORTED`（仅限：固定快照 `9fa5214` 上九类预定义缺陷的检出边界；不外推一般检出率或领域科学结论）"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：获得检查器在固定快照上的可复现检出边界事实；未增加科学演化能力，未修改基线。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：如建立 baseline v2，可依据本结果预注册候选改进（如检测短/畸形哈希引用、阅读顺序一致性、来源段存在性；语义措辞仍需独立复核）；不得直接以本结果改写基线 v1，需按 `BASELINE.md` 升级规则产生 v2。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目经验周期；本次只完成根规则/工具层面的首个经验检验。"
+        ]
+      },
+      "prereg_first_heading": "# N015：首个经验周期——基线 v1 文档检查器对预定义缺陷类别的检出边界"
+    },
+    {
+      "node": "N016-autonomy-e6",
+      "files": [
+        {
+          "path": "nodes/N016-autonomy-e6/CASES.md",
+          "bytes": 2394,
+          "sha256": "84f7e3506d64f3f77427d96950075ad89b7593f5a922e152fc68392a29bf1316"
+        },
+        {
+          "path": "nodes/N016-autonomy-e6/EXPECTED.md",
+          "bytes": 846,
+          "sha256": "1de90114cb8437cb2c5991f4a4ba47d1053da473224b160f38f77be4c9bc92ff"
+        },
+        {
+          "path": "nodes/N016-autonomy-e6/PREREGISTRATION.md",
+          "bytes": 8287,
+          "sha256": "df62df319f423295685bb640635f041ed13eabf9efc00946a0f67b9e6b8a54cb"
+        },
+        {
+          "path": "nodes/N016-autonomy-e6/RESULT.md",
+          "bytes": 2480,
+          "sha256": "6a77f2c6c5d00dd3051d85871bcc1f8d15c5c2ddac189e076b7b4ebd92911360"
+        },
+        {
+          "path": "nodes/N016-autonomy-e6/REVIEW.md",
+          "bytes": 2535,
+          "sha256": "0a248e18bf655a05cfd44a20b8e1c4332e418bf3ddd510173a80a29b5a13a293"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；修订未生效。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方决定）：由 N017 修复 README/CURRENT 并重新独立复核；通过后再按 `BASELINE.md` 升级规则建立 baseline v2 并做区分自主/外部指定的经验节点。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍未证明系统具备自主科学演化能力；尚无领域/子项目经验周期。"
+        ]
+      },
+      "prereg_first_heading": "# N016：恢复自主与出处双维度目标并拆分 E6"
+    },
+    {
+      "node": "N017-autonomy-e6-fix",
+      "files": [
+        {
+          "path": "nodes/N017-autonomy-e6-fix/PREREGISTRATION.md",
+          "bytes": 5465,
+          "sha256": "632565e7b10fc87c18d35b035ab9676769c090ecec5a57319e0c58b9799a7f96"
+        },
+        {
+          "path": "nodes/N017-autonomy-e6-fix/RESULT.md",
+          "bytes": 3275,
+          "sha256": "e19b0f6f3efddce4ee60296d8bb9830c4ffbcf0741f0d89c0579b5cf7e864135"
+        },
+        {
+          "path": "nodes/N017-autonomy-e6-fix/REVIEW.md",
+          "bytes": 2328,
+          "sha256": "51b2b98b41831548d34bfd10adc6fed7e22e02c6bd7344b3080872acdabedca3"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：双维度目标/E6 修订生效、入口同步与 baseline v2；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：获得恢复后的双维度定义与 baseline v2；未增加科学演化能力，未证明自主生成/选择已在真实周期成立。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目经验周期；下一步应按 `GOVERNANCE.md` §3 设计的经验节点必须区分“系统自主生成并选择后继”与“外部指定”，并用干预/反事实/独立复核检验 E6a/E6b。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目经验周期；下一步应按 `GOVERNANCE.md` §3 设计的经验节点必须区分“系统自主生成并选择后继”与“外部指定”，并用干预/反事实/独立复核检验 E6a/E6b。"
+        ]
+      },
+      "prereg_first_heading": "# N017：修复 N016 入口文档一致性并完成自主+出处修订"
+    },
+    {
+      "node": "N018-map-lines",
+      "files": [
+        {
+          "path": "nodes/N018-map-lines/PREREGISTRATION.md",
+          "bytes": 8090,
+          "sha256": "4cbd20d29ac72ad7008f05fa26f04242de0991aef87815d2ac041253d4ef5057"
+        },
+        {
+          "path": "nodes/N018-map-lines/RESULT.md",
+          "bytes": 3246,
+          "sha256": "0fb4e1c962af54154fbb696414608701d3deb84aebeacfc06b134977fef2a1f3"
+        },
+        {
+          "path": "nodes/N018-map-lines/REVIEW.md",
+          "bytes": 3173,
+          "sha256": "0c9399327f6b0ccc15c0ff00ab50a00c1eb6d99b53d17bd15b42ef354783c919"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：关系图、线规则、模板字段与 baseline v3；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：获得科学演化关系表示与主线/支线转换规则；未增加科学演化能力，未建立真实科学主线。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目经验周期；下一步从真实问题/缺口建立候选线，再按 E6a/E6b 与 §6.3 决定主线/支线，检验自主生成/选择与出处。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目经验周期；下一步从真实问题/缺口建立候选线，再按 E6a/E6b 与 §6.3 决定主线/支线，检验自主生成/选择与出处。"
+        ]
+      },
+      "prereg_first_heading": "# N018：建立科学演化关系图（PROJECT_MAP）与主线/支线最小规则"
+    },
+    {
+      "node": "N019-map-actual-evolution",
+      "files": [
+        {
+          "path": "nodes/N019-map-actual-evolution/PREREGISTRATION.md",
+          "bytes": 9265,
+          "sha256": "7b8b325c5642a0fc29f8f421c16103217d4d601299d2f498f33abc11fb774707"
+        },
+        {
+          "path": "nodes/N019-map-actual-evolution/RESULT.md",
+          "bytes": 2191,
+          "sha256": "7596c21ace24c1c618df9e392a6c709d6ed7d46f48f73b8ec318890ca3b316fb"
+        },
+        {
+          "path": "nodes/N019-map-actual-evolution/REVIEW.md",
+          "bytes": 1643,
+          "sha256": "de1be2cde0884f0c085b6efb3fc9c612b5630383c5a8480d23a4705ca73e6266"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；修订未生效，未建基线 v4。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方决定）：N020 补齐线 `origin_ref`/`transition_ref`、逐节点证据表，修复 HANDOFF/CURRENT/README 状态，复核 PASS 后建基线 v4。"
+        ],
+        "复核轮次": [],
+        "复核状态": [
+          "- 未通过：线表缺 `origin_ref`/`transition_ref` 及逐节点证据路径；HANDOFF 未纳入待复核状态；CURRENT 基线 v2/v3 矛盾及旧 baseline v2 措辞；README BASELINE 描述旧。"
+        ],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目应用线；自主性 E6b 尚未真实周期检验。"
+        ]
+      },
+      "prereg_first_heading": "# N019：把 PROJECT_MAP 改为科学演化系统自身演化的真实关系图"
+    },
+    {
+      "node": "N020-map-evidence-fix",
+      "files": [
+        {
+          "path": "nodes/N020-map-evidence-fix/PREREGISTRATION.md",
+          "bytes": 6331,
+          "sha256": "d30ae1066ec60eda632eed6e2dbdf4ab74e0edb692be83679d01f396c64602b7"
+        },
+        {
+          "path": "nodes/N020-map-evidence-fix/RESULT.md",
+          "bytes": 1883,
+          "sha256": "cc071d7646e23f9353acba91840a81cf1bca14df5ff523c92e9d56984c346869"
+        },
+        {
+          "path": "nodes/N020-map-evidence-fix/REVIEW.md",
+          "bytes": 1554,
+          "sha256": "85b3377a17d2bc5531bf0c05af3def2225363ad323b13260390b04148d5f5291"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；修订未生效，未建基线 v4。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方决定）：N021 最小修复 CURRENT/PROJECT_MAP 残留措辞并重新复核；PASS 后建基线 v4。"
+        ],
+        "复核轮次": [],
+        "复核状态": [
+          "- `HANDOFF.md`：当前待复核状态说明；"
+        ],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目应用线；自主 E6b 待真实周期检验。"
+        ]
+      },
+      "prereg_first_heading": "# N020：补全主线/支线 origin_ref、transition_ref 与节点证据并修复入口状态"
+    },
+    {
+      "node": "N021-entry-fix",
+      "files": [
+        {
+          "path": "nodes/N021-entry-fix/PREREGISTRATION.md",
+          "bytes": 4356,
+          "sha256": "cd68d6f4bd6fc0ca02639b47c7bad447b143f57625ff087f5f35118856700ce6"
+        },
+        {
+          "path": "nodes/N021-entry-fix/RESULT.md",
+          "bytes": 1904,
+          "sha256": "937c67a04a76485ebe7f1949ac5b99c318853e9b1daf4502398002fe804a38f7"
+        },
+        {
+          "path": "nodes/N021-entry-fix/REVIEW.md",
+          "bytes": 1665,
+          "sha256": "e7364162c8c6de8a6558ab43b7fa661bcf3b5f8ae75852f4032e5cd5bd8c0488"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核未通过；按 1 轮预算停止，不第二轮）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：无；修订未生效，未建基线 v4。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步（待委方决定）：N022 统一 PROJECT_MAP/HANDOFF/CURRENT 各处的节点/升级表述，明确允许修订 L007 状态文字，并重新复核；PASS 后建基线 v4。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目应用线；自主 E6b 待真实周期检验。"
+        ]
+      },
+      "prereg_first_heading": "# N021：修复 N020 残留入口矛盾并完成关系图修订"
+    },
+    {
+      "node": "N022-state-cleanup",
+      "files": [
+        {
+          "path": "nodes/N022-state-cleanup/PREREGISTRATION.md",
+          "bytes": 6127,
+          "sha256": "6d261a36ca38d7b80e76bb780e8c762c837156fd038de428732175d67d4d63c9"
+        },
+        {
+          "path": "nodes/N022-state-cleanup/RESULT.md",
+          "bytes": 2335,
+          "sha256": "4a12dc4739c475b01815b1d2b6e7dc96cf778fa68a59f8ade20afbba850f782a"
+        },
+        {
+          "path": "nodes/N022-state-cleanup/REVIEW.md",
+          "bytes": 1159,
+          "sha256": "daa7ec4405eea03c229f8c03215bfc41ee11e7ca67e11989dcc9557e289631f2"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：入口状态统一与 baseline v4；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：完成 N001–N018 科学演化系统自身演化关系图与基线 v4；未增加真实领域/自主能力。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：按 PROJECT_MAP 的 L001/L002–L007 与 GAP 推进首个真实科学问题/候选线；非必要不再加治理节点。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目应用线；E6b 自主性待真实周期检验。"
+        ]
+      },
+      "prereg_first_heading": "# N022：统一入口中的待复核节点与升级表述并完成地图修订收尾"
+    },
+    {
+      "node": "N023-science-collab",
+      "files": [
+        {
+          "path": "nodes/N023-science-collab/PREREGISTRATION.md",
+          "bytes": 10351,
+          "sha256": "9e31f9fdaba87c15d8249d98d6adaca272ca1632471071a712436fd2e8b278a5"
+        },
+        {
+          "path": "nodes/N023-science-collab/RESULT.md",
+          "bytes": 2919,
+          "sha256": "cdf7333c485182a9b9dd6166e9b6024757eeb6a8839b03d74fe7611951a12940"
+        },
+        {
+          "path": "nodes/N023-science-collab/REVIEW.md",
+          "bytes": 1414,
+          "sha256": "751c3e4654d75a205fb3175494973d59b1943394bec20c521e03c1d30f9ba76b"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（范围：science 资产层、科研 CURRENT/HANDOFF、方法继承规则与 baseline v5；不含外部人类审计）"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：增加 science 资产层、科研入口/最小交接与方法继承规则；未增加机器能力或证明跨机器多窗口复用。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步：在正确 `/root/scientific-evolution` 窗口完成真正的 A/D 双窗口握手与角色指派；按 GAP-02/真实问题预注册首个真实经验周期，并在节点中记录方法继承；不继续加治理节点除非真实缺口。"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 8. 认识变化"
+        ],
+        "结果裁定": [
+          "## 7. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目应用线；E6b 自主性待真实周期检验；MW-001 待双窗口实际复用才可 REUSED。"
+        ]
+      },
+      "prereg_first_heading": "# N023：按多窗口协作经验文档建立 science 资产层、科研 CURRENT/HANDOFF 与方法跨轮继承规则"
+    },
+    {
+      "node": "N024-handoff-relay-closure",
+      "files": [
+        {
+          "path": "nodes/N024-handoff-relay-closure/PREREGISTRATION.md",
+          "bytes": 3768,
+          "sha256": "0e51a0c8a767a80b8c971a97b657c01b98aeaaf911e5f2742b5ae033531e8205"
+        },
+        {
+          "path": "nodes/N024-handoff-relay-closure/RESULT.md",
+          "bytes": 8925,
+          "sha256": "58c031984feb738148302f57bf8049cc1e351178d319e87cbcebdffab5a844b7"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- **工程/治理验收：`PASS`（限定范围：根入口索引、状态区分、写回约定与固定提交验证；独立复核建议 `LIMITED PASS`，完整 main 复跑通过）。**",
+          "**距总目标：** 远端任务入口、状态区分、结果回写约定和独立复核报告已经进入主线；N024 工程/治理验收已限定范围通过，但后继窗口消费尚未证明，`STRUCTURE.md` 目录职责仍待补，MW-001 未跨问题复用，系统自主生成并选择后继科学问题、持续研究和修正的能力仍未得到经验验证，距离“自主、持续实现科学演化”仍有实质距离。"
+        ],
+        "科学/经验裁定": [
+          "- **科学/经验裁定：`N/A`。**"
+        ],
+        "line_role": [],
+        "line_id": [],
+        "继承方法": [],
+        "能力增量": [
+          "7. 本节点是协作工程能力建设，不是科学发现、机器能力增量或自主科学演化证据。"
+        ],
+        "下一步": [
+          "## 6. 下一步裁定与距总目标"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [],
+        "结果裁定": [],
+        "目标距离": []
+      },
+      "prereg_first_heading": "# N024 预注册：远端 handoff 发现与回写闭环修正"
+    },
+    {
+      "node": "N025-handoffs-structure",
+      "files": [
+        {
+          "path": "nodes/N025-handoffs-structure/PREREGISTRATION.md",
+          "bytes": 7718,
+          "sha256": "c4f1a3908e447720a4876d55f926fa01a481b45772b3a5bdec9e703da2f68038"
+        },
+        {
+          "path": "nodes/N025-handoffs-structure/RESULT.md",
+          "bytes": 6094,
+          "sha256": "9aae21475128258ff6ae7caaefbbc533cb9e44df11d0024e13817385ae3656bc"
+        },
+        {
+          "path": "nodes/N025-handoffs-structure/REVIEW.md",
+          "bytes": 4887,
+          "sha256": "5fc108aae218d3742c5abd2e53e689bec45330b678e6dc9f3061c2ee66236eea"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：`STRUCTURE.md` `handoffs/` 职责最小修订与入口状态；独立复核 1/1 轮 `PASS`；非自动派发/非真实后继消费/非外部人类审计）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N024 复核/结果缺口；`line_transition`：`none`；本节点不改 `PROJECT_MAP.md`（按预注册边界，关系以节点证据与后续地图修订为准）。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N024 复核/结果缺口；`line_transition`：`none`；本节点不改 `PROJECT_MAP.md`（按预注册边界，关系以节点证据与后续地图修订为准）。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`）；消费 N024 独立复核报告与 N024 RESULT、`handoffs/README.md`/`HANDOFF.md` 的窗口接力约定；因该方法/证据改变的决定：仅补最小职责与不可替代边界，不建自动调度、不把文档写入当消费；失败/反例拒绝条件：若新增职责重复形成矛盾权威或退化为调度/许可状态机，则拒绝并回退该结构修订。MW-001 未 `REUSED`。"
+        ],
+        "能力增量": [
+          "## 8. 能力增量、目标距离与下一步",
+          "- 能力增量：结构文档与远端交接索引/入口一致；未增加机器能力、未完成真实双窗口消费。"
+        ],
+        "下一步": [
+          "## 8. 能力增量、目标距离与下一步",
+          "- 下一步：在远端合并后，由真实后继窗口仅从 `main` 根入口发现并读取 N024/N025 记录，记录其消费与改变决定；随后回到科学主线，围绕 `GAP-02`（E6b）或 `GAP-01`（真实领域应用）预注册真实经验节点。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 6. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 5. 结果裁定"
+        ],
+        "目标距离": [
+          "## 8. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域/子项目应用线；E6b 自主性未验证；MW-001 未跨问题复用；距离“自主、持续实现科学演化”仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N025 预注册：在 STRUCTURE.md 定义 `handoffs/` 职责（最小结构修订）"
+    },
+    {
+      "node": "N026-pr001-successor-cycle",
+      "files": [
+        {
+          "path": "nodes/N026-pr001-successor-cycle/EXPERIMENT.md",
+          "bytes": 3298,
+          "sha256": "ae302a2f1d7104e2fa8a73f61e053138bfaaf8e7f308308c9d2010977b770625"
+        },
+        {
+          "path": "nodes/N026-pr001-successor-cycle/PREREGISTRATION.md",
+          "bytes": 8329,
+          "sha256": "1361a6fa36fef25eb6c642ee6b640888827ab922f0b894871bc8ca850fb44bf0"
+        },
+        {
+          "path": "nodes/N026-pr001-successor-cycle/RESULT.md",
+          "bytes": 8061,
+          "sha256": "01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538"
+        },
+        {
+          "path": "nodes/N026-pr001-successor-cycle/REVIEW.md",
+          "bytes": 4893,
+          "sha256": "aa71ca777d0831ceb5f1c3f33ff9d57c6f6f67577293181fdfba0dcc45400bc0"
+        },
+        {
+          "path": "nodes/N026-pr001-successor-cycle/results.json",
+          "bytes": 1539,
+          "sha256": "c6e88ba801d5209b20f4a27e3a843641e095427b4231c7148527fa4584fb15f1"
+        },
+        {
+          "path": "nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py",
+          "bytes": 6933,
+          "sha256": "c4bb5d0f2785dee9cb80070d6c30cd9290664e22fde79a8d4102d3f842b6720c"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（实验可复现、预注册先于产物、判据未改、阴性结果保留、独立复核 1/1 轮 `PASS`；不含外部人类审计）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`REFUTED`（仅限：PR001 固定合成数据上“OLS 调整 C 后达到预注册收缩与阈值条件”的假设；待后继问题检验）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：PR001 结果 + `GAP-01/GAP-02`；`line_transition`：`none`；本节点不改 `PROJECT_MAP.md`，关系以固定节点证据为准。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：PR001 结果 + `GAP-01/GAP-02`；`line_transition`：`none`；本节点不改 `PROJECT_MAP.md`，关系以固定节点证据为准。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`）；消费证据：PR001 固定预注册/结果与 N015 受控经验周期格式（固定输入、预注册判据、可复算、保留阴性）；因该方法/证据改变的决定：采用固定数据与前置判据而非事后叙事，记录后继候选 A–D 与选择依据；失败/反例拒绝条件：若判据事后修改或只保留阳性结果，则本节点证据无效；MW-001 未 `REUSED`。"
+        ],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：首次在固定子项目数据上完成一个由前序阴性结果直接引出的后继经验周期，并保留阴性结果；未增加机器能力或证明自主科学演化。"
+        ],
+        "下一步": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步出处：本节点 `REFUTED` + 稀疏重叠描述引出后继候选——预注册检验重叠/正性诊断与分层/匹配估计（或更大样本/不同估计器）能否在 PR001 数据上复现随机化基准，并保留阴性；另需真实第二窗口消费 `main` 根入口记录。未获新指派前窗口默认只读。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 6. 认识变化"
+        ],
+        "结果裁定": [
+          "## 5. 结果裁定"
+        ],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域数据/外部有效性；E6b 未裁定；MW-001 未 `REUSED`；真实第二窗口消费未证明；距离“自主、持续实现科学演化”仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N026 预注册：由 PR001 阴性结果驱动的后继经验周期——C 调整能否消除观测臂混杂偏差"
+    },
+    {
+      "node": "N029-handoff-state-protocol",
+      "files": [
+        {
+          "path": "nodes/N029-handoff-state-protocol/PREREGISTRATION.md",
+          "bytes": 10161,
+          "sha256": "f2f84a4baf7319167a8afa022bd10b2c1fce9565e7adf9bbe4191d5c3dd21a09"
+        },
+        {
+          "path": "nodes/N029-handoff-state-protocol/RESULT.md",
+          "bytes": 7015,
+          "sha256": "bb7cf104b87a90799f431e6962e331b4afad44c08eed54819a8dbfabb858444f"
+        },
+        {
+          "path": "nodes/N029-handoff-state-protocol/REVIEW.md",
+          "bytes": 5100,
+          "sha256": "62ce247c38b2b12d6cec5be06e8f753c898078266c42f5413b26021d84bb978c"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：handoff 索引去重状态、单一写入+构造追加消费记录规则、写回目标澄清与入口同步；独立复核 1/1 轮 `PASS`；非外部人类/独立机器审计）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N024/N027 索引闭合反复缺陷 + 委方要求参考 chatgpt_asm；`line_transition`：`none`；本节点不改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N024/N027 索引闭合反复缺陷 + 委方要求参考 chatgpt_asm；`line_transition`：`none`；本节点不改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`）；消费证据：上游 `chatgpt_asm` 多窗口经验（外部 `REPORTED`）与我仓 N024/N027 索引滞后事实；因该方法/证据改变的决定：采用单写任务 HANDOFF/追加消费记录与纯目录导航，不再让执行窗口维护中央状态；失败/反例拒绝条件：若后续结果仍需执行窗口更新中央索引或再次出现虚假 OPEN 状态，则本协议失败并重评。`MW-001` 未 `REUSED`。"
+        ],
+        "能力增量": [
+          "## 8. 能力增量、目标距离与下一步",
+          "- 能力增量：协作交接协议结构性消除中央索引状态重复；未增加自动调度或真实多窗口验证能力。"
+        ],
+        "下一步": [
+          "## 8. 能力增量、目标距离与下一步",
+          "- 下一步：构造窗口在后续任务（含 N028 消费）按新 §4 在任务文件追加消费记录而非更新中央状态表；另立节点处理基线 v6 与 `PROJECT_MAP` N020–N026 登记；由无前史窗口完成 N028 独立复核。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 6. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 5. 结果裁定"
+        ],
+        "目标距离": [
+          "## 8. 能力增量、目标距离与下一步",
+          "- 目标距离：真实无前史窗口消费、基线 v6、PROJECT_MAP 补登记、E6b `met`、真实领域应用与 MW-001 `REUSED` 仍未完成；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N029 预注册：按 chatgpt_asm 单一写入/追加日志模式修正 handoff 索引闭合"
+    },
+    {
+      "node": "N030-baseline-v6-map-sync",
+      "files": [
+        {
+          "path": "nodes/N030-baseline-v6-map-sync/PREREGISTRATION.md",
+          "bytes": 9119,
+          "sha256": "d27734e18918b08125f21d9330e498868917f0561d1af2a5c939a1c1a90dbcd7"
+        },
+        {
+          "path": "nodes/N030-baseline-v6-map-sync/RESULT.md",
+          "bytes": 3877,
+          "sha256": "ab24ca7f7c2db6796e5a9c3cd716d7386e1bc809f6441a5af5bd3ba51266154e"
+        },
+        {
+          "path": "nodes/N030-baseline-v6-map-sync/REVIEW.md",
+          "bytes": 2742,
+          "sha256": "4018729153adbb2039517976bbdecb45230fb4d81701626519e10a16d358bf9f"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（复核阻断：地图 N025/N029 线归属与节点固定结果冲突；不建立 v6）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`。"
+        ],
+        "line_role": [
+          "- 阻断项：`PROJECT_MAP.md` 将 N025、N029 归入 `L006` branch，与它们固定 `RESULT.md` 显式 `line_role: mainline; line_id: L001` 冲突；违反预注册成功标准 2，不能进入 closure，不能建立 v6。",
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N029 RESULT 未决基线/地图缺口；`line_transition`：`none`；本节点自身未写入地图（node table 未含 N030）。"
+        ],
+        "line_id": [
+          "- 阻断项：`PROJECT_MAP.md` 将 N025、N029 归入 `L006` branch，与它们固定 `RESULT.md` 显式 `line_role: mainline; line_id: L001` 冲突；违反预注册成功标准 2，不能进入 closure，不能建立 v6。",
+          "- 失败暴露：地图补登记不能按“看起来属于协作主题”分配，必须以节点固定结果自述的 `line_id` 为准；N030 的 L006 归属判断错误，保留为失败记录。",
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N029 RESULT 未决基线/地图缺口；`line_transition`：`none`；本节点自身未写入地图（node table 未含 N030）。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`N/A`（本节点为治理/基线一致性修订，不涉及具体科研方法资产复用）；失败拒绝条件：若地图线归属与固定节点结果冲突，或复核未 PASS 仍写 v6，则停止并保留失败。`MW-001` 未 `REUSED`。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：无（修订未通过）；仅保留地图/规则部分有效变更和失败发现的线归属约束。"
+        ],
+        "下一步": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步出处：本节点 REVIEW 阻断项与固定节点 N025/N029 RESULT；后继节点应修正地图 N025/N029 归属为 L001（或其有证裁定），再按原预注册要求完成独立复核与基线 v6；N030 产物提交历史保留，不静默覆盖。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1；复核 `PARTIAL`，按规则停止，不进入 closure。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：基线 v5 漂移与地图线条目未闭合；v6 尚未建立；科学能力/E6b/真实领域仍未推进。"
+        ]
+      },
+      "prereg_first_heading": "# N030 预注册：修复基线 v5 漂移并补登记 PROJECT_MAP N020–N026/N029"
+    },
+    {
+      "node": "N031-baseline-v6-map-fix",
+      "files": [
+        {
+          "path": "nodes/N031-baseline-v6-map-fix/PREREGISTRATION.md",
+          "bytes": 6180,
+          "sha256": "d12412c4701321a437d44fc84966c2e7e449dac1edd2fe0099ef94b6b10f9d10"
+        },
+        {
+          "path": "nodes/N031-baseline-v6-map-fix/RESULT.md",
+          "bytes": 4625,
+          "sha256": "03bc3814f74715e010e58f21f63b6062351495815fbd7a6772e65f8c69272446"
+        },
+        {
+          "path": "nodes/N031-baseline-v6-map-fix/REVIEW.md",
+          "bytes": 3373,
+          "sha256": "0c4abcc2cfdc8a205a28fd89c581d0e38ab7ff9b32ca817834c3f7a9090bd802"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：修正 N025/N029 地图线归属、澄清 HANDOFF 交叉引用、按规则建立基线 v6 并保留 v5；独立复核 1/1 轮 PASS；非外部人类/无前史独立窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N030 REVIEW 阻断/N030 RESULT；`line_transition`：`none`；本节点自身未写入地图。"
+        ],
+        "line_id": [
+          "- 基线 v6 记录当前 8 个规范文件固定快照；修复 N030 地图归属错误；明确地图派生归属须以固定节点结果自述的 `line_id` 为准，不得按主题猜测覆盖。",
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N030 REVIEW 阻断/N030 RESULT；`line_transition`：`none`；本节点自身未写入地图。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`N/A`（治理/基线维护，不涉及具体科研方法复用）；失败拒绝条件：若地图归属再次与固定结果冲突或 closure 改变 v6 清单文件，则本基线无效并重评。`MW-001` 未 `REUSED`。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：恢复当前基线 v6 与 HEAD 规范文件一致性；补齐地图 N020–N026/N029 登记与线归属；未增加科学能力/自动调度/真实领域结果。"
+        ],
+        "下一步": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步出处：`BASELINE` v6 与 `CURRENT` 进程状态；执行无前史窗口完成 N028 复核；构造窗口消费 N028 时按 N029 §4 向任务文件追加消费记录；随后围绕 N026 `REFUTED` 后继候选或真实领域问题预注册经验周期，不继续增加纯治理节点。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：E6b 仅 partial；MW-001 `RECORDED`；真实领域/外部数据（GAP-01）未开始；无前史独立窗口 N028 仍待执行；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N031 预注册：修正 N025/N029 地图线归属并完成基线 v6"
+    },
+    {
+      "node": "N032-repository-integrity-audit",
+      "files": [
+        {
+          "path": "nodes/N032-repository-integrity-audit/PREREGISTRATION.md",
+          "bytes": 4205,
+          "sha256": "098022de316a1f73b3b9eda37046b3275f658907fcbdfcf7c61e14a0b78cabe2"
+        },
+        {
+          "path": "nodes/N032-repository-integrity-audit/RESULT.md",
+          "bytes": 11007,
+          "sha256": "37aebcb529473c26901016c54e7c4b7a26c9b82ee5f9ff34c5f7b093695e78c1"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（限定范围：完成根仓库结构/记录审查与确定性派生入口修复；确认多项需基线升级或独立窗口处理的问题；本轮运行验证受环境阻塞，且尚无独立复核）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（本节点不提出领域经验主张，不新增科学能力证据）。"
+        ],
+        "line_role": [
+          "- 明确指出 `PROJECT_MAP.md` 尚未列入 N030/N031，虽然两节点结果均自述 `line_role=mainline; line_id=L001`；该事实保留为待审问题，不在本轮越过基线规则修改地图。",
+          "- **line_role**：`mainline`；`line_id`：`L001`；来源：委方全项目审计指令、当前入口/地图不一致与 N031 已知归因残留。N032 尚未登记进 `PROJECT_MAP.md`，与 B2 一并保留为地图待修问题。"
+        ],
+        "line_id": [
+          "- 明确指出 `PROJECT_MAP.md` 尚未列入 N030/N031，虽然两节点结果均自述 `line_role=mainline; line_id=L001`；该事实保留为待审问题，不在本轮越过基线规则修改地图。",
+          "| B2 | 关系图覆盖不完整 | `PROJECT_MAP.md` §2、§3.1 | N030 与 N031 均有节点目录、预注册、结果和 `line_id=L001`，但未出现在 L001 node_refs 与节点证据表；N031 RESULT 明确记载“本节点自身未写入地图”。N025/N029 等治理节点则已列入地图 | 需要裁定地图是否应登记所有主线节点，及 N030/N031 是否应补入；不得由审计者按主题猜测关系。修订同样涉及 v6 基线 |",
+          "- **line_role**：`mainline`；`line_id`：`L001`；来源：委方全项目审计指令、当前入口/地图不一致与 N031 已知归因残留。N032 尚未登记进 `PROJECT_MAP.md`，与 B2 一并保留为地图待修问题。"
+        ],
+        "继承方法": [],
+        "能力增量": [],
+        "下一步": [
+          "> **对象契约**：类型=工程/治理审计结果；初衷=记录全根仓库完整性审计、确定性修复与未决审查项；职责=给出可追溯的项目状态、问题分级、修复结果和下一步裁决；边界=本结果不代表独立复核，不把文档/工具完善等同于科学演化能力。",
+          "## 7. 下一步裁决与距总目标"
+        ],
+        "复核轮次": [],
+        "复核状态": [],
+        "认识变化": [
+          "## 6. 认识变化与规则影响",
+          "4. **停止继续扩张纯治理工作**：完成必要的一致性修复后，回到 N026 的 `REFUTED` 后继候选或 GAP-02/GAP-01 的真实经验问题，建立能实际检验认识变化、系统生成/选择后继与持续反馈的经验周期。"
+        ],
+        "结果裁定": [
+          "## 5. 结果裁定"
+        ],
+        "目标距离": []
+      },
+      "prereg_first_heading": "# N032 预注册：全项目完整性审计与确定性修复"
+    },
+    {
+      "node": "N033-scientific-evolution-design",
+      "files": [
+        {
+          "path": "nodes/N033-scientific-evolution-design/DESIGN.md",
+          "bytes": 19974,
+          "sha256": "ed5e496ecd777b8b2bf85116a1af38711dad088361b88b858df9ca6e88bda9e7"
+        },
+        {
+          "path": "nodes/N033-scientific-evolution-design/PREREGISTRATION.md",
+          "bytes": 7598,
+          "sha256": "bf79d29aabcbc880ef0e6d463e77dc45f5e94dbdb9ca052fd0a6164b9541dce3"
+        },
+        {
+          "path": "nodes/N033-scientific-evolution-design/RESULT.md",
+          "bytes": 6061,
+          "sha256": "9801fcac41d69db24bfb683bc2e14ad801eb7fcfa06d84c74b2904afd703e0dd"
+        },
+        {
+          "path": "nodes/N033-scientific-evolution-design/REVIEW.md",
+          "bytes": 4270,
+          "sha256": "e2dd5c605f08254f9aa86c42990f78e5db0eb35e05b98e5e2f538e144f8502bb"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：N033 设计提案按预注册交付并通过 1 轮独立上下文 AI 复核；非外部人类/无前史独立窗口，设计仍为未采纳 PROPOSAL）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（本节点是设计提案，无新的经验主张；方向诊断基于固定记录，不声称 E1–E6 完整评级或系统能力）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方核验方向要求 + N028/N032 结果；`line_transition`：`none`；本节点未写入 `PROJECT_MAP.md`（N032 已记录 N030/N031/N032 地图覆盖待后继）。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方核验方向要求 + N028/N032 结果；`line_transition`：`none`；本节点未写入 `PROJECT_MAP.md`（N032 已记录 N030/N031/N032 地图覆盖待后继）。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`）；消费证据：上游 `chatgpt_asm` 的单一写入/任务 HANDOFF 经验（`REPORTED`）、N029 handoff 协议、N032 审计发现；因该方法/证据改变的决定：采用对象写入边界+纯导航+构造追加消费记录、独立性 I0–I3 披露；失败/反例拒绝条件：若设计被当作权威/新规范或用检查器通过替代证据，则拒绝采纳。`MW-001` 未 `REUSED`。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：形成一份可讨论、可复核的派生操作设计；未增加机器能力、未创建目录/平台、未证明 E6b 或真实领域能力。"
+        ],
+        "下一步": [
+          "- 新增 `nodes/N033-scientific-evolution-design/DESIGN.md`（`PROPOSAL v0.1`，派生非权威）：对象/写入者/唯一事实与生命周期；系统边界、A0–A4、独立性 I0–I3；完整科学演化闭环与系统自身演化子闭环；E1–E6/E6a/E6b 操作矩阵及截至固定输入的当前方向诊断；现有目录映射（不建 11 目录、不建 `SYSTEM_MODEL.md`）；N029 handoff/独立窗口约定；反例/停止规则；设计自身验证/采纳门槛与下一步。",
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步（不继续扩张纯治理工作）："
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：N033 只是设计提案（RECORDED），尚未经无前史独立窗口（I2）验证，未在真实周期中证明能改变选择/验证行为；E6b 仅 `partial`，MW-001 `RECORDED`，GAP-01 未开始；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N033 预注册：科学演化系统运行与自演化详细设计（提案）"
+    },
+    {
+      "node": "N034-causal-loop-experiment",
+      "files": [
+        {
+          "path": "nodes/N034-causal-loop-experiment/EXPERIMENT.md",
+          "bytes": 3333,
+          "sha256": "ac4aed520f42c4a02010cebd0bec7682b2b8665a35ac7940604f061db9610c1d"
+        },
+        {
+          "path": "nodes/N034-causal-loop-experiment/PREREGISTRATION.md",
+          "bytes": 6956,
+          "sha256": "47dc927ea1c4aca4a960ae9c8b1cc3f20363f3a6ffdb914c80981ea8a96351f8"
+        },
+        {
+          "path": "nodes/N034-causal-loop-experiment/RESULT.md",
+          "bytes": 5870,
+          "sha256": "5632e52d43a37092ba3616d786aefd2703dd49e44ce536e62110655c58422f0a"
+        },
+        {
+          "path": "nodes/N034-causal-loop-experiment/REVIEW.md",
+          "bytes": 4180,
+          "sha256": "0c05a768a80574b74ef70a0894c1425f862b45381f1e15568fa6430f10946aeb"
+        },
+        {
+          "path": "nodes/N034-causal-loop-experiment/results.json",
+          "bytes": 4299,
+          "sha256": "4832db7e31da217b60eb98edc4a872e8add4014047fbb640c90189cf46a6e12a"
+        },
+        {
+          "path": "nodes/N034-causal-loop-experiment/run_causal_loop.py",
+          "bytes": 7458,
+          "sha256": "804b7f688859c06cf79bda152ae1a6ad8c01f61d676c4b0b895b93b3fd857ceb"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：预注册先于产物、脚本确定性可复算、判据未改、独立复核 1/1 轮 PASS；非外部人类/无前史窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`SUPPORTED`（仅限：本受控合成因果假设选择任务、80 个固定种子、T=20、预注册动作/概率与判据；不外推真实领域/一般科学能力）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“唯一检验是因果干预和反事实”指令 + N033 设计；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“唯一检验是因果干预和反事实”指令 + N033 设计；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N033 设计中的 E1–E6 核验矩阵与因果干预/反事实要求；因该证据改变的决定：采用固定合成环境、四臂干预/反事实和确定性复算，而非继续治理文档；失败/反例拒绝条件：若动作选择不依赖结果或对照不劣于闭环，则本机制在对应环境不成立；本实验不构成跨问题方法复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：获得一个可复算的最小闭环对照实验，显示结果驱动选择在合成因果任务中有正向因果效应；未增加真实领域/机器能力，未证明 E6b `met`。"
+        ],
+        "下一步": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：把该最小闭环扩展到更真实的任务（N026 引出的 PR001 重叠/替代估计器后继，或具备数据/授权的 GAP-01 领域问题），预注册真实可区分预测；由无前史窗口复核；重点检验 H0/H3 型难区分情形下预算/选择策略与失败保留，而不是继续增加治理节点。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：仍无真实领域数据/科学发现；E6b 仅 `partial`；MW-001 `RECORDED`；无前史独立窗口复核未完成；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N034 预注册：最小因果闭环与结果驱动后继的对照实验"
+    },
+    {
+      "node": "N035-thinking-evolution-prototype",
+      "files": [
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/EXPERIMENT.md",
+          "bytes": 3194,
+          "sha256": "165abe338655f6df2c6d2075c54db9b073f91f6cb6789f59c7359ec91a285310"
+        },
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/PREREGISTRATION.md",
+          "bytes": 5386,
+          "sha256": "fb0db2411a1da77412051b253a3f223d9e9ae8883f517e075524087a47f75bf8"
+        },
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/RESULT.md",
+          "bytes": 6366,
+          "sha256": "c2da3b4022a7a85ada29456ab32ad1c72ebeb8126f51b008162f6dfd53b019ac"
+        },
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/REVIEW.md",
+          "bytes": 3919,
+          "sha256": "f700e0bb013a664acbc29f8e1ff050ba5e365c94fbcafc534866652d2f775826"
+        },
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/results.json",
+          "bytes": 3609,
+          "sha256": "59fe8a2b2f32b8453f9522cb854979b3e611096e16ba69a637a0ca07be2f9430"
+        },
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/thinking_prototype.py",
+          "bytes": 13896,
+          "sha256": "62202e80a4b6c9e844480b9b6202dd530d820564368fcdf1dc95518b1e97f6bd"
+        },
+        {
+          "path": "nodes/N035-thinking-evolution-prototype/trace.md",
+          "bytes": 4509,
+          "sha256": "1fe79dbd646fecfd9a537e6bfd97b345f353ed2d6504767ed2e365ebc55249d2"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：预注册先于产物、脚本确定性可复算、判据未改、独立复核 1/1 轮 PASS；非外部人类/无前史窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`SUPPORTED`（仅限：受控布尔函数环境、一次规则切换、固定方法修订步骤与预注册判据；不外推真实领域/开放科学/完整自主持续演化）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“科学演化是思维过程”澄清 + N034 结果；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“科学演化是思维过程”澄清 + N034 结果；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N033 对“思维/闭环”的要求与 N034 受控对照经验；因该证据改变的决定：从固定假设空间的 Bayesian 选择推进到“反例→反思→方法/表示自我修订”的原型；失败/反例拒绝条件：若反例不触发表示修订、稳定世界也乱改表示、或仅记录对照也能解释历史，则本原型失败；本节点不构成跨问题复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：得到一个可执行、可复算、带自动思维轨迹与对照的“提问—预测—反例—反思—自身表示修订”原型；未增加真实领域/机器能力，未证明完整科学演化。"
+        ],
+        "下一步": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：把同一思维闭环放到真实/半真实未知问题与可干预环境（PR001 后继或 GAP-01），允许系统在多个表示/方法/问题间自主比较与选择，而不仅按预注册固定路径；检验反例是否真正改变后续问题/方法；由无前史窗口验证。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：仍是玩具环境、预注册固定修订方向；无真实领域数据、无开放问题自主生成、无前史独立窗口复核；E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N035 预注册：从空白开始的最小科学思维与自我修正原型"
+    },
+    {
+      "node": "N036-consistency-merge",
+      "files": [
+        {
+          "path": "nodes/N036-consistency-merge/N033-DESIGN-REVISION.md",
+          "bytes": 3443,
+          "sha256": "3e184f462b4e8082bf6084978d95a8e373898b22902e468a654f59a036aab6d4"
+        },
+        {
+          "path": "nodes/N036-consistency-merge/PREREGISTRATION.md",
+          "bytes": 7452,
+          "sha256": "1f60dfeb98a7d5c014fc3c8c329c176fb6739dd3b4d81dda92623af339db696a"
+        },
+        {
+          "path": "nodes/N036-consistency-merge/RESULT.md",
+          "bytes": 6167,
+          "sha256": "060a021bdb6c5017123635c9dfa106e48d4da089845d0151b12d246b66b590fb"
+        },
+        {
+          "path": "nodes/N036-consistency-merge/REVIEW.md",
+          "bytes": 3861,
+          "sha256": "428f69177dc7c5661c1eb9e8890bddf53b870e89ee6e089665988d2ee2f42d14"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：地图/入口一致性、N033 九项修订裁决、当前版本复跑与基线 v7；独立复核 1/1 轮 PASS；非外部人类/无前史独立窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（治理一致性维护，不产生科学能力或 E6b 进展）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N032 审计下一步 + 委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入 `PROJECT_MAP`（N036 未入地图，按审计不要求新增自指节点；后续按规则处理）。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N032 审计下一步 + 委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入 `PROJECT_MAP`（N036 未入地图，按审计不要求新增自指节点；后续按规则处理）。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N032 审计/N033 设计复核/N034–N035 复跑；因该证据改变的决定：合并处理而非拆多个治理节点，保留旧基线；失败拒绝条件：若地图归属与固定结果冲突、关系无证据、或 N033 被升级为权威，则停止；本节点不构成跨问题复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：无科学/机器能力增量；完成治理一致性合并修复、N033 修订裁决、当前版本复跑与基线 v7。"
+        ],
+        "下一步": [
+          "> **对象契约**：类型=治理/一致性合并节点结果；初衷=执行审计下一步裁决：修复地图/入口、裁决 N033 九项修订并复跑当前版本；职责=记录地图补登记、入口同步、N033 修订附注、复跑证据与基线 v7；边界=不改历史/规范/子项目，不建 CI/平台，不把 N033 升级权威。",
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N032 审计下一步 + 委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入 `PROJECT_MAP`（N036 未入地图，按审计不要求新增自指节点；后续按规则处理）。",
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：停止扩张纯治理工作；按审计 §6.5 推进一个更真实、非预设修订路径的经验问题：让系统在多个候选问题/表示/方法间依据自身证据生成并选择后继，设置结果变化/反事实对照，并由无前史窗口验证；不再新增治理节点除非真实阻断。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：E6b 仍 `partial`；MW-001 `RECORDED`；GAP-01 未开始；N034/N035 仅合成/玩具机制证据；无真实领域/开放式自主问题生成证据；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N036 预注册：合并修复地图/入口一致性、N033 修订裁决与当前版本复跑"
+    },
+    {
+      "node": "N037-method-question-selection",
+      "files": [
+        {
+          "path": "nodes/N037-method-question-selection/EXPERIMENT.md",
+          "bytes": 3345,
+          "sha256": "e9571c1c08bef0cbf639dcdedfb19dee2aac98fe7de0726055d8d4a33ae727b9"
+        },
+        {
+          "path": "nodes/N037-method-question-selection/PREREGISTRATION.md",
+          "bytes": 5568,
+          "sha256": "ffdca580547802de9416b45f17e578a71d5f4b82405159bb6d6bf7276aa54d18"
+        },
+        {
+          "path": "nodes/N037-method-question-selection/RESULT.md",
+          "bytes": 6674,
+          "sha256": "755dd801d25df90a77eb2a470d95e8966138f36d364cfe39ee5b8e3f96f830a9"
+        },
+        {
+          "path": "nodes/N037-method-question-selection/REVIEW.md",
+          "bytes": 4032,
+          "sha256": "9fb6d773c090a73fbc8bb3f393f781f8e8ccba12914ccd5cb8ac7b979ed2a868"
+        },
+        {
+          "path": "nodes/N037-method-question-selection/method_question_prototype.py",
+          "bytes": 10020,
+          "sha256": "fa7296a05bdb301779994d9ac750f86805212aa45609b5fadf69871669f0e3fb"
+        },
+        {
+          "path": "nodes/N037-method-question-selection/results.json",
+          "bytes": 6520,
+          "sha256": "6d20c306fb734c21ed2a86e6272b5c18a18958d12d2ee8d026b3dd43b411bc45"
+        },
+        {
+          "path": "nodes/N037-method-question-selection/trace.md",
+          "bytes": 4338,
+          "sha256": "8e751939fd9cf0e088479d95f172ce7902afe427009af222da4ff232a3cbaebe"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：预注册先于产物、脚本确定性可复算、判据未改、独立复核 1/1 轮 PASS；非外部人类/无前史窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`SUPPORTED`（仅限：受控布尔函数环境、两候选表示、至多一次切换、固定最简单一致/EIG 规则与预注册判据；不外推真实领域、开放表示发现或 E6b `met`）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“科学演化是思维”与 N036 下一步；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“科学演化是思维”与 N036 下一步；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N033 的 E1–E6/反事实核验矩阵、N034 对照经验、N035 思维/自修订原型；因该证据改变的决定：从固定修订路径推进到多候选表示/方法按证据选择 + 问题选择 + 反事实；失败拒绝条件：若方法选择不随观测改变、稳定世界增加复杂度、或 Static-only 也能解释完整历史，则本原型失败；本节点不构成跨问题复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：得到多候选表示/方法按证据选择、主动问题选择与反事实方法敏感的可执行原型；未增加真实领域/机器能力，未证明开放科学或 E6b。"
+        ],
+        "下一步": [
+          "- **反事实**：前 4 次历史相同；第 5 次观测为 0（XOR）时下一步方法 `static`，为 1（XNOR）时为 `one_switch`；",
+          "- 与 N035 相比，`static→one_switch` 的切换由“最简单一致表示”在证据基础上选择，而不是在反例分支按预注册脚本直接指定；系统同时自主选择下一步问题；稳定世界不增加表示复杂度；反事实观测翻转改变下一步方法选择；Static-only 无法解释变化历史。",
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方“科学演化是思维”与 N036 下一步；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。",
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：把“多候选问题/表示/方法按证据选择”放入真实/半真实未知问题（PR001 后继或 GAP-01），让候选问题/表示不再全由预注册固定，检验结果是否改变后续问题/方法选择，并由无前史窗口复核。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：仍是玩具环境、两方法/一次切换/固定规则；无真实领域数据、无开放问题/表示生成、无无前史窗口验证；E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N037 预注册：多候选表示/方法选择与问题选择原型"
+    },
+    {
+      "node": "N038-full-joint-change-detection",
+      "files": [
+        {
+          "path": "nodes/N038-full-joint-change-detection/EXPERIMENT.md",
+          "bytes": 3301,
+          "sha256": "7ad5c35f1f17375ab1b8825224931d20a002dffde0a9b4f968cf235424b9c6f1"
+        },
+        {
+          "path": "nodes/N038-full-joint-change-detection/PREREGISTRATION.md",
+          "bytes": 6272,
+          "sha256": "af48eb147635f5c8a594f96f22bc5fab01c8f0079d6d8564166fb9dc9fec5637"
+        },
+        {
+          "path": "nodes/N038-full-joint-change-detection/RESULT.md",
+          "bytes": 6452,
+          "sha256": "bf57c4f5d06678df53bf9d8710a37106eaf6912a89a90caffd1578a656eef4aa"
+        },
+        {
+          "path": "nodes/N038-full-joint-change-detection/REVIEW.md",
+          "bytes": 3899,
+          "sha256": "f14b37be5f9f7ba70fa4e1721b46865af4a10c063dc6702d50384924eff9f035"
+        },
+        {
+          "path": "nodes/N038-full-joint-change-detection/full_joint_change.py",
+          "bytes": 11487,
+          "sha256": "4c4318ac6b941af43401d2166e03597c95816be2223ee84de45f8723b074e816"
+        },
+        {
+          "path": "nodes/N038-full-joint-change-detection/results.json",
+          "bytes": 29875,
+          "sha256": "412067ab1d4b51729b4ad887e6aa0c0e20ece10561984073cc2f11f97575b503"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：预注册先于产物、脚本确定性可复算、判据未改、独立复核 1/1 轮 PASS；非外部人类/无前史窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`SUPPORTED`（仅限：受控合成二输入布尔任务、static/one_switch 模型族、T=10、至多一次变化与预注册判据；不外推真实领域、开放方法发现或 E6b `met`）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N037 审计下一步 + 委方“远端更新执行下一步裁决”；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N037 审计下一步 + 委方“远端更新执行下一步裁决”；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N037 审计关于设计耦合/边际 EIG 的批评、N033 E1–E6/反事实矩阵、N034/N037 对照经验；因该证据改变的决定：采用随机任务/变化时点、全联合后验 EIG 与随机查询/静态-only 对照；失败/反例拒绝条件：若 Full 不能优于随机/静态对照、静态任务错误偏向 switch、或切分/最终规则不可识别，则本机制失败；本节点不构成跨问题复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：得到未知变化时点/规则下的全联合模型推断与查询 EIG 原型，显示相对随机查询/StaticOnly 的受控优势；未增加真实领域/机器能力，未证明开放科学/E6b。"
+        ],
+        "下一步": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N037 审计下一步 + 委方“远端更新执行下一步裁决”；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。",
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：按审计 §7 把全联合推断/查询与“多候选问题/方法生成”迁移到真实/半真实任务（PR001 后继或 GAP-01），允许非预注册固定的候选问题/表示，并检验结果是否改变后续问题/方法选择；由无前史窗口复核；不再扩充纯治理或仅换参数的玩具。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：仍为合成任务、固定模型族/一次变化/10 查询；无真实领域数据、无开放候选问题/方法生成、无 I2 无前史窗口验证；E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N038 预注册：未知变化时点/规则下的全联合模型选择与查询 EIG"
+    },
+    {
+      "node": "N039-pr001-method-selection",
+      "files": [
+        {
+          "path": "nodes/N039-pr001-method-selection/EXPERIMENT.md",
+          "bytes": 3389,
+          "sha256": "c165bab3195405f34784feb111241bcf22799fc39ace2db4560d44a3924dce83"
+        },
+        {
+          "path": "nodes/N039-pr001-method-selection/PREREGISTRATION.md",
+          "bytes": 6048,
+          "sha256": "44a7d4fdc25eb2e80b4a6f13dede600af605a23f3f5e705067d283ed2d55ed5a"
+        },
+        {
+          "path": "nodes/N039-pr001-method-selection/RESULT.md",
+          "bytes": 5925,
+          "sha256": "82f397186edaa3f25a799065661723f43074f7fab7e1e3c7afbfec209a48b2a2"
+        },
+        {
+          "path": "nodes/N039-pr001-method-selection/REVIEW.md",
+          "bytes": 3342,
+          "sha256": "0af05436a72c94f7182be7e8d243abed17a8cbc1d5394826fcdaf916e991f896"
+        },
+        {
+          "path": "nodes/N039-pr001-method-selection/results.json",
+          "bytes": 1559,
+          "sha256": "833159760d989df0ee02fd9b1bbd9c28dbbb2a382443fd7517fc28c3e7648909"
+        },
+        {
+          "path": "nodes/N039-pr001-method-selection/run_method_selection.py",
+          "bytes": 7538,
+          "sha256": "71a20dc122d4c1a37ae79c6fb728c7b23e080ab1ec1b2a8aa44fd190bd0ea5c1"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：预注册先于产物、脚本确定性可复算、判据未改、独立复核 1/1 轮 PASS；非外部人类/无前史窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`SUPPORTED`（仅限：PR001 固定合成数据、候选方法语法、5 折观测 CV 选择、随机化留出基准与预注册判据；不外推真实领域、开放方法发现或 E6b `met`）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N038 审计 §7 B 选择 + PR001 固定数据；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N038 审计 §7 B 选择 + PR001 固定数据；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N026 PR001 `REFUTED` 结果、N038 审计对 B（半真实数据迁移）的下一步；因该证据改变的决定：使用固定 PR001 数据+仅观测 CV 选方法+随机化留出评估，避免用随机化臂选择；失败拒绝条件：若方法选择用了随机化/ground_truth、或未优于 crude、或数据/模型失败，则本节点失败；本节点不构成跨问题复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：在 PR001 固定数据上完成一次仅用观测 CV 的方法选择与随机化留出评估，显示 selected 优于 crude 但远未接近随机化基准；未增加真实领域/机器能力，未检验 A/E6b。"
+        ],
+        "下一步": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N026 PR001 `REFUTED` 结果、N038 审计对 B（半真实数据迁移）的下一步；因该证据改变的决定：使用固定 PR001 数据+仅观测 CV 选方法+随机化留出评估，避免用随机化臂选择；失败拒绝条件：若方法选择用了随机化/ground_truth、或未优于 crude、或数据/模型失败，则本节点失败；本节点不构成跨问题复用。",
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：若继续 B，需真实/外部数据与更开放候选方法生成（不能仅换 PR001 方法库）；若转 A，应独立预注册 E6b 自主问题/候选生成与外部验证，不与 B 结果混算。按审计要求两者拆开验证。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：仍是 PR001 固定合成数据、有限方法语法；无真实领域数据、无开放问题/方法生成、无无前史窗口验证；E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N039 预注册：PR001 固定半真实数据上的候选方法选择与随机化留出评估"
+    },
+    {
+      "node": "N040-research-network-core",
+      "files": [
+        {
+          "path": "nodes/N040-research-network-core/PREREGISTRATION.md",
+          "bytes": 6634,
+          "sha256": "c64dd84febd347ace624bb6c2ffedb88760a264c5fc0376fcdab6c37a8d948ee"
+        },
+        {
+          "path": "nodes/N040-research-network-core/RESULT.md",
+          "bytes": 7029,
+          "sha256": "47ccbee685d1b1c4d654918e1735573ea0a7a30858875b7beac0fc1ebf377e12"
+        },
+        {
+          "path": "nodes/N040-research-network-core/REVIEW.md",
+          "bytes": 4065,
+          "sha256": "299556a4158434f7649613aea1a916e97dcbf897e373b2d4f4963bbf045817e6"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PASS`（限定范围：科研推演网络最小核心、只读查询/校验、能力探针与固定证据绑定；独立复核 1/1 轮 PASS；非外部人类/无前史窗口）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`N/A`（基础设施/上下文重建，不产生新经验主张；不证明 E6b/真实领域科学）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方科研推演网络定义 + “执行裁决”；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：委方科研推演网络定义 + “执行裁决”；`line_transition`：`none`；本节点未改 `PROJECT_MAP.md`。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：委方对科研推演网络/初衷链的定义、N039 审计对真实能力边界的限制、现有节点固定证据；因该证据改变的决定：建立机器可读网络+查询+能力探针，而非继续自动算法/治理文档；失败/反例拒绝条件：若网络无法回答位置/路径/失败/能力、依赖聊天记忆或伪造边/能力，则本节点失败；本节点不构成跨问题复用。"
+        ],
+        "能力增量": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 能力增量：得到可运行、可查询、可校验的科研推演网络种子与 7 个能力节点（3 verified_available + 4 verified_prototype）；可回答当前主线/路径/失败原因/停止路径/能力/开放问题。未证明 AI 使用后科学选择质量提升，未迁移全部历史，未新增真实领域/机器科学能力。"
+        ],
+        "下一步": [
+          "> **对象契约**：类型=重建/科研上下文基础设施节点结果；初衷=按“科学演化系统=真实科研推演网络”重建最小可运行核心；职责=记录网络、查询/验证、能力清单、证据与复核；边界=不自动选择下一步，不替代 AI 科学推演，不证明 E6b/真实领域科学，不改历史/规范/基线/地图/子项目。",
+          "- 该网络不是自动选择科学问题的程序；下一步选择仍由 AI 基于上下文完成。",
+          "## 7. 能力增量、目标距离与下一步",
+          "- 下一步：",
+          "2. 由 AI 在真实/半真实问题（PR001 后继或 GAP-01）上实际使用该网络进行下一初衷生成/选择，并记录反事实测试（改变/删除关键结果或能力，看 AI 下一步选择是否变化）；"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 5. 认识变化与规则影响"
+        ],
+        "结果裁定": [
+          "## 4. 结果裁定"
+        ],
+        "目标距离": [
+          "## 7. 能力增量、目标距离与下一步",
+          "- 目标距离：网络为种子（39 节点，非全部历史/长期积累）；E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始、无 I2 无前史窗口；无真实领域科学；总目标仍有实质距离。"
+        ]
+      },
+      "prereg_first_heading": "# N040 预注册：科研推演网络最小核心、查询接口与能力清单"
+    },
+    {
+      "node": "N041-network-use-counterfactual",
+      "files": [
+        {
+          "path": "nodes/N041-network-use-counterfactual/AI_CONTEXT_USE.md",
+          "bytes": 10434,
+          "sha256": "c51918439b62657736195d01765ac87b840609a13e8e9dad8daaf8e3eddc3c8d"
+        },
+        {
+          "path": "nodes/N041-network-use-counterfactual/PREREGISTRATION.md",
+          "bytes": 4143,
+          "sha256": "1506145c3396d9a925c907484d081ba5729afea29a528d8df966b3c20c22a650"
+        },
+        {
+          "path": "nodes/N041-network-use-counterfactual/RESULT.md",
+          "bytes": 10447,
+          "sha256": "92b68e19c7d07ed2a8854826d2583dba396e3c486faada356d0571b648cc3c58"
+        },
+        {
+          "path": "nodes/N041-network-use-counterfactual/REVIEW.md",
+          "bytes": 7516,
+          "sha256": "5bfe668bce29512b1363afa06b92e539ad7ec5642ef45a0571949d07b32ee7c5"
+        }
+      ],
+      "result_summary": {
+        "工程/治理验收": [
+          "- 工程/治理验收：`PARTIAL`（限定范围：修正/变体/查询/测试通过；复核阻断项已在收尾记录更正但未再复核）。"
+        ],
+        "科学/经验裁定": [
+          "- 科学/经验裁定：`INCONCLUSIVE`（负向/限域：目标未因消融改变，仅出处变化；不构成 E6b/真实科学证据）。"
+        ],
+        "line_role": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N040；来源：N040 RESULT 下一步与委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入地图。"
+        ],
+        "line_id": [
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N040；来源：N040 RESULT 下一步与委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入地图。"
+        ],
+        "继承方法": [
+          "- 继承方法资产：`N/A`（本节点为科研推演网络修正与 AI 上下文反事实使用，不涉及 `MW-001` 等具体科研方法资产复用；`MW-001` 未 `REUSED`，保持 `RECORDED`）。"
+        ],
+        "能力增量": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 能力增量：网络修正、全局 `--network` 查询、`ablate_pr001` 反事实生成、8 项网络测试与一次独立上下文 AI 使用记录；未增加科学能力/E6b 能力。"
+        ],
+        "下一步": [
+          "> **对象契约**：类型=科研上下文使用/反事实验证节点结果；初衷=执行 N040 结果下一步：修正网络小问题、让 AI 实际读取网络作下一初衷选择并测试关键结果移除后的上下文反事实；职责=记录修正、反事实变体、两次 AI 输出与裁定；边界=不新增科学实验/领域结论，不证明 E6b/真实领域科学，不改规范/基线/地图/历史/子项目。",
+          "- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N040；来源：N040 RESULT 下一步与委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入地图。",
+          "## 9. 能力增量、目标距离与下一步",
+          "- 下一步出处：本节点 REVIEW 阻断/非阻塞项与 `AI_CONTEXT_USE.md` 结果。建议后继预注册：(a) 更细选择敏感度反事实（如改变开放问题集合/移除 `Q_E6B`，但须注意不得伪造能力/自动选择）；(b) 让 AI 在真实/半真实问题（GAP-01/PR001 后继）使用网络并记录“上一初衷→结果/缺口→下一初衷”；(c) 在下一网络修订中处理 N040 残留注记与测试覆盖缺口，而非继续纯治理扩张。"
+        ],
+        "复核轮次": [
+          "- 复核轮次与预算核对：1 / 1；复核 `PARTIAL`，按规则停止，不宣称 closure PASS。"
+        ],
+        "复核状态": [],
+        "认识变化": [
+          "## 7. 认识变化、对现行规则影响与修订记录",
+          "- 认识变化：反事实消融 PR001/N026/N039 节点/边后，AI 仍选择推进 `Q_E6B`，仅出处引用变化；说明“网络可读/有出处”不等于“下一初衷选择对关键证据消融敏感”。预注册二值判据未覆盖“目标相同但出处变化”，本次保守记为 `INCONCLUSIVE`。"
+        ],
+        "结果裁定": [],
+        "目标距离": [
+          "## 9. 能力增量、目标距离与下一步",
+          "- 目标距离：E6b 仍 `partial`；MW-001 `RECORDED`；GAP-01 未开始；无 I2 无前史窗口；网络仍为种子非完整历史。"
+        ]
+      },
+      "prereg_first_heading": "# N041 预注册：N040 网络修正、AI 实际使用与上下文反事实测试"
+    }
+  ],
+  "note": "Index only; no causal relations inferred."
+}
