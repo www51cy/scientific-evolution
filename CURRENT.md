@@ -88,4 +88,4 @@ git branch --show-current
 | N021 | `PARTIAL` 停止；N020 残留入口矛盾修复 |
 | N022 | `PASS`；入口待复核/升级表述统一（基线 v4） |
 | N023 | `PASS`；science 资产层、科研 CURRENT/HANDOFF 与方法继承（基线 v5；见 `nodes/N023-science-collab/RESULT.md`） |
-| N024 | `PASS`（限定范围；独立复核 `LIMITED PASS`；PR #1 已合并，见 [RESULT](nodes/N024-handoff-relay-closure/RESULT.md)） |
+| N024 | `PARTIAL`；PR #1 已合并；独立复核建议 `LIMITED PASS`，但单测命令证据待核正（见 [RESULT](nodes/N024-handoff-relay-closure/RESULT.md)） |
