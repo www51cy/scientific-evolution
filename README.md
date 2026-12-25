@@ -41,8 +41,9 @@
 | N017 修复 N016 入口一致性并完成双维度修订 | [README.md](README.md)、[CURRENT.md](CURRENT.md)、[BASELINE.md](BASELINE.md) v2 | `PASS`（[RESULT](nodes/N017-autonomy-e6-fix/RESULT.md)） |
 | N018 建立科学演化关系图与主线/支线规则 | [PROJECT_MAP.md](PROJECT_MAP.md)、[GOVERNANCE.md](GOVERNANCE.md)、[templates/NODE.md](templates/NODE.md) | `PASS`（[RESULT](nodes/N018-map-lines/RESULT.md)） |
 | N019 把关系图改为科学演化系统自身演化真实关系图 | [PROJECT_MAP.md](PROJECT_MAP.md)、[GOVERNANCE.md](GOVERNANCE.md)、[templates/NODE.md](templates/NODE.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N019-map-actual-evolution/RESULT.md)） |
+| N020 补全地图证据字段与入口状态 | [PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PENDING`（待独立复核） |
 
-节点状态以本表与各节点 `RESULT.md` 为准；N019 本轮待复核，其余节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
+节点状态以本表与各节点 `RESULT.md` 为准；N020 本轮待复核，其余节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
 ## 目录与文档
 
@@ -55,7 +56,7 @@ STRUCTURE.md       顶层目录与子项目职责（N003/N007/N008）
 AGENTS.md          执行入口：暂定判断、拒绝条件、出处与证据规则、多窗口协作（N009/N012）
 CURRENT.md         派生当前状态入口（非权威；见 HANDOFF）
 HANDOFF.md         远端多窗口恢复与交接入口
-BASELINE.md        真实周期参照基线 v1 与升级/回退规则
+BASELINE.md        周期参照基线版本与升级/回退规则
 templates/NODE.md  九问节点骨架（含第 11 节对现行规则的影响）
 nodes/N001-define-scientific-evolution/  定义节点：预注册、案例集、复核、结果
 nodes/N002-governance/                  治理节点：预注册、复核、结果
@@ -77,6 +78,7 @@ nodes/N017-autonomy-e6-fix/             入口一致性修复与双维度修订�
 PROJECT_MAP.md     科学演化关系图（主线/支线/候选线与历史归属；派生非权威）
 nodes/N018-map-lines/                   科学演化关系图与主线/支线规则：预注册、结果
 nodes/N019-map-actual-evolution/         科学演化系统自身演化关系图修正：预注册、结果
+nodes/N020-map-evidence-fix/             地图证据字段与入口状态修复：预注册、结果
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）

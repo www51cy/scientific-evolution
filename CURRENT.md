@@ -12,15 +12,15 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随最近节点收尾更新，不绑定旧节点时点；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。当前周期参照基线 v2 固定 `61326bdac3bb10d535982f266fbe09c621cc9530`（v1 保留于 `BASELINE.md` 历史基线，升级记录见同文件）。
+- 本文件随最近节点收尾更新，不绑定旧节点时点；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。当前周期参照基线以 `BASELINE.md` 当前版本为准（现为 v3；N020 PASS 后按升级规则建 v4）。
 - `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
 
 ## 当前状态摘要
 
-- N001–N018 均已裁定或按预算停止；N019 本轮待复核（以 `nodes/N019-map-actual-evolution/RESULT.md` 为准），不存在其他进行中的节点。
+- N001–N019 均已裁定或按预算停止；N020 本轮待复核（以 `nodes/N020-map-evidence-fix/RESULT.md` 为准），不存在其他进行中的节点。
 - 现行元目标：见 `CHARTER.md`（要求“自主、持续实现科学演化”，同时要求每个新开始有可核验出处；N016/N017 修订，基线 v2）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
-- 当前周期参照基线：`BASELINE.md` v3（固定提交 `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4`；v1/v2 保留于历史基线，可依证据升级/回退，不是永久冻结；N019 PASS 后升级 v4）。
+- 当前周期参照基线：`BASELINE.md` v3（固定提交 `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4`；v1/v2 保留于历史基线，可依证据升级/回退，不是永久冻结；N020 PASS 后升级 v4）。
 - 当前科学演化：主动科学主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 L002–L007（返回或停止，见 `PROJECT_MAP.md`）；N001–N018 为科学演化系统自身演化历史；首个领域/子项目应用线尚未开始（GAP-01）。N019 复核 PASS 后将按 `BASELINE.md` 升级 v4。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
 
@@ -47,6 +47,7 @@ git branch --show-current
 | N017 | `PASS`；修复 N016 入口一致性并完成双维度修订（基线 v2；见 `nodes/N017-autonomy-e6-fix/RESULT.md`） |
 | N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3；见 `nodes/N018-map-lines/RESULT.md`） |
 | N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正（见 `nodes/N019-map-actual-evolution/RESULT.md`） |
+| N020 | `PENDING`；地图证据字段与入口状态修复（待独立复核） |
 
 ## 未决/暂定判断
 
@@ -57,6 +58,6 @@ git branch --show-current
 
 ## 下一输入
 
-- 当前下一步：根规则/工具层面首个经验检验（N015）已完成并经独立复核 `SUPPORTED`（仅限九类缺陷与固定快照）；仍无真实领域/子项目经验周期。后续如建立 baseline v2 须按 `BASELINE.md` 升级规则预注册，且应从真实问题/缺口引出下一经验周期。
+- 当前下一步：根规则/工具层面首个经验检验（N015）已完成并经独立复核 `SUPPORTED`（仅限九类缺陷与固定快照）；仍无真实领域/子项目经验周期。后续如建立新基线须按 `BASELINE.md` 升级规则预注册，且应从真实问题/缺口引出下一经验周期。
 - 多窗口接入先读 `HANDOFF.md`；任何新开始须有可核验出处。
 - 任何拒绝/不吸收/不改变必须按 `GOVERNANCE.md` §6.4 给出否证/复评条件，不得以本页现状作为不可改变理由。
