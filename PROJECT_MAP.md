@@ -8,7 +8,7 @@
 - **根科学问题**：**科学演化系统如何实现自主、持续的科学演化？**
   该问题不是等子项目出现才开始：本仓库对“科学演化”的定义、判据、治理、证据规则、协作、基线与关系图的提出—检验—反驳—修订，就是科学演化系统自身的科学演化。
 - **当前主动科学主线**：`L001` — 科学演化系统自身机制/规则/证据/基线的持续演化（`active`）。
-- **当前基线**：见 [BASELINE.md](BASELINE.md)（当前 v3；N021 复核 PASS 后按 `BASELINE.md` 升级 v4）。
+- **当前基线**：见 [BASELINE.md](BASELINE.md)（当前 v3；后续复核 PASS 后按 `BASELINE.md` 升级规则建 v4）。
 
 ## 2. 科学主线与分支
 
@@ -22,7 +22,7 @@
 | `L004` | branch | L001 | 拒绝性判断与修订开放性：如何避免用“当前无证据/现行规则”冻结改变 | `nodes/N009-revision-openness/PREREGISTRATION.md`（实际错误与 N009 复核） | `returned` | N009 | N009 PASS，加入暂定判断、拒绝性结论可推翻规则，返回主线 | `N009 RESULT.md`/`REVIEW.md`；规则并入 `GOVERNANCE.md` §6.4、`AGENTS.md`、模板 §11 |
 | `L005` | branch | L001 | 是否吸收上游 §58 五问：差异、失败审计与决策规则 | `nodes/N010-five-question-evaluation/PREREGISTRATION.md`（上游 `/root/chatgpt_asm/AGENTS.md` §58，REPORTED；N009 后评估需求） | `stopped` | N010, N011 | N010 PARTIAL 停止；N011 PASS 修复精度，科学/经验裁定 `INCONCLUSIVE`；暂不直接吸收，保留复评条件 | `N010 RESULT.md`、`N011 RESULT.md`、`N011 EVALUATION-FIXED.md`；停止不等于永久关闭，复评触发见修正版 §5 |
 | `L006` | branch | L001 | 远端多窗口协作、默认只读与文档检查器能力边界 | `nodes/N012-multi-window-collaboration/PREREGISTRATION.md`（上游多窗口经验 + 当前缺口）；`nodes/N014-baseline-v1/PREREGISTRATION.md` 之前经验 | `returned` | N012, N013, N015 | N012 PASS 多窗口入口；N013 PASS 角色默认只读与检查器；N015 PASS 首经验周期测得检查器检出边界，结果返回主线 | `N012/N013/N015 RESULT.md` 与 `REVIEW.md`；N013 fail-open/D6–D9 漏检保留 GAP-04；多窗口经验未宣称 REUSED |
-| `L007` | branch | L001 | 参照基线版本、可升级/回退与科学演化关系图 | `nodes/N014-baseline-v1/PREREGISTRATION.md`（基线/升级裁决）；`nodes/N018-map-lines/PREREGISTRATION.md`（用户指出节点与主线/支线不契合、需要 map） | `returned` | N014, N018 | N014 PASS 基线 v1→N017 v2；N018 PASS 关系图/线规则并建立 v3；当前 N019 修正本图（PARTIAL 停止，见 `nodes/N019-map-actual-evolution/RESULT.md`；N020 正在补齐证据字段，待复核后归入 L007） | `N014 RESULT.md`、`N018 RESULT.md`；`BASELINE.md` 升级记录；N019 PARTIAL 记录保留；N020 复核后按规则建 v4 |
+| `L007` | branch | L001 | 参照基线版本、可升级/回退与科学演化关系图 | `nodes/N014-baseline-v1/PREREGISTRATION.md`（基线/升级裁决）；`nodes/N018-map-lines/PREREGISTRATION.md`（用户指出节点与主线/支线不契合、需要 map） | `returned` | N014, N018 | N014 PASS 基线 v1→N017 v2；N018 PASS 关系图/线规则并建立 v3；N019/N020 为 PARTIAL 停止记录；当前待复核节点与状态以 `CURRENT.md`/`README.md` 为准；后续复核 PASS 后按规则归入 L007 | `N014 RESULT.md`、`N018 RESULT.md`；`BASELINE.md` 升级记录；N019/N020 PARTIAL 记录保留；后续复核 PASS 后按 `BASELINE.md` 升级规则建 v4 |
 
 > 线归属是对既有 N001–N018 记录的**首次追溯派生**；旧节点原始记录未改。若未来证据显示某归属或关系不成立，按 `GOVERNANCE.md` §6.2/§6.3 修订并保留旧图。`L005` 为 `stopped`，不代表问题永久关闭；复评触发条件见 `nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md`。
 
@@ -75,7 +75,7 @@
 | N018 | L007 | [`nodes/N018-map-lines/PREREGISTRATION.md`](nodes/N018-map-lines/PREREGISTRATION.md) | [`nodes/N018-map-lines/RESULT.md`](nodes/N018-map-lines/RESULT.md) | PASS；关系图与线规则、基线 v3 |
 | N019 | L007 | [`nodes/N019-map-actual-evolution/PREREGISTRATION.md`](nodes/N019-map-actual-evolution/PREREGISTRATION.md) | [`nodes/N019-map-actual-evolution/RESULT.md`](nodes/N019-map-actual-evolution/RESULT.md) | PARTIAL 停止；地图字段/入口待修（N020 承接） |
 
-当前修正节点 N020（`nodes/N020-map-evidence-fix/`，待独立复核）承接 N019 未通过项；复核 PASS 后归入 L007 并更新本表。
+N019/N020 为 PARTIAL 停止记录；当前待复核节点与状态以 `CURRENT.md`/`README.md` 为准；复核 PASS 后归入 L007 并更新本表。
 
 ## 4. GAP / UNKNOWN 台账
 

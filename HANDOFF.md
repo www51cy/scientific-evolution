@@ -15,7 +15,7 @@
 2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
 3. 若 `CURRENT.md` 记录的基线与当前 HEAD 不同，以当前固定 commit 与 `nodes/` 记录为准，先读较新节点，不把旧摘要当现状。
 4. 新窗口应能从上述仓库入口恢复研究背景、当前裁定和下一步输入，无需用户重复解释或从聊天记录搬运。
-5. 当前待复核节点与状态以 `CURRENT.md`/`README.md` 状态表为准（本轮 N020 `PENDING`；N019 `PARTIAL` 停止；旧记录保留）。
+5. 当前待复核节点与状态以 `CURRENT.md`/`README.md` 状态表为准；旧记录保留。
 
 ## 2. 角色与独立性
 

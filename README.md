@@ -43,8 +43,9 @@
 | N019 把关系图改为科学演化系统自身演化真实关系图 | [PROJECT_MAP.md](PROJECT_MAP.md)、[GOVERNANCE.md](GOVERNANCE.md)、[templates/NODE.md](templates/NODE.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N019-map-actual-evolution/RESULT.md)） |
 | N020 补全地图证据字段与入口状态 | [PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N020-map-evidence-fix/RESULT.md)） |
 | N021 修复 N020 残留入口矛盾 | [CURRENT.md](CURRENT.md)、[PROJECT_MAP.md](PROJECT_MAP.md)、[README.md](README.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N021-entry-fix/RESULT.md)） |
+| N022 统一入口待复核/升级表述 | [CURRENT.md](CURRENT.md)、[PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md) | `PENDING`（待独立复核） |
 
-节点状态以本表与各节点 `RESULT.md` 为准；N021 本轮待复核，其余节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
+节点状态以本表与各节点 `RESULT.md` 为准；N022 本轮待复核，其余节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
 ## 目录与文档
 
@@ -81,6 +82,7 @@ nodes/N018-map-lines/                   科学演化关系图与主线/支线规
 nodes/N019-map-actual-evolution/         科学演化系统自身演化关系图修正：预注册、结果
 nodes/N020-map-evidence-fix/             地图证据字段与入口状态修复：预注册、结果
 nodes/N021-entry-fix/                    N020 残留入口矛盾修复：预注册、结果
+nodes/N022-state-cleanup/                入口待复核/升级表述统一：预注册、结果
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
