@@ -6,23 +6,57 @@
 
 - 预注册：`nodes/N036-consistency-merge/PREREGISTRATION.md`。
 - 预注册提交：`d81e9754b08984f70ef11a76fd38cc7467590782`。
-- 阶段状态：`PENDING`（产品修改已形成，待独立复核与 closure 建 v7）。
+- 固定产物提交 P：`f8c5f21d26d07c15677e2b3803301f3886d237a1`。
+- 独立复核记录：见 [REVIEW.md](REVIEW.md)。
 
-## 2. 实施摘要
+## 2. 实施与固定证据
 
-- `PROJECT_MAP.md`：L001 node_refs 加入 N030–N035；新增 N030–N035 节点行；追加有证据的 D/I 关系（N030→N031；N030/N031→N032；N032→N033；N033→N034；N034→N035）；修正 §3.2 v6 归因为 N031 承接 N030 PARTIAL 建立；GAP-02 注明 N034/N035 为合成/玩具机制证据、E6b 仍 partial。
-- `CURRENT.md`/`science/README.md`：同步地图覆盖说明（N001–N018 + N020–N026、N029–N035；N027/N028 为 handoff 任务）与基线说明；登记 N036 阶段状态；`README.md` 加 N036 行/目录。
-- 新增 `nodes/N036-consistency-merge/N033-DESIGN-REVISION.md`：逐项裁决 N033 REVIEW 九项，全部采纳为未来 DESIGN v0.2 修订内容；不修改固定 DESIGN v0.1，仍为未采纳 PROPOSAL。
-- 当前版本复跑（在固定输入 `bc2d6aa` 工作区执行）：N034 脚本输出与提交 `results.json` 字节一致；N035 脚本 `results.json`/`trace.md` 与提交字节一致；`check_docs.py` 通过、5 项单测通过。
-- 不新增 CI（决定：当前证据不要求；复评触发为明确需要自动门禁且具备资源/权限；不以无 workflow 直接判必须新增）。
-- `BASELINE.md` v7 将在复核 PASS 后由 closure 写入（固定 N036 产物 P 的 8 文件哈希，v6 SUPERSEDED 保留）。
+- `PROJECT_MAP.md`：`f8c5f21d26d07c15677e2b3803301f3886d237a1:PROJECT_MAP.md#sha256:bc6fa1996d0171980eb86634c736485e1911e0656177ffe4db189cbdbbeb404c`——L001 node_refs 加入 N030–N035；新增 N030–N035 节点行；追加 D/I 关系（N030→N031；N030/N031→N032；N032→N033；N033→N034；N034→N035）；修正 v6 归因为 N031 承接 N030 PARTIAL；GAP-02 注明 N034/N035 仅合成/玩具机制证据、E6b 仍 partial。
+- `CURRENT.md`/`science/README.md`：同步地图覆盖说明与基线说明；登记 N036 阶段状态；`README.md` 加 N036 行/目录。
+- `nodes/N036-consistency-merge/N033-DESIGN-REVISION.md`：`f8c5f21d26d07c15677e2b3803301f3886d237a1:nodes/N036-consistency-merge/N033-DESIGN-REVISION.md#sha256:3e184f462b4e8082bf6084978d95a8e373898b22902e468a654f59a036aab6d4`——逐项裁决 N033 REVIEW 九项，全部采纳为未来 v0.2 修订；不改固定 DESIGN v0.1，仍为未采纳 PROPOSAL，不建 `SYSTEM_MODEL.md`。
+- 当前版本复跑（固定输入 `bc2d6aa` 与产物树复跑记录）：
+  - N034 脚本输出与提交 `results.json` 字节一致，`SUPPORTED`（`4832db7e...`）；
+  - N035 脚本 `results.json`（`59fe8a2b...`）与 `trace.md`（`1fe79dbd...`）字节一致，`SUPPORTED`；
+  - `check_docs.py` 与 5 项单测通过（详见 §3）。
+- 不新增 CI：当前证据不要求；复评触发为明确需要自动门禁且具备资源/权限；不以无 workflow 直接判必须新增。
+- closure（本提交）写 `BASELINE.md` v7 ACTIVE：固定 P 的 8 文件完整哈希；v6 改标 `SUPERSEDED` 并完整保留；升级记录追加 v6→v7 行；closure 不改 8 个清单文件。
 
-## 3. 阶段验证
+## 3. 复核与验证
 
-- 待固定产物提交前复跑检查器/单测/脚本；待独立复核。
+- 独立上下文 AI 复核：`PASS`（限定治理一致性范围；1/1 轮预算；I1 级，非外部人类/无前史远端独立窗口），见 [REVIEW.md](REVIEW.md)。复核确认预注册先于产物、范围/保护文件未改、地图 N030–N035 归属/关系/归因有固定证据、N033 九项裁决完整且提案未升级、复跑输出字节一致、v7 closure 计划符合 BASELINE 规则。
+- 实际检查输出（产物树）：
+  ```text
+  python3 -B tools/check_docs.py
+  OK: links, evidence hash refs, node files and status tables valid
+  exit 0
 
-## 4. 阶段裁定
+  python3 -B -m unittest tools.test_check_docs -q
+  Ran 5 tests ... OK
+  exit 0
+  ```
+- closure 后核对 8 个基线文件哈希与 `f8c5f21...` 的 v7 清单一致；`BASELINE.md` v7 已落盘。
+- 复核非阻断注记：CURRENT line 22 原“N029–N036 已登记”需区分节点状态与地图登记（closure 已澄清 N036 自身未入地图）；N033-DESIGN-REVISION 第9项“N030–N036”措辞偏宽（实际登记 N030–N035，N036 自身未入地图）；CURRENT/science 的 v7 现在时在 closure 后成立；PROJECT_MAP §3.2 行名 v1–v5 覆盖新内容；PARTIAL 脚注未含 N032（行本身准确）。以上均不阻断。
 
-- 工程/治理验收：`PENDING`
-- 科学/经验裁定：`N/A`
-- 理由：待独立复核与 closure 基线 v7。
+## 4. 结果裁定
+
+- 工程/治理验收：`PASS`（限定范围：地图/入口一致性、N033 九项修订裁决、当前版本复跑与基线 v7；独立复核 1/1 轮 PASS；非外部人类/无前史独立窗口）。
+- 科学/经验裁定：`N/A`（治理一致性维护，不产生科学能力或 E6b 进展）。
+- 复核轮次与预算核对：1 / 1。
+- 复核是否覆盖前提、继承假设与出处链：是；复核核对审计 D1–D4、节点固定结果、关系引用、N033 修订、脚本复跑与 v7 哈希。
+- 内部一致与外部/经验有效性分开：文档/地图/基线一致且检查通过；未增加科学/机器能力。
+
+## 5. 认识变化与规则影响
+
+- 地图 N030–N035 登记/关系/v6 归因已与固定节点结果一致；派生入口不再把旧覆盖范围当现状；N033 九项修订已有明确处置但仍为提案；N034/N035 在当前版本复跑字节一致。
+- 对现行规则影响：`提出修订`（仅基线 v7 快照、地图登记、派生入口/N033 附注）；不改核心规范/科学判据；旧 v6 与 N033 v0.1 保留。
+
+## 6. 方法与线继承
+
+- 继承方法资产：`MW-001`（`RECORDED`，未 `REUSED`）；消费证据：N032 审计/N033 设计复核/N034–N035 复跑；因该证据改变的决定：合并处理而非拆多个治理节点，保留旧基线；失败拒绝条件：若地图归属与固定结果冲突、关系无证据、或 N033 被升级为权威，则停止；本节点不构成跨问题复用。
+- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N/A；来源：N032 审计下一步 + 委方“执行下一步裁决”；`line_transition`：`none`；本节点自身未写入 `PROJECT_MAP`（N036 未入地图，按审计不要求新增自指节点；后续按规则处理）。
+
+## 7. 能力增量、目标距离与下一步
+
+- 能力增量：无科学/机器能力增量；完成治理一致性合并修复、N033 修订裁决、当前版本复跑与基线 v7。
+- 目标距离：E6b 仍 `partial`；MW-001 `RECORDED`；GAP-01 未开始；N034/N035 仅合成/玩具机制证据；无真实领域/开放式自主问题生成证据；总目标仍有实质距离。
+- 下一步：停止扩张纯治理工作；按审计 §6.5 推进一个更真实、非预设修订路径的经验问题：让系统在多个候选问题/表示/方法间依据自身证据生成并选择后继，设置结果变化/反事实对照，并由无前史窗口验证；不再新增治理节点除非真实阻断。

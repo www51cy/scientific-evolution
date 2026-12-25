@@ -2,9 +2,28 @@
 
 > **对象契约**：类型=周期参照基线；初衷=为真实经验周期提供可复现的固定规则版本，同时保留有据升级/回退的演化能力；职责=记录各基线版本的固定文件与 SHA-256、升级/回退规则与记录表；边界=不是不可变公理、不替代 `CHARTER.md`/`DEFINITION.md`/`GOVERNANCE.md`、不是运行授权或状态机、不自动等于科学演化成果。
 
-## 当前基线：v6
+## 当前基线：v7
 
 - 状态：`ACTIVE`
+- 固定提交：`f8c5f21d26d07c15677e2b3803301f3886d237a1`
+- 建立节点：N036（`nodes/N036-consistency-merge/`；承接 N032 审计合并修复 PROJECT_MAP 的 N030–N035 登记/v6 归因；经 N036 独立复核 PASS）
+- 与 v6 差异：`PROJECT_MAP.md` 补登记 N030–N035 节点/关系、修正 v6 归因与 GAP-02（N036）；其余 7 个规范/执行/结构文件与 v6 相同。
+- 说明：以下列出构成基线 v7 的规范、执行与关系图文件；每个引用的 SHA-256 对固定提交 `f8c5f21d26d07c15677e2b3803301f3886d237a1` 中的文件字节计算。`README.md`/`CURRENT.md`/`science/README.md` 为入口/派生视图，不列入规范基线；`BASELINE.md` 自身由节点与基线记录管理。
+
+### 基线 v7 文件清单
+
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1ac2110090555487a4306688e52074a0`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:GOVERNANCE.md#sha256:fa4eb3aef1526f9e468c495dfa2d73a54a03f002900a7a4fe899fac71660bb01`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:STRUCTURE.md#sha256:272b8ce95b8952965fc0ebe19a0f6b19130208ca5b28e852527dba36ef87acfd`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:AGENTS.md#sha256:6e77337d10683cf413219e94bd4dc884c5ec6a85a22b21f7f31d57805d3bf950`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:HANDOFF.md#sha256:68fc159ae2bd4d69a69e8ce4deb50fccae6a2ae8459afd5d7664d7e1b553deef`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:templates/NODE.md#sha256:ce1c6652cbf50acd6275844f61f15f3f56d8f2b6dd35d203e388cf3fd678b15a`
+- `f8c5f21d26d07c15677e2b3803301f3886d237a1:PROJECT_MAP.md#sha256:bc6fa1996d0171980eb86634c736485e1911e0656177ffe4db189cbdbbeb404c`
+
+## 历史基线：v6（已被 v7 取代，保留可查）
+
+- 状态：`SUPERSEDED`（原 v6 清单与哈希保留）
 - 固定提交：`3c5940ca8a0bf8ee6f73f0459a9f9f398c97e37a`
 - 建立节点：N031（`nodes/N031-baseline-v6-map-fix/`；承接 N030 PARTIAL，修正 N025/N029 地图归属；经 N031 独立复核 PASS）
 - 与 v5 差异：`STRUCTURE.md` 增 `handoffs/` 职责（N025）；`HANDOFF.md` 的 handoff 单一写入/追加消费记录、写回目标澄清与基线通用引用（N024/N029/N030/N031）；`PROJECT_MAP.md` 补登记 N020–N026/N029、关系/GAP 与线归属修正（N030/N031）；其余 5 个规范文件与 v5 相同。
@@ -144,6 +163,7 @@
 | 2026-12-25 | v3（`5eb0c5f`） | v4（`b7d2f8d`） | `PROJECT_MAP.md` 改为科学演化系统自身演化关系图（L001 主线、L002–L007 分支覆盖 N001–N018、E/D/I/N 关系、GAP-01–06）；`GOVERNANCE §6.3`/`templates/NODE §12` 去除 non_science_history；入口待复核/升级表述通用化 | 事实：委方指出科学演化的演化本身就是科学演化，N001–N018 实为科学演化系统自身演化；N019/N020/N021 PARTIAL 记录保留。反事实：继续把根机制演化标为“非科学/空”会删掉科学演化对象；地图以证据关系表示主线/分支/反证/GAP | 地图线表 origin_ref/transition_ref、N001–N019 节点证据表、检查器与 5 项测试通过 | N019/N020/N021 依次 PARTIAL 停止 → N022 独立上下文 AI 复核 `PASS`（非外部人类审计） | `b7d2f8d5f4ba386e708494e7a4f7c9284a5ea92e` |
 | 2026-12-25 | v4（`b7d2f8d`） | v5（`7c3554b`） | 新增 `science/` 科研资产层与 `MW-001`；`CURRENT` 改为科研事实/未解问题/方法资产/执行入口；`HANDOFF` 增当前最小交接；`STRUCTURE`/`GOVERNANCE`/`AGENTS`/模板加入 science 职责与方法跨轮继承；`PROJECT_MAP` 增科研成果/方法资产 | 事实：委方提供多窗口协作经验文档并要求落位；此前缺 `science/`，CURRENT/HANDOFF 偏状态/流程，方法跨轮继承未建。反事实：仅引用上游文档无法形成可继承科研资产与角色协作；补 MW-001/方法字段/科研入口可支持共同历史协作（仍待实际复用验证） | 独立复核核对 science 资产、CURRENT/HANDOFF 科研/交接内容、结构/治理/模板/地图一致性、保护文件未改；检查器与 5 项测试通过 | N023 独立上下文 AI 复核 `PASS`（非外部人类审计）；MW-001 仍 `RECORDED` 未 `REUSED` | `7c3554bea4ad2a5bc8c748e6afdc56a108c0ba6c` |
 | 2026-12-25 | v5（`7c3554b`） | v6（`3c5940c`） | `STRUCTURE.md` 增 `handoffs/` 职责（N025）；`HANDOFF.md` 改 handoff 单一写入/追加消费记录与基线通用引用（N024/N029/N030/N031）；`PROJECT_MAP.md` 补登记 N020–N026/N029、关系/GAP 与 N025/N029 线归属修正（N030/N031） | 事实：N024–N029 修改/使用 `STRUCTURE.md`、`HANDOFF.md`、`PROJECT_MAP.md` 后，`BASELINE.md` 仍将 v5 标 ACTIVE 而当前文件哈希与 v5 清单不符；`PROJECT_MAP.md` 未登记 N020–N026/N029；N030 复核 PARTIAL 发现 N025/N029 线归属与固定结果冲突，N031 修正。反事实：继续保留 v5 ACTIVE 会让当前基线记录与 HEAD 规范文件不一致，地图缺节点使演化链无法恢复；不建立 v6 会持续误导后续节点/窗口 | 重算 8 个基线文件在固定 P 的完整 commit+path+SHA-256；独立上下文 AI 复核核对 N030 失败/阻断修复、地图归属与 HANDOFF 一致性、保护文件未改、检查器与 5 项测试通过；closure 后 8 文件与 v6 清单一致 | N030 复核 `PARTIAL` 停止、未建 v6 → N031 独立上下文 AI 复核 `PASS`（非外部人类/无前史独立窗口）；科学/经验裁定 `N/A` | `3c5940ca8a0bf8ee6f73f0459a9f9f398c97e37a` |
+| 2026-12-25 | v6（`3c5940c`） | v7（`f8c5f21`） | `PROJECT_MAP.md` 补登记 N030–N035 节点/关系、修正 v6 归因为 N031、更新 GAP-02（N036）；其余 7 个规范文件与 v6 相同 | 事实：N030/N031 结果自述 L001 且 N032 审计确认 PROJECT_MAP 缺 N030–N035 登记、v6 归因误写 N030；N033 九项修订、N034/N035 当前复跑亦记录在 N036。反事实：不补登记则地图缺 N030–N035 且 v6 归因持续错误，后续窗口/关系图不可恢复；N036 合并修复并保留旧版 | 重算 8 个基线文件在固定 P 的完整 commit+path+SHA-256；独立上下文 AI 复核核对 N030–N035 归属/关系、v6 归因、N033 修订、N034/N035 脚本字节一致与检查器/5 项测试；closure 后 8 文件与 v7 清单一致 | N036 独立上下文 AI 复核 `PASS`（限定治理范围；非外部人类/无前史窗口）；科学/经验裁定 `N/A` | `f8c5f21d26d07c15677e2b3803301f3886d237a1` |
 
 ## 与检查器的关系
 
