@@ -1,0 +1,54 @@
+# Current
+
+> **对象契约**：类型=派生当前状态入口；初衷=让新窗口快速恢复科研与治理现状；职责=汇总当前基线、节点状态、暂定判断与下一步输入；边界=不是权威来源，不替代固定 commit、`nodes/` 记录或裁定；与它们不一致时以固定提交和节点记录为准。
+
+## 权威与过期核对
+
+本文件是**派生视图**，不是运行授权、不是规范、不是状态机。使用前必须：
+
+```bash
+git fetch origin
+git rev-parse HEAD
+git branch --show-current
+```
+
+- 本文件最近记录基线：`main` 在 `d542862e7b8761f7b6e3a27ff997af995f0cdd35`（N011 完成）；N012 预注册/产物将在此后提交。
+- 若当前 HEAD 与本记录不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。
+- `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
+
+## 当前状态摘要
+
+- 当前没有进行中的节点（N001–N011 均已裁定或按预算停止）。
+- 现行元目标：见 `CHARTER.md`（已去掉“自主”，要求每个新开始有可核验出处）。
+- 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
+- 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
+
+## 节点状态
+
+| 节点 | 结果 |
+|---|---|
+| N001 | `PASS`；定义科学演化 |
+| N002 | `PASS`；从定义推出治理 |
+| N003 | `PASS`；结构职责 |
+| N004 | `PARTIAL` 停止；出处修订方向有效但定义/案例歧义 |
+| N005 | `PARTIAL` 停止；修复未彻底 |
+| N006 | `PASS`；完成 E4/E6/盲评/勘误修复 |
+| N007 | `PARTIAL` 停止；哈希规则已过核心，模板字段缺口 |
+| N008 | `PASS`；修复模板哈希证据字段，强制 commit+SHA-256 生效 |
+| N009 | `PASS`；暂定判断/拒绝性结论规则 |
+| N010 | `PARTIAL` 停止；§58 五问评估 `INCONCLUSIVE` |
+| N011 | `PASS`；修复评估精度，最终裁定 `INCONCLUSIVE` |
+| N012 | 多窗口协作入口（本轮处理中；以 `nodes/N012-multi-window-collaboration/` 裁定为准） |
+
+## 未决/暂定判断
+
+- **§58 五问吸收**：`INCONCLUSIVE`，当前暂不直接吸收、不改九问模板；复评触发条件见 `nodes/N011-five-question-evaluation-fix/RESULT.md` 与 `EVALUATION-FIXED.md`。
+- **科研方法跨轮次继承**：未评估；与 §58 五问分开，不自动引入。
+- **N004/N005/N007/N010**：失败/停止记录保留，不删除、不改成阳性。
+- **N001–N003 复核预算超支**：历史偏差未追认裁定，保留记录。
+
+## 下一输入
+
+- 下一步应是从真实问题、缺口或反证引出的首个经验节点；先按 `GOVERNANCE.md` §3 预注册，再实施、固定提交、独立复核。
+- 多窗口接入先读 `HANDOFF.md`；任何新开始须有可核验出处。
+- 任何拒绝/不吸收/不改变必须按 `GOVERNANCE.md` §6.4 给出否证/复评条件，不得以本页现状作为不可改变理由。

@@ -39,6 +39,8 @@ DEFINITION.md      科学演化操作性定义（N001/N006/N008）
 GOVERNANCE.md      从定义推出的治理规则（N002/N007/N009）
 STRUCTURE.md       顶层目录与子项目职责（N003/N007/N008）
 AGENTS.md          执行入口：暂定判断、拒绝条件、出处与证据规则（N009）
+CURRENT.md         派生当前状态入口（非权威；见 HANDOFF）
+HANDOFF.md         远端多窗口恢复与交接入口
 templates/NODE.md  九问节点骨架（含第 11 节对现行规则的影响）
 nodes/N001-define-scientific-evolution/  定义节点：预注册、案例集、复核、结果
 nodes/N002-governance/                  治理节点：预注册、复核、结果
@@ -58,4 +60,4 @@ scientific_evolution_pilot/  子项目（固定 commit；已发生 PR001 证据�
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
