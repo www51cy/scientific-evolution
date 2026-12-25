@@ -29,7 +29,7 @@
 
 ## 4. 预注册与验收标准
 
-- **分析单元与系统边界**：`STRUCTURE.md`、`README.md`、`CURRENT.md`、`nodes/N025-handoffs-structure/`。不修改 `CHARTER.md`、`DEFINITION.md`、`GOVERNANCE.md`、`AGENTS.md`、`HANDOFF.md`、`BASELINE.md`、`PROJECT_MAP.md`、`science/`、`handoffs/` 现有文件、历史节点或子项目。`STRUCTURE.md` 仍属基线 v5 固定快照文件；本节点只在产品提交及之后形成新内容，不改写 `BASELINE.md` 的 v5 历史。是否建立 v6 当前快照需另有可核验周期出处并按 BASELINE 规则单独预注册；本节点不擅自升级。
+- **分析单元与系统边界**：`STRUCTURE.md`、`README.md`、`CURRENT.md`、`HANDOFF.md`（仅允许同步 N025 节点状态指针，不改任务接力协议正文）、`nodes/N025-handoffs-structure/`。不修改 `CHARTER.md`、`DEFINITION.md`、`GOVERNANCE.md`、`AGENTS.md`、`BASELINE.md`、`PROJECT_MAP.md`、`science/`、`handoffs/` 现有文件、历史节点或子项目。`STRUCTURE.md` 仍属基线 v5 固定快照文件；本节点只在产品提交及之后形成新内容，不改写 `BASELINE.md` 的 v5 历史。是否建立 v6 当前快照需另有可核验周期出处并按 BASELINE 规则单独预注册；本节点不擅自升级。
 - **对问题/框架本身的反证**：若 `STRUCTURE.md` 已足够定义 `handoffs/`（当前无，`37b92e3:STRUCTURE.md` 无该目录）；或加入职责会重复 `HANDOFF.md`/`handoffs/README.md` 形成矛盾权威/新状态机；或该目录实为应归子项目的原始证据存储，则本节点前提不成立，停止并记录。
 - **预期结果**：`STRUCTURE.md` 有 `handoffs/` 最小职责与边界；入口状态表含 N025；独立复核 PASS。
 - **成功标准**：
@@ -48,3 +48,11 @@
 ## 5. 预期与不预填结论
 
 实施、复核、结果裁定记录于 [RESULT.md](RESULT.md)；本预注册不预填结论。
+
+## 6. 实施前修订记录
+
+- 旧状态：原 §4 边界将 `HANDOFF.md` 列为完全不修改。
+- 新状态：允许仅同步 `HANDOFF.md` 的 N025 节点状态指针，不改任务接力协议正文。
+- 因果与事实依据：`HANDOFF.md` §0 当前写“N001–N024 均已裁定…没有已登记节点处于实施中”，一旦 README/CURRENT 按检查器要求登记 N025 阶段状态，不改该指针会形成入口矛盾；最小同步指针不扩大结构修订范围。
+- 可比状态：规则/协议内容不变；仅当前节点状态行随实施/复核进展同步。
+- 裁定：科研经理/执行者记录为实施前必要范围修订；旧预注册提交 `d682828dcbbab97f44f93da2b390e10f4b7a4f16` 保留可查。
