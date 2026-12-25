@@ -12,13 +12,12 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件最近记录基线：`main` 在 `d542862e7b8761f7b6e3a27ff997af995f0cdd35`（N011 完成）；N012 预注册/产物将在此后提交。
-- 若当前 HEAD 与本记录不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。
+- 本文件随 N012 收尾更新（N012 产物 `6a2947431a7430534a28b95e25debfb0aa889755`，结果记录 `371af8eaa55d66abb83353d078f2dbf39743079a`）。当前 HEAD 可能已前进；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。
 - `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
 
 ## 当前状态摘要
 
-- N001–N011 均已裁定或按预算停止；当前没有遗留进行中的节点（N012 已按本轮裁定收尾，见 `nodes/N012-multi-window-collaboration/RESULT.md`）。
+- N001–N012 均已裁定或按预算停止；当前没有遗留进行中的节点（N012 已按本轮裁定收尾，见 `nodes/N012-multi-window-collaboration/RESULT.md`）。
 - 现行元目标：见 `CHARTER.md`（已去掉“自主”，要求每个新开始有可核验出处）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。

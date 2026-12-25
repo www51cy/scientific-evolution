@@ -4,7 +4,7 @@
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → 当前节点记录。
+`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → 当前节点记录。
 
 ## 执行约束
 
