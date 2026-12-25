@@ -59,6 +59,7 @@ STRUCTURE.md       顶层目录与子项目职责（N003/N007/N008）
 AGENTS.md          执行入口：暂定判断、拒绝条件、出处与证据规则、多窗口协作（N009/N012）
 CURRENT.md         派生当前状态入口（非权威；见 HANDOFF）
 HANDOFF.md         远端多窗口恢复与交接入口
+handoffs/README.md 远端任务中转索引（任务、结果与状态）
 BASELINE.md        周期参照基线版本与升级/回退规则
 templates/NODE.md  九问节点骨架（含第 11 节对现行规则的影响）
 nodes/N001-define-scientific-evolution/  定义节点：预注册、案例集、复核、结果
@@ -103,4 +104,4 @@ python3 -B -m unittest tools.test_check_docs -v
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `handoffs/README.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
