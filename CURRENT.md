@@ -12,12 +12,12 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随 N014 收尾更新（N014 产物 `8d0031a8e2a55d69bd72eea7f99f2baf9e7c7bb5`；基线 v1 固定 `9b106f949938ed8d486655993f1691b17f88d01c`）。当前 HEAD 可能已前进；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。
+- 本文件随 N015 收尾更新（N015 产物 `59d723b0c11680beeeac256853dc4b9734ea3a90`；基线 v1 固定 `9b106f949938ed8d486655993f1691b17f88d01c`）。当前 HEAD 可能已前进；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。
 - `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
 
 ## 当前状态摘要
 
-- N001–N014 均已裁定或按预算停止；当前没有遗留进行中的节点（N012–N014 已收尾，见各自 `RESULT.md`）。
+- N001–N015 均已裁定或按预算停止；当前没有遗留进行中的节点（N012–N015 已收尾，见各自 `RESULT.md`）。
 - 现行元目标：见 `CHARTER.md`（已去掉“自主”，要求每个新开始有可核验出处）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
 - 当前周期参照基线：`BASELINE.md` v1（固定提交 `9b106f949938ed8d486655993f1691b17f88d01c`；可依证据升级/回退，不是永久冻结）。
@@ -41,7 +41,7 @@ git branch --show-current
 | N012 | `PASS`；远端多窗口协作入口（CURRENT/HANDOFF/AGENTS/GOVERNANCE；见 `nodes/N012-multi-window-collaboration/RESULT.md`） |
 | N013 | `PASS`；角色默认只读规则与文档校验器（`tools/check_docs.py`；见 `nodes/N013-root-docs-check/RESULT.md`） |
 | N014 | `PASS`；基线 v1 与升级/回退规则（`BASELINE.md`；见 `nodes/N014-baseline-v1/RESULT.md`） |
-| N015 | `PENDING`；首个经验周期：检查器检出边界实验（待独立复核） |
+| N015 | `PASS`；首个经验周期：检查器检出边界实验（科学/经验 `SUPPORTED`，仅限九类缺陷与固定快照；见 `nodes/N015-first-empirical-cycle/RESULT.md`） |
 
 ## 未决/暂定判断
 
@@ -52,6 +52,6 @@ git branch --show-current
 
 ## 下一输入
 
-- 当前下一步：在基线 v1（`BASELINE.md`）下，从真实问题、缺口或反证引出并预注册首个真实经验周期；先按 `GOVERNANCE.md` §3 预注册，再实施、固定提交、独立复核；基线升级须按 `BASELINE.md` 升级规则。
+- 当前下一步：根规则/工具层面首个经验检验（N015）已完成并经独立复核 `SUPPORTED`（仅限九类缺陷与固定快照）；仍无真实领域/子项目经验周期。后续如建立 baseline v2 须按 `BASELINE.md` 升级规则预注册，且应从真实问题/缺口引出下一经验周期。
 - 多窗口接入先读 `HANDOFF.md`；任何新开始须有可核验出处。
 - 任何拒绝/不吸收/不改变必须按 `GOVERNANCE.md` §6.4 给出否证/复评条件，不得以本页现状作为不可改变理由。
