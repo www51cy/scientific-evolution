@@ -47,7 +47,7 @@
 | N023 建立 science 资产层与方法跨轮继承 | [science/README.md](science/README.md)、[science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)、[CURRENT.md](CURRENT.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（[RESULT](nodes/N023-science-collab/RESULT.md)） |
 | N024 远端 handoff 发现与回写闭环修正 | [handoffs/README.md](handoffs/README.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PASS`（限定范围）；已合并，完整 main 复跑通过（[RESULT](nodes/N024-handoff-relay-closure/RESULT.md)） |
 | N025 在 STRUCTURE.md 定义 handoffs 职责 | [STRUCTURE.md](STRUCTURE.md)、[README.md](README.md)、[CURRENT.md](CURRENT.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（限定范围）；最小结构修订与独立复核通过（[RESULT](nodes/N025-handoffs-structure/RESULT.md)） |
-| N026 由 PR001 阴性结果驱动的后继经验周期 | [EXPERIMENT.md](nodes/N026-pr001-successor-cycle/EXPERIMENT.md)、[results.json](nodes/N026-pr001-successor-cycle/results.json) | `PENDING`；C 调整检验已运行（`REFUTED`），待独立复核（[RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
+| N026 由 PR001 阴性结果驱动的后继经验周期 | [EXPERIMENT.md](nodes/N026-pr001-successor-cycle/EXPERIMENT.md)、[results.json](nodes/N026-pr001-successor-cycle/results.json) | `PASS`（工程/治理，限定范围）；科学/经验 `REFUTED`，独立复核通过（[RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 

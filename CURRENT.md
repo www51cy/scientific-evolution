@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N025 均已裁定或按预算停止；N026 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 与节点结果为准）。
+- **科学节点状态**：N001–N026 均已裁定或按预算停止；当前没有已登记的科学节点处于实施中。
 - **协作交接状态**：当前存在远端 handoff 任务与结果记录，统一从 [`handoffs/README.md`](handoffs/README.md) 发现。任务写入远端后，读取同一仓库的窗口即可看到；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -90,4 +90,4 @@ git branch --show-current
 | N023 | `PASS`；science 资产层、科研 CURRENT/HANDOFF 与方法继承（基线 v5；见 `nodes/N023-science-collab/RESULT.md`） |
 | N024 | `PASS`（限定范围）；PR #1 已合并；独立复核建议 `LIMITED PASS`，完整 main 工作树复跑通过（见 [RESULT](nodes/N024-handoff-relay-closure/RESULT.md)） |
 | N025 | `PASS`（限定范围）；STRUCTURE.md 补充 `handoffs/` 目录职责，独立复核通过（见 [RESULT](nodes/N025-handoffs-structure/RESULT.md)） |
-| N026 | `PENDING`；由 PR001 阴性结果驱动的后继经验周期（C 调整检验，阶段科学结果 `REFUTED`），待独立复核（见 [RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
+| N026 | `PASS`（工程/治理，限定范围）；科学/经验 `REFUTED`；由 PR001 阴性结果驱动的后继经验周期，独立复核通过（见 [RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
