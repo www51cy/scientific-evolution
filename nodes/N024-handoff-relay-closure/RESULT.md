@@ -22,7 +22,7 @@
 
 ## 3. 独立复核与验证证据
 
-- 独立复核报告：[`handoffs/N024-independent-review-result.md`](${reportUrl})。
+- 独立复核报告：[`handoffs/N024-independent-review-result.md`](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)。
 - 报告提交：`db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`。
 - 报告文件 SHA-256：`fd60d27be1fe98da4025ea4fa841259eedd19459c1005ef1f9c5983060234385`。
 - 复核者声明：独立上下文 AI 复核，未参与 N024 起草/实施；非外部人类/第三方审计。
