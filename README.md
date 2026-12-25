@@ -45,6 +45,7 @@
 | N021 修复 N020 残留入口矛盾 | [CURRENT.md](CURRENT.md)、[PROJECT_MAP.md](PROJECT_MAP.md)、[README.md](README.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N021-entry-fix/RESULT.md)） |
 | N022 统一入口待复核/升级表述 | [CURRENT.md](CURRENT.md)、[PROJECT_MAP.md](PROJECT_MAP.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（[RESULT](nodes/N022-state-cleanup/RESULT.md)） |
 | N023 建立 science 资产层与方法跨轮继承 | [science/README.md](science/README.md)、[science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)、[CURRENT.md](CURRENT.md)、[HANDOFF.md](HANDOFF.md) | `PASS`（[RESULT](nodes/N023-science-collab/RESULT.md)） |
+| N024 远端 handoff 发现与回写闭环修正 | [handoffs/README.md](handoffs/README.md)、[HANDOFF.md](HANDOFF.md)、[CURRENT.md](CURRENT.md) | `PENDING`，待独立复核（[RESULT](nodes/N024-handoff-relay-closure/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；所有节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -59,6 +60,7 @@ STRUCTURE.md       顶层目录与子项目职责（N003/N007/N008）
 AGENTS.md          执行入口：暂定判断、拒绝条件、出处与证据规则、多窗口协作（N009/N012）
 CURRENT.md         派生当前状态入口（非权威；见 HANDOFF）
 HANDOFF.md         远端多窗口恢复与交接入口
+handoffs/README.md 远端任务中转索引（任务、结果与状态）
 BASELINE.md        周期参照基线版本与升级/回退规则
 templates/NODE.md  九问节点骨架（含第 11 节对现行规则的影响）
 nodes/N001-define-scientific-evolution/  定义节点：预注册、案例集、复核、结果
@@ -87,6 +89,7 @@ nodes/N022-state-cleanup/                入口待复核/升级表述统一：�
 science/README.md                       科研内容/方法资产/审计索引入口
 science/MULTI_WINDOW_COLLABORATION.md   方法经验资产 MW-001（RECORDED，未 REUSED）
 nodes/N023-science-collab/              science 资产层与方法跨轮继承：预注册、复核、结果
+nodes/N024-handoff-relay-closure/        远端 handoff 发现与回写闭环修正：预注册、实施结果、复核待办
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
@@ -103,4 +106,4 @@ python3 -B -m unittest tools.test_check_docs -v
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `handoffs/README.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
