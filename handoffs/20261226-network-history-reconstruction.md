@@ -213,13 +213,16 @@ N040 的网络、查询和能力探针已具备最小工程形态；N041 已做�
 
 ---
 
-## 附：构造窗口消费记录（待后继结果返回后追加）
+## 附：构造窗口消费记录（后继结果返回后追加）
 
-此处由本报告的构造窗口在实际读取后继结果、核对固定提交并完成复核后追加。执行窗口不得填写。
+> 说明：本条由同一会话的科研经理/构造视角在独立上下文 AI 复核（I1）完成后追加；不是第二个独立窗口或 I2 无前史消费。执行与复核分离通过独立上下文复核实现，但交接消费主体仍是本会话，不能记为跨窗口独立消费。
 
-- 后继结果提交 SHA：待定
-- 实际读取/复算范围：待定
-- 验收裁定：待定
-- 证据：待定
-- 未解决分歧：待定
-- 下一步：待定
+- 后继结果提交 SHA：`bbf296d43c16bf94b13caeed877ad90a34264f8b`（N042 closure；预注册 `6cca9769e35194edd4ed54c1c1dec472e89e1934`，审计产物 `9e913e4a17c12ec3242ca16569cca2721778ad93`，待复核结果 `b9158525edc5013246aa1a7e397185ee65204f0a`）。
+- 实际读取/复算范围：逐节点读取 N001–N026、N029–N041 共 39 节点文件（155 个文件清单/哈希）；复跑 N015/N026/N034/N035/N037/N038/N039 脚本与固定 results 字节比对（全部一致）；运行 check_docs、5 项工具单测、网络 validate/verify-capabilities/8 项测试、make_counterfactual 并核对哈希；核对 115 处文件级证据引用（101 唯一，复核者重算）；复核 N042 活动账、关系候选、能力继承账、根初衷关系、当前位置与最小修订建议。
+- 验收裁定：`PASS`（工程/治理，限定范围；1/1 轮 I1 独立上下文 AI 复核 PASS，无阻塞项、7 条非阻塞注记；科学/经验 `N/A`）。不构成 I2/外部人类审计，不改变 N041 `INCONCLUSIVE`、E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始。
+- 证据：
+  - `bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/RESULT.md#sha256:5f5f50dfdb9c25c46c0973359992f399677c747f427f8067e0084c97acf50fdf`
+  - `bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/REVIEW.md#sha256:2032eec003b370cae8c01c842da896b28d6f085eebfb1771ef8be8d269427751`
+  - N042 审计活动账/关系/能力/位置固定引用见 RESULT §2（固定于 `9e913e4a17c12ec3242ca16569cca2721778ad93`）。
+- 未解决分歧/缺口：N042 REVIEW §5 七条非阻塞注记保留（活动账表头/列、N022 措辞、导航短写、状态入口预复核措辞、部分关系并行外部触发、inventory 脚本枚举依赖、RESULT 措辞）；PROJECT_MAP/network 尚未正式迁入 N036–N041；N015/N040/N041 工具未入能力清单；根初衷关系为 `INFERRED`，原始原件 `REPORTED/UNKNOWN`；无 I2 无前史窗口/外部人类审计；E6b 仍 `partial`。
+- 下一步：建议按 N042 `CURRENT_POSITION.md` 候选 A 与 `RELATION_CANDIDATES.md` §4，由新节点预注册后实施 `PROJECT_MAP`/`network.json` 的 N036–N041 历史/关系/能力迁移与测试补强；不直接以审计草案静默改写正式地图/网络；不继续以纯查询/反事实功能扩张替代历史迁移。
