@@ -2,6 +2,15 @@
 
 > **对象契约**：类型=窗口恢复与交接入口；初衷=使不同窗口以远端共同历史为唯一交接面，不依赖聊天记忆或用户重复搬运背景；职责=规定开工恢复、角色分离、分支与推送、固定版本复核、并发与授权边界；边界=不是规范、不是调度平台、不是运行授权，不替代 `GOVERNANCE.md`/`AGENTS.md`/`CURRENT.md`。
 
+## 0. 当前最小充分交接（先读）
+
+- **远端/核对**：`git fetch origin`；核对完整 HEAD；当前基线 v4（N023 复核 PASS 后按 `BASELINE.md` 升级 v5；历史版本保留）。
+- **当前科学坐标**：主动主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 `L002–L007`（返回或停止，见 `PROJECT_MAP.md`）；N001–N022 为科学演化历史；真实领域/子项目应用线尚未开始（GAP-01）。
+- **当前关键事实**：定义 E1–E6/E6a/E6b 与 X1–X4 盲评；自主+出处双维度目标；强制 commit+SHA-256；N015 检器检出边界（D1–D5 检出、D6–D9 未检出；`SUPPORTED` 仅限九类/固定快照）；基线 v4；GAP-02 自主 E6b 未真实验证；§58 `INCONCLUSIVE`（GAP-03）。
+- **方法资产**：`MW-001` [多窗口科研协作](science/MULTI_WINDOW_COLLABORATION.md) 状态 `RECORDED`（未在本仓库 `REUSED`）；开工前按 `GOVERNANCE.md` §2.2 读取适用方法/反证，节点记录继承方法、消费证据/代码、改变决定；无适用写 `N/A`。
+- **角色/当前任务**：角色由委方/科研经理指派；未指定前默认只读恢复并确认，不得写入。当前无活动节点/待执行任务；N023 复核状态以 `CURRENT.md`/`README.md` 为准；下一步需从真实问题/GAP 由委方/科研经理指派候选线或经验节点。
+- **入口**：`README` → `CHARTER` → `DEFINITION` → `GOVERNANCE` → `STRUCTURE` → `AGENTS` → `templates/NODE` → `PROJECT_MAP` → `science/README` → `CURRENT` → `HANDOFF` → `BASELINE` → 当前节点。
+
 ## 1. 开工恢复（每个窗口）
 
 1. 确认远端与工作区：
@@ -12,7 +21,7 @@
    git remote -v
    ```
    记录完整 40 位 `HEAD`；不基于过期本地副本或未 fetch 的分支工作。
-2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
 3. 若 `CURRENT.md` 记录的基线与当前 HEAD 不同，以当前固定 commit 与 `nodes/` 记录为准，先读较新节点，不把旧摘要当现状。
 4. 新窗口应能从上述仓库入口恢复研究背景、当前裁定和下一步输入，无需用户重复解释或从聊天记录搬运。
 5. 当前待复核节点与状态以 `CURRENT.md`/`README.md` 状态表为准；旧记录保留。

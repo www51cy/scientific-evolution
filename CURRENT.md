@@ -1,10 +1,10 @@
-# Current
+# Current：当前科研事实、未解问题与执行入口
 
-> **对象契约**：类型=派生当前状态入口；初衷=让新窗口快速恢复科研与治理现状；职责=汇总当前基线、节点状态、暂定判断与下一步输入；边界=不是权威来源，不替代固定 commit、`nodes/` 记录或裁定；与它们不一致时以固定提交和节点记录为准。
+> **对象契约**：类型=当前科研事实/执行入口（派生）；初衷=让新窗口恢复当前科研事实、未解问题、方法资产与下一步；职责=汇总当前科学主线/分支、已确立事实、GAP、方法资产、执行入口与节点索引；边界=不是权威来源、不替代固定 commit/`nodes/` 证据/`GOVERNANCE.md` 裁定/`PROJECT_MAP.md` 关系图；不是运行授权或状态机；与固定提交/节点记录冲突时以后者为准。
 
 ## 权威与过期核对
 
-本文件是**派生视图**，不是运行授权、不是规范、不是状态机。使用前必须：
+本文件是派生视图，使用前必须：
 
 ```bash
 git fetch origin
@@ -12,17 +12,52 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随最近节点收尾更新，不绑定旧节点时点；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。当前周期参照基线以 `BASELINE.md` 当前版本为准（现为 v4；v1–v3 保留历史）。
-- `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
+- 本文件随最近节点收尾更新；若 HEAD 与记录不同，先读 `nodes/` 较新 `RESULT.md`/`REVIEW.md` 与 `git log`，不得把本页旧摘要当现状。当前周期基线以 `BASELINE.md` 当前版本为准（现为 v4；v1–v3 保留历史）。
+- 规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`；方法经验见 [science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)。
 
-## 当前状态摘要
+## 当前科研坐标
 
-- N001–N022 均已裁定或按预算停止；当前没有进行中的节点。
-- 现行元目标：见 `CHARTER.md`（要求“自主、持续实现科学演化”，同时要求每个新开始有可核验出处；N016/N017 修订，历史基线 v2 已由 v3 取代）。
-- 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
-- 当前周期参照基线：`BASELINE.md` v4（固定提交 `b7d2f8d5f4ba386e708494e7a4f7c9284a5ea92e`；v1/v2/v3 保留于历史基线，可依证据升级/回退，不是永久冻结）。
-- 当前科学演化：主动科学主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 L002–L007（返回或停止，见 `PROJECT_MAP.md`）；N001–N018 为科学演化系统自身演化历史；首个领域/子项目应用线尚未开始（GAP-01）。当前基线 v4 已建立；后续如升级按 `BASELINE.md` 规则记录。
-- 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
+- **元目标/根科学问题**：见 `CHARTER.md`；根问题“科学演化系统如何实现自主、持续的科学演化？”
+- **运行模式**：科学演化系统自身的规则/判据/证据/基线演化就是当前科学演化内容；不是等待“空”子项目才成立。
+- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；N001–N022 为科学演化系统自身演化历史。
+- **领域/子项目应用线**：尚未开始（`GAP-01`）；首个真实领域问题出现时按 `GOVERNANCE.md` §6.3 从候选线/支线进入。
+
+## 已确立科研事实与边界
+
+| 事实/规则 | 内容 | 证据入口 |
+|---|---|---|
+| 科学演化定义 | E1–E6 必要条件与互斥分级；E6a 后继出处与 E6b 自主生成/选择及合成；盲评 X1–X4 | [DEFINITION.md](DEFINITION.md)、[N016 RESULT](nodes/N016-autonomy-e6/RESULT.md)、[N017 RESULT](nodes/N017-autonomy-e6-fix/RESULT.md) |
+| 目标双维度 | 元目标要求自主、持续实现科学演化；每个新开始有可核验出处，且系统须依据自身结果/约束/证据/缺口生成并选择至少部分后继；外部初始/部分输入允许，不得全部后继由外部指定 | [CHARTER.md](CHARTER.md)、[N016 CASES](nodes/N016-autonomy-e6/CASES.md) |
+| 证据绑定 | 强制完整 40 位 commit + 路径 + 64 位小写 SHA-256；哈希仅证明内容/版本一致，不证明结论成立 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[N007/N008 RESULT](nodes/N008-hash-template-fix/RESULT.md) |
+| 拒绝性判断 | 不得以当前规则/复核通过/当前无证据作为不可变边界；拒绝须给出当前依据、否证/反例条件、复评触发 | [GOVERNANCE.md](GOVERNANCE.md) §6.4、[N009 RESULT](nodes/N009-revision-openness/RESULT.md) |
+| 首个经验周期 | 固定快照缺陷注入：检查器检出 D1–D5（断链/坏 SHA-256/缺 RESULT/状态不一致/过期占位词），未检出 D6–D9（阅读顺序/语义措辞/短哈希/上游来源段缺失）；`SUPPORTED` 仅限九类与固定快照 | [N015 EXPERIMENT](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json) |
+| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018；E/D/I/N 关系与 GAP-01–06；线规则与旧线保留 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N018–N022 记录](nodes/N022-state-cleanup/RESULT.md) |
+| 基线 | 基线 v1→v4 演化；升级/回退须按 `BASELINE.md`；旧版本保留 | [BASELINE.md](BASELINE.md) |
+
+## 当前未解问题 / GAP
+
+- `GAP-01` 首个真实领域/子项目应用科学主线尚未开始；当前科学演化对象是根系统自身机制。
+- `GAP-02` E6b（系统自主生成并选择至少部分后继）尚无真实经验周期检验。
+- `GAP-03` §58 五问吸收 `INCONCLUSIVE`；暂不直接吸收，复评触发见 [N011 EVALUATION-FIXED](nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md)。
+- `GAP-04` N013 检查器 fail-open 与 D6–D9 漏检；N015 已测边界，检查器通过不能替代独立复核。
+- `GAP-05` N001–N003 复核轮次 3/2/2 对预算 1/1/1，历史偏差未追认。
+- `GAP-06` L001–L007 线归属为对既有 N001–N018 节点记录的追溯派生，旧记录未含 line_id。
+- 详见 [PROJECT_MAP.md](PROJECT_MAP.md) §4。
+
+## 科研方法资产（当前输入）
+
+| 方法 ID | 资产 | 状态 | 当前用法/边界 |
+|---|---|---|---|
+| `MW-001` | [多窗口科研协作：共同历史驱动的连续科研能力](science/MULTI_WINDOW_COLLABORATION.md) | `RECORDED`（未在本仓库 `REUSED`） | 记录共同历史、角色独立、生产性复核、成果继承、方法跨轮继承与失败识别；本仓库尚未完成跨问题实际复用，不宣称已稳定能力 |
+
+- 当前尚无节点记录实际复用 `MW-001` 并产生结果，因此状态保持 `RECORDED`；每次节点按 `GOVERNANCE.md` §2.2/模板 §13 声明继承方法/消费证据或代码/改变决定。
+
+## 当前执行入口
+
+- **当前状态**：N001–N022 已裁定或按预算停止；N023 本轮待复核（以 `nodes/N023-science-collab/RESULT.md` 为准）；无其他进行中节点。
+- **下一步**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
+- 多窗口接入先读 [HANDOFF.md](HANDOFF.md) 与 [science/README.md](science/README.md)；任何新开始须有可核验出处；任何拒绝/不吸收/不改变按 §6.4 给否证与复评条件。
+- 本仓库尚未被证明具备完整科学演化能力；机器能力/真实领域结论尚未建立。
 
 ## 节点状态
 
@@ -39,27 +74,15 @@ git branch --show-current
 | N009 | `PASS`；暂定判断/拒绝性结论规则 |
 | N010 | `PARTIAL` 停止；§58 五问评估 `INCONCLUSIVE` |
 | N011 | `PASS`；修复评估精度，最终裁定 `INCONCLUSIVE` |
-| N012 | `PASS`；远端多窗口协作入口（CURRENT/HANDOFF/AGENTS/GOVERNANCE；见 `nodes/N012-multi-window-collaboration/RESULT.md`） |
-| N013 | `PASS`；角色默认只读规则与文档校验器（`tools/check_docs.py`；见 `nodes/N013-root-docs-check/RESULT.md`） |
-| N014 | `PASS`；基线 v1 与升级/回退规则（`BASELINE.md`；见 `nodes/N014-baseline-v1/RESULT.md`） |
-| N015 | `PASS`；首个经验周期：检查器检出边界实验（科学/经验 `SUPPORTED`，仅限九类缺陷与固定快照；见 `nodes/N015-first-empirical-cycle/RESULT.md`） |
-| N016 | `PARTIAL` 停止；恢复自主与出处双维度并拆分 E6（见 `nodes/N016-autonomy-e6/RESULT.md`） |
-| N017 | `PASS`；修复 N016 入口一致性并完成双维度修订（基线 v2；见 `nodes/N017-autonomy-e6-fix/RESULT.md`） |
-| N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3；见 `nodes/N018-map-lines/RESULT.md`） |
-| N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正（见 `nodes/N019-map-actual-evolution/RESULT.md`） |
-| N020 | `PARTIAL` 停止；地图证据字段与入口状态修复（见 `nodes/N020-map-evidence-fix/RESULT.md`） |
-| N021 | `PARTIAL` 停止；N020 残留入口矛盾与升级表述修复（见 `nodes/N021-entry-fix/RESULT.md`） |
-| N022 | `PASS`；入口统一待复核/升级表述（基线 v4；见 `nodes/N022-state-cleanup/RESULT.md`） |
-
-## 未决/暂定判断
-
-- **§58 五问吸收**：`INCONCLUSIVE`，当前暂不直接吸收、不改九问模板；复评触发条件见 `nodes/N011-five-question-evaluation-fix/RESULT.md` 与 `EVALUATION-FIXED.md`。
-- **科研方法跨轮次继承**：未评估；与 §58 五问分开，不自动引入。
-- **N004/N005/N007/N010**：失败/停止记录保留，不删除、不改成阳性。
-- **N001–N003 复核预算超支**：历史偏差未追认裁定，保留记录。
-
-## 下一输入
-
-- 当前下一步：根规则/工具层面首个经验检验（N015）已完成并经独立复核 `SUPPORTED`（仅限九类缺陷与固定快照）；仍无真实领域/子项目经验周期。后续如建立新基线须按 `BASELINE.md` 升级规则预注册，且应从真实问题/缺口引出下一经验周期。
-- 多窗口接入先读 `HANDOFF.md`；任何新开始须有可核验出处。
-- 任何拒绝/不吸收/不改变必须按 `GOVERNANCE.md` §6.4 给出否证/复评条件，不得以本页现状作为不可改变理由。
+| N012 | `PASS`；远端多窗口协作入口 |
+| N013 | `PASS`；角色默认只读规则与文档校验器 |
+| N014 | `PASS`；基线 v1 与升级/回退规则 |
+| N015 | `PASS`；首个经验周期：检查器检出边界（`SUPPORTED`，仅限九类与固定快照） |
+| N016 | `PARTIAL` 停止；恢复自主与出处双维度并拆分 E6 |
+| N017 | `PASS`；修复 N016 入口一致性并完成双维度修订（基线 v2） |
+| N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3） |
+| N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正 |
+| N020 | `PARTIAL` 停止；地图证据字段与入口状态修复 |
+| N021 | `PARTIAL` 停止；N020 残留入口矛盾修复 |
+| N022 | `PASS`；入口待复核/升级表述统一（基线 v4） |
+| N023 | `PENDING`；science 资产层、科研 CURRENT/HANDOFF 与方法继承（待独立复核） |

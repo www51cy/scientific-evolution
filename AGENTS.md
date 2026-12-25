@@ -4,7 +4,7 @@
 
 ## 阅读顺序
 
-`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → 当前节点记录。
+`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `science/README.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前节点记录。
 
 ## 执行约束
 
@@ -30,3 +30,4 @@
 - 交接只通过提交、节点记录、复核记录与证据引用（完整 commit + 路径 + SHA-256）；聊天只是触发与沟通。
 - `CURRENT.md`/`HANDOFF.md` 是派生入口，非权威、非运行授权；`PASS`/复核通过不扩大运行或预算权限。
 - 具体恢复步骤与并发/授权规则见 `HANDOFF.md` 与 `GOVERNANCE.md` §2.1。
+- **科研方法继承**：开工前读取适用方法资产及反证（`science/`，如 `MW-001`）；节点记录中写明继承的方法编号、消费的证据/代码/反例及改变的决定；只有后续不同问题实际复用且有结果才标 `REUSED`，仅写入为 `RECORDED`；失败转拒绝条件；不新增平台或管理轮次（见 `GOVERNANCE.md` §2.2、`science/MULTI_WINDOW_COLLABORATION.md`）。

@@ -85,3 +85,11 @@
 - `line_transition`：`none | open_branch | return | promote_to_mainline | demote_or_archive`
 - 若发生线转换：旧线/新线、旧/新状态、事实与反事实依据、判据/验证、旧线保留、独立复核与裁定：
 - 无关联科学线时写 `N/A` 与原因；不要求旧式 `PROMOTE` 许可或账本事件；关系未知写 `GAP/UNKNOWN`，不得补造。
+
+## 13. 科研方法与继承（如有）
+
+- 继承的方法资产 ID / 状态（`RECORDED` / `REUSED`）：
+- 消费的证据、代码、数学或反例：
+- 因该方法/成果改变的具体决定：
+- 失败或反例转化为的拒绝条件：
+- 无适用方法时写 `N/A` 与原因；不得把仅写入规则标为 `REUSED`；不新增平台/管理轮次。

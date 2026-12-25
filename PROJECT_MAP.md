@@ -8,7 +8,7 @@
 - **根科学问题**：**科学演化系统如何实现自主、持续的科学演化？**
   该问题不是等子项目出现才开始：本仓库对“科学演化”的定义、判据、治理、证据规则、协作、基线与关系图的提出—检验—反驳—修订，就是科学演化系统自身的科学演化。
 - **当前主动科学主线**：`L001` — 科学演化系统自身机制/规则/证据/基线的持续演化（`active`）。
-- **当前基线**：见 [BASELINE.md](BASELINE.md)（基线版本与升级状态以 `BASELINE.md` 当前记录为准；v1–v3 保留历史）。
+- **当前基线**：见 [BASELINE.md](BASELINE.md)（基线版本与升级状态以 `BASELINE.md` 当前记录为准；历史版本保留）。
 
 ## 2. 科学主线与分支
 
@@ -76,6 +76,18 @@
 | N019 | L007 | [`nodes/N019-map-actual-evolution/PREREGISTRATION.md`](nodes/N019-map-actual-evolution/PREREGISTRATION.md) | [`nodes/N019-map-actual-evolution/RESULT.md`](nodes/N019-map-actual-evolution/RESULT.md) | PARTIAL 停止；地图字段/入口待修（N020 承接） |
 
 N019/N020 为 PARTIAL 停止记录；当前待复核节点与状态以 `CURRENT.md`/`README.md` 为准；复核 PASS 后归入 L007 并更新本表。
+
+## 3.2 科研成果与方法资产
+
+| 成果/资产 | 内容摘要 | 状态/证据 |
+|---|---|---|
+| `MW-001` 多窗口科研协作 | 共同历史、角色独立（构造/复核）、生产性验证、成果实际继承、连续推演、失败识别、科研认识与机器能力分账、跨轮方法继承 | `RECORDED`（未在本仓库 `REUSED`）；[science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)；来源上游 `REPORTED` |
+| 首个经验周期 N015 | 固定快照九类缺陷注入：D1–D5 检出、D6–D9 未检出；`SUPPORTED` 仅限九类/固定快照 | [EXPERIMENT.md](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json)、[RESULT.md](nodes/N015-first-empirical-cycle/RESULT.md) |
+| 定义与判据 E1–E6/E6a/E6b | 必要条件/合成规则与 X1–X4 盲评；自主+出处双维目标 | [DEFINITION.md](DEFINITION.md)、[N016 CASES](nodes/N016-autonomy-e6/CASES.md)、[N016 RESULT](nodes/N016-autonomy-e6/RESULT.md)、[N017 RESULT](nodes/N017-autonomy-e6-fix/RESULT.md) |
+| 证据与基线 v1–v4 | 完整 commit+SHA-256；基线版本升级/回退与历史保留 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[BASELINE.md](BASELINE.md)、[N014 RESULT](nodes/N014-baseline-v1/RESULT.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md) |
+| 根项目科研资产索引 | 科研内容/方法经验/审计入口 | [science/README.md](science/README.md) |
+
+- 这些成果/方法挂在 L001–L007 演化线中；不新增虚构边/权重。方法 `MW-001` 尚未在本仓库实际复用，不得标 `REUSED`；节点如需继承，按 `GOVERNANCE.md` §2.2/模板 §13 记录。
 
 ## 4. GAP / UNKNOWN 台账
 
