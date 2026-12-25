@@ -104,3 +104,4 @@ git branch --show-current
 | N039 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅 PR001 固定数据）；候选方法选择与随机化留出评估，独立复核通过（见 [RESULT](nodes/N039-pr001-method-selection/RESULT.md)） |
 | N040 | `PASS`（工程/治理，限定范围）；科研推演网络最小核心、查询接口与能力清单，独立复核通过（见 [RESULT](nodes/N040-research-network-core/RESULT.md)） |
 | N041 | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核；科学/经验 `INCONCLUSIVE`）；网络修正、AI 实际使用与上下文反事实测试（见 [REVIEW](nodes/N041-network-use-counterfactual/REVIEW.md)、[RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
+| N042 | `PENDING`；N001–N041 科研历史重建第一轮证据审计（见 [RESULT](nodes/N042-history-reconstruction-audit/RESULT.md)） |
