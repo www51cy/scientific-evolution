@@ -39,8 +39,9 @@
 | N015 首个经验周期：检查器检出边界 | [EXPERIMENT.md](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、`results.json` | `PASS`；科学裁定 `SUPPORTED`（[RESULT](nodes/N015-first-empirical-cycle/RESULT.md)） |
 | N016 恢复自主与出处双维度目标 | [CHARTER.md](CHARTER.md)、[DEFINITION.md](DEFINITION.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N016-autonomy-e6/RESULT.md)） |
 | N017 修复 N016 入口一致性并完成双维度修订 | [README.md](README.md)、[CURRENT.md](CURRENT.md)、[BASELINE.md](BASELINE.md) v2 | `PASS`（[RESULT](nodes/N017-autonomy-e6-fix/RESULT.md)） |
+| N018 建立科学演化关系图与主线/支线规则 | [PROJECT_MAP.md](PROJECT_MAP.md)、[GOVERNANCE.md](GOVERNANCE.md)、[templates/NODE.md](templates/NODE.md) | `PENDING`（待独立复核） |
 
-节点状态以本表与各节点 `RESULT.md` 为准；所有节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
+节点状态以本表与各节点 `RESULT.md` 为准；N018 本轮待复核，其余节点均已裁定或按预算停止。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
 ## 目录与文档
 
@@ -72,6 +73,8 @@ nodes/N014-baseline-v1/                 基线 v1 与升级规则：预注册、
 nodes/N015-first-empirical-cycle/       首个经验周期：检查器检出边界实验（预注册、复核、结果）
 nodes/N016-autonomy-e6/                 自主+出处双维度目标与 E6 拆分：预注册、案例
 nodes/N017-autonomy-e6-fix/             入口一致性修复与双维度修订收尾：预注册、结果
+PROJECT_MAP.md     科学演化关系图（主线/支线/候选线与历史归属；派生非权威）
+nodes/N018-map-lines/                   科学演化关系图与主线/支线规则：预注册、结果
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
@@ -88,4 +91,4 @@ python3 -B -m unittest tools.test_check_docs -v
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `PROJECT_MAP.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。

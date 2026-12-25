@@ -76,3 +76,12 @@
 - 若提出修订：出处、拟改内容、因果与事实依据、反事实与验证方法、修订前后可比状态、旧版保留方式。
 - 若维持暂定或拒绝候选：当前依据、什么观察/反例/证据会改变判断、复评触发条件与重新提出路径；不得以“现行规则如此”“已通过复核”或“当前无证据”作为不可改变理由。
 - 本节点结论本身也可被新证据推翻；不得写成永久公理。
+
+## 12. 线与关系（必答）
+
+- `line_role`：`mainline | branch | candidate | non_science_history`（建设/治理/工具历史用 `non_science_history`，不得冒充科学主线/支线）。
+- `line_id` / `parent_line`（如适用）/ 来源问题、缺口、证据或主线结果：
+- 本节点与线的状态（active / returned / promoted / archived / stopped / unknown）：
+- `line_transition`：`none | open_branch | return | promote_to_mainline | demote_or_archive`
+- 若发生线转换：旧线/新线、旧/新状态、事实与反事实依据、判据/验证、旧线保留、独立复核与裁定：
+- 无关联科学线时写 `N/A` 与原因；不要求旧式 `PROMOTE` 许可或账本事件；关系未知写 `GAP/UNKNOWN`，不得补造。
