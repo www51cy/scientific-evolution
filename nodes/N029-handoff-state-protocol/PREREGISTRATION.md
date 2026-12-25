@@ -9,9 +9,9 @@
   - N024–N026 结果提交 `8913087299d8a797c385121bffca4623ac47ee9e` 后，索引也曾在 `2615a0f`/其后保持 `OPEN`，由构造窗口后续 `e2a3c5f` 等更新才闭合。
   - 当前 `HANDOFF.md` §4 写“结果在独立分支提交并在 handoff 索引登记结果路径/状态”，`handoffs/README.md` 当前、构造窗口又要求“结果直接写 main”，规范与当前任务授权冲突；索引的 `OPEN/待写入` 与实际结果文件存在性没有一致性检查。
 - 上游参考（外部输入，`REPORTED`，只读查看）：`/root/chatgpt_asm`，检查时 HEAD `28741171a4bb0cc95e6ffae70c33bec2203e11f5`：
-  - `AGENTS.md`（`28741171a4bb0cc95e6ffae70c33bec2203e11f5:AGENTS.md#sha256:6c0ea4e2fd66cf4fb9e22b74c7e586cb5b68340c3069bd60129277259c93f46b`）§多窗口：**A 独占 `CURRENT.md` 和维护任务 `artifacts/<task>/HANDOFF.md` 入口与裁决状态；B/C/D/Codex 只提交自己负责的成果文件**；用户只发触发，不搬正文。
-  - `GOVERNANCE.md`（`...:GOVERNANCE.md#sha256:8302c9e1b1bac79409f490a73409913e5f110469726e7c187f18424f9bdaa1a7`）§0：任务 `artifacts/<task>/HANDOFF.md` 由 A 维护、其他角色提交自身成果。
-  - `artifacts/README.md`（`...:artifacts/README.md#sha256:5aabbbad906b3bcbee0f8a2418042912a42374fcae8b47f61b53c648ab922f4c`）与 `science/README.md`（`...:science/README.md#sha256:eee6527b268491ee1d866ee2cf8ae5b14568948dd6fb3346f1e24382c710a0ec`）是纯目录/导航链接列表，**没有逐任务 `OPEN/待写入` 的中央状态列**；`decisions/README.md` 也声明最新状态统一维护在 `CURRENT`。
+  - `AGENTS.md`（上游提交 `28741171a4bb0cc95e6ffae70c33bec2203e11f5`，路径 `AGENTS.md`，SHA-256 `6c0ea4e2fd66cf4fb9e22b74c7e586cb5b68340c3069bd60129277259c93f46b`）§多窗口：**A 独占 `CURRENT.md` 和维护任务 `artifacts/<task>/HANDOFF.md` 入口与裁决状态；B/C/D/Codex 只提交自己负责的成果文件**；用户只发触发，不搬正文。
+  - `GOVERNANCE.md`（同上游提交，路径 `GOVERNANCE.md`，SHA-256 `8302c9e1b1bac79409f490a73409913e5f110469726e7c187f18424f9bdaa1a7`）§0：任务 `artifacts/<task>/HANDOFF.md` 由 A 维护、其他角色提交自身成果。
+  - `artifacts/README.md`（同上游提交，路径 `artifacts/README.md`，SHA-256 `5aabbbad906b3bcbee0f8a2418042912a42374fcae8b47f61b53c648ab922f4c`）与 `science/README.md`（同上游提交，路径 `science/README.md`，SHA-256 `eee6527b268491ee1d866ee2cf8ae5b14568948dd6fb3346f1e24382c710a0ec`）是纯目录/导航链接列表，**没有逐任务 `OPEN/待写入` 的中央状态列**；`decisions/README.md` 也声明最新状态统一维护在 `CURRENT`。
   - 近期提交形态：D 提交只新增自己的审计文件（如 `962a7270` 只改 `science/.../AUDIT.md`）；A 在下一次裁决提交（如 `0d67ceeb`）同时更新 `CURRENT.md`、`PROJECT_MAP.md`、任务 `HANDOFF.md`、`decisions/` 与产物。即验收状态只在 A 的同一提交里闭合，其他角色不更新中央索引；仓库工具也没有 handoff 索引状态自动检查，仍然依赖用户触发窗口。
 - 上游做法归纳出的根因：不是“人工触发窗口”本身必然造成错误，而是我们把**机械存在性（结果文件是否存在）与验收判断（PASS/PARTIAL/CLOSED）混在同一个由第二窗口延迟维护的中央状态表**里；上游把任务入口和验收状态放在**由 A 独占追加的任务 HANDOFF**，目录 README 只做链接导航，所以不会出现“结果已成文件但目录表仍声称待写入”的重复事实。
 - 本节点新开始由上述反复缺陷 + 委方指令“需要先参考 chatgpt_asm 是不是怎么解决的，然后再执行修改”引出。上游文件仅作为外部经验参考（`REPORTED`），不复制其具体研究/平台/目录。
