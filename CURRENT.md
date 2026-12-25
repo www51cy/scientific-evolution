@@ -19,7 +19,7 @@ git branch --show-current
 
 - **元目标/根科学问题**：见 `CHARTER.md`；根问题“科学演化系统如何实现自主、持续的科学演化？”
 - **运行模式**：科学演化系统自身的规则/判据/证据/基线演化就是当前科学演化内容；不是等待“空”子项目才成立。
-- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；N001–N022 为科学演化系统自身演化历史。
+- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；N001–N023 为科学演化系统自身演化历史。
 - **领域/子项目应用线**：尚未开始（`GAP-01`）；首个真实领域问题出现时按 `GOVERNANCE.md` §6.3 从候选线/支线进入。
 
 ## 已确立科研事实与边界
@@ -88,3 +88,4 @@ git branch --show-current
 | N021 | `PARTIAL` 停止；N020 残留入口矛盾修复 |
 | N022 | `PASS`；入口待复核/升级表述统一（基线 v4） |
 | N023 | `PASS`；science 资产层、科研 CURRENT/HANDOFF 与方法继承（基线 v5；见 `nodes/N023-science-collab/RESULT.md`） |
+| N024 | `PENDING`；远端 handoff 发现与回写闭环修正，待独立复核 |
