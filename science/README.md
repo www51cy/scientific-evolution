@@ -26,6 +26,8 @@
 | 证据与基线演化 | 强制完整 commit + SHA-256；基线 v1→v6 演化，N036 依规则建立 v7；升级/回退规则保留 | [GOVERNANCE.md](../GOVERNANCE.md) §4.1.1、[BASELINE.md](../BASELINE.md)、[N007/N008 RESULT](../nodes/N008-hash-template-fix/RESULT.md)、[N014 RESULT](../nodes/N014-baseline-v1/RESULT.md)、[N036 RESULT](../nodes/N036-consistency-merge/RESULT.md) |
 | 科学演化系统自身的关系图 | 当前主线 L001、分支 L002–L007；节点/关系/GAP 当前范围以 `PROJECT_MAP.md` 为准（历史首次追溯 N001–N018，后补登记 N020–N026、N029–N035；N027/N028 为 handoff 任务非节点） | [PROJECT_MAP.md](../PROJECT_MAP.md)、[N019–N022 记录](../nodes/N022-state-cleanup/RESULT.md)、[N036 RESULT](../nodes/N036-consistency-merge/RESULT.md) |
 
+| 科研推演网络最小核心（N040） | 根初衷→问题/实验/结果/失败/回流/开放问题/能力节点的机器可读网络、只读查询与能力探针 | [science/network/README.md](network/README.md)、[network.json](network/network.json) |
+
 ## 边界与维护
 
 - 科学资产须链接固定节点/提交/证据；方法经验与实证结果分开标注；`RECORDED` 不能写成 `REUSED`。

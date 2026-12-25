@@ -1,0 +1,36 @@
+# 科研推演网络最小核心（N040）
+
+> **对象契约**：类型=科研上下文/推演网络核心；初衷=从根初衷出发维护可查询、可核验的科研推演网络，回答“我们站在哪、怎么来的、哪条路被撞碎、机器手里还剩什么真家伙”；职责=保存节点/关系/分支/当前位置/能力清单并提供只读查询与验证；边界=不是自动选择科学问题的程序，不替代 AI 科学推演，不证明 E6b/真实领域能力，不替代固定节点证据。
+
+## 文件
+
+- `network.json`：种子网络数据（39 节点、40 边、7 分支、8 能力节点）；每条 `source_refs` 为完整 `commit:path#sha256:`。
+- `query.py`：只读查询/校验 CLI：
+  - `python3 -B science/network/query.py position`：根初衷、主线、开放问题、失败/停止路径、分支、能力概览；
+  - `path --to <ID>`：从根到目标的证据/推导路径；
+  - `branches`：主线/支线/分叉原因/状态/回流；
+  - `refuted`：反例/失败/停止路径及原因；
+  - `capabilities`：可执行能力清单；
+  - `next`：当前开放问题与候选方向；
+  - `node --id <ID>`：节点及入/出边；
+  - `validate`：结构、可达性、分支引用与证据哈希校验；
+  - `verify-capabilities`：实际运行各能力探针（检查器/单测/N026/N034/N035/N037/N038/N039 脚本）。
+- `test_network.py`：unittest 覆盖校验、位置、路径、反例、能力与查询 CLI。
+
+## 数据模型
+
+- **节点**：`intent`（初衷）、`question`、`experiment`、`result`、`conclusion`、`branch`、`capability`；含 `id/title/status/source_refs`（能力节点另含 `capability_scope/probe_commands`）。
+- **状态**：`active`、`answered`、`completed`、`supported`、`supported_limited`、`refuted`、`stopped_partial`、`corrected`、`returned_limited`、`open_partial`、`open_not_started`、`verified_available`、`verified_prototype`。
+- **边**：`expands`（问题展开）、`derives`（结果/缺口驱动）、`supports`（证据支持）、`corrects`（修正）、`leads_to`（失败后承接）、`returns_to`（成果回流）、`informs`（有限信息、不构成证明）。
+- **分支**：`id/title/status/origin_refs/reason/node_refs`，用于记录主线、失败修正支线、原型支线与开放问题。
+
+## 使用原则
+
+- **AI 做科学推演和下一步选择**；网络只提供科学上下文、证据、失败路径、能力状态与查询，不自动选择问题。
+- 新节点/边必须回链固定证据；无证据写 `UNKNOWN/GAP`，不补造关系。
+- 失败/阴性/反例保留；能力必须区分 `verified_available`、`verified_prototype` 与失效/仅文档。
+- 当前网络是种子，不是完整历史迁移；未覆盖节点/关系保持缺失而非虚构。
+
+## 边界
+
+本网络与查询工具通过不等于科学演化能力成立；E6b 仍 `partial`，MW-001 仍 `RECORDED`，GAP-01 未开始。它只验证“AI 所需的科研推演上下文可以机器可读、可查询、可核验、可继承”的第一步。
