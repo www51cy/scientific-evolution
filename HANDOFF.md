@@ -12,7 +12,7 @@
    git remote -v
    ```
    记录完整 40 位 `HEAD`；不基于过期本地副本或未 fetch 的分支工作。
-2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+2. 阅读顺序：`README.md` → `CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 当前/最近节点的 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
 3. 若 `CURRENT.md` 记录的基线与当前 HEAD 不同，以当前固定 commit 与 `nodes/` 记录为准，先读较新节点，不把旧摘要当现状。
 4. 新窗口应能从上述仓库入口恢复研究背景、当前裁定和下一步输入，无需用户重复解释或从聊天记录搬运。
 

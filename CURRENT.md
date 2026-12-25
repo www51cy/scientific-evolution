@@ -20,6 +20,7 @@ git branch --show-current
 - N001–N013 均已裁定或按预算停止；当前没有遗留进行中的节点（N012/N013 已收尾，见各自 `RESULT.md`）。
 - 现行元目标：见 `CHARTER.md`（已去掉“自主”，要求每个新开始有可核验出处）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
+- 当前周期参照基线：`BASELINE.md` v1（固定提交 `9b106f949938ed8d486655993f1691b17f88d01c`；可依证据升级/回退，不是永久冻结）。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
 
 ## 节点状态
@@ -39,6 +40,7 @@ git branch --show-current
 | N011 | `PASS`；修复评估精度，最终裁定 `INCONCLUSIVE` |
 | N012 | `PASS`；远端多窗口协作入口（CURRENT/HANDOFF/AGENTS/GOVERNANCE；见 `nodes/N012-multi-window-collaboration/RESULT.md`） |
 | N013 | `PASS`；角色默认只读规则与文档校验器（`tools/check_docs.py`；见 `nodes/N013-root-docs-check/RESULT.md`） |
+| N014 | `PENDING`；基线 v1 与升级规则（待独立复核） |
 
 ## 未决/暂定判断
 
@@ -49,6 +51,6 @@ git branch --show-current
 
 ## 下一输入
 
-- 下一步应是从真实问题、缺口或反证引出的首个经验节点；先按 `GOVERNANCE.md` §3 预注册，再实施、固定提交、独立复核。
+- 当前下一步：在基线 v1（`BASELINE.md`）下，从真实问题、缺口或反证引出并预注册首个真实经验周期；先按 `GOVERNANCE.md` §3 预注册，再实施、固定提交、独立复核；基线升级须按 `BASELINE.md` 升级规则。
 - 多窗口接入先读 `HANDOFF.md`；任何新开始须有可核验出处。
 - 任何拒绝/不吸收/不改变必须按 `GOVERNANCE.md` §6.4 给出否证/复评条件，不得以本页现状作为不可改变理由。

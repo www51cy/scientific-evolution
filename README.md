@@ -33,6 +33,7 @@
 | N011 修复 N010 评估精度 | 评估修正版 | `PASS`；科学裁定 `INCONCLUSIVE`（[RESULT](nodes/N011-five-question-evaluation-fix/RESULT.md)） |
 | N012 建立远端多窗口协作入口 | [CURRENT.md](CURRENT.md)、[HANDOFF.md](HANDOFF.md)、[AGENTS.md](AGENTS.md)、[GOVERNANCE.md](GOVERNANCE.md) | `PASS`（[RESULT](nodes/N012-multi-window-collaboration/RESULT.md)） |
 | N013 角色默认只读规则与文档校验器 | [HANDOFF.md](HANDOFF.md)、[AGENTS.md](AGENTS.md)、[GOVERNANCE.md](GOVERNANCE.md)、`tools/check_docs.py` | `PASS`（[RESULT](nodes/N013-root-docs-check/RESULT.md)） |
+| N014 确立基线 v1 与升级规则 | [BASELINE.md](BASELINE.md) | `PENDING`（待独立复核） |
 
 当前没有进行中的节点。现行元目标已去掉“自主”，要求每个新开始有可核验出处；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -47,6 +48,7 @@ STRUCTURE.md       顶层目录与子项目职责（N003/N007/N008）
 AGENTS.md          执行入口：暂定判断、拒绝条件、出处与证据规则、多窗口协作（N009/N012）
 CURRENT.md         派生当前状态入口（非权威；见 HANDOFF）
 HANDOFF.md         远端多窗口恢复与交接入口
+BASELINE.md        真实周期参照基线 v1 与升级/回退规则
 templates/NODE.md  九问节点骨架（含第 11 节对现行规则的影响）
 nodes/N001-define-scientific-evolution/  定义节点：预注册、案例集、复核、结果
 nodes/N002-governance/                  治理节点：预注册、复核、结果
@@ -61,6 +63,7 @@ nodes/N010-five-question-evaluation/    §58 五问评估：预注册、来源�
 nodes/N011-five-question-evaluation-fix/ 评估精度修复：预注册、修正版、复核、结果
 nodes/N012-multi-window-collaboration/  远端多窗口协作入口：预注册、复核、结果
 nodes/N013-root-docs-check/             角色默认只读规则与文档校验器：预注册、复核、结果
+nodes/N014-baseline-v1/                 基线 v1 与升级规则：预注册、结果
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
@@ -77,4 +80,4 @@ python3 -B -m unittest tools.test_check_docs -v
 
 ## 阅读顺序
 
-`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
+`CHARTER.md` → `DEFINITION.md` → `GOVERNANCE.md` → `STRUCTURE.md` → `AGENTS.md` → `templates/NODE.md` → `CURRENT.md` → `HANDOFF.md` → `BASELINE.md` → 各节点 `PREREGISTRATION.md` / `RESULT.md` / `REVIEW.md`。
