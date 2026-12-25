@@ -2,7 +2,7 @@
 
 ## 任务状态
 
-`REVIEWED`。独立复核结果已由复核窗口直接提交到 `review/N024-independent-review`，提交 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`；报告见 [N024 独立复核结果](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)。PR #1 已合并到 main，合并提交 `a7f0977e813ff84764702f5b42c61a985aa253c0`。裁定为限定范围 `LIMITED PASS`。
+`REVIEWED_WITH_CAVEAT`。独立复核结果由复核窗口直接提交到 `review/N024-independent-review`，提交 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`；报告见 [N024 独立复核结果](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)。PR #1 已合并到 main，合并提交 `a7f0977e813ff84764702f5b42c61a985aa253c0`。独立复核建议 `LIMITED PASS`；构造窗口最终工程/治理裁定为 `PARTIAL`，原因是报告记录的单测模块 `tools.test_docs` 不存在，完整 main 工作树上的正确测试命令仍待复跑。
 
 ## 固定复核对象
 
