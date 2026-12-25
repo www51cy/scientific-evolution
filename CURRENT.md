@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N038 已裁定或按预算停止；N039 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）；N033 设计仅提案未采纳。
+- **科学节点状态**：N001–N026、N029–N039 已裁定或按预算停止；当前无实施中节点；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -101,4 +101,4 @@ git branch --show-current
 | N036 | `PASS`（限定范围）；合并修复地图/入口一致性、N033 九项修订裁决与当前版本复跑，独立复核通过，建立基线 v7（见 [RESULT](nodes/N036-consistency-merge/RESULT.md)） |
 | N037 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅受控原型）；多候选表示/方法选择与问题选择原型，独立复核通过（见 [RESULT](nodes/N037-method-question-selection/RESULT.md)） |
 | N038 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅受控合成任务）；未知变化时点/规则下的全联合模型选择与查询 EIG，独立复核通过（见 [RESULT](nodes/N038-full-joint-change-detection/RESULT.md)） |
-| N039 | `PENDING`；PR001 固定半真实数据上的候选方法选择（阶段 `SUPPORTED`），待独立复核（见 [RESULT](nodes/N039-pr001-method-selection/RESULT.md)） |
+| N039 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅 PR001 固定数据）；候选方法选择与随机化留出评估，独立复核通过（见 [RESULT](nodes/N039-pr001-method-selection/RESULT.md)） |
