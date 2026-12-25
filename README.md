@@ -35,7 +35,7 @@
 | N013 角色默认只读规则与文档校验器 | [HANDOFF.md](HANDOFF.md)、[AGENTS.md](AGENTS.md)、[GOVERNANCE.md](GOVERNANCE.md)、`tools/check_docs.py` | `PASS`（[RESULT](nodes/N013-root-docs-check/RESULT.md)） |
 | N014 确立基线 v1 与升级规则 | [BASELINE.md](BASELINE.md) | `PASS`（[RESULT](nodes/N014-baseline-v1/RESULT.md)） |
 | N015 首个经验周期：检查器检出边界 | [EXPERIMENT.md](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、`results.json` | `PASS`；科学裁定 `SUPPORTED`（[RESULT](nodes/N015-first-empirical-cycle/RESULT.md)） |
-| N016 恢复自主与出处双维度目标 | [CHARTER.md](CHARTER.md)、[DEFINITION.md](DEFINITION.md) | `PENDING`（待独立复核） |
+| N016 恢复自主与出处双维度目标 | [CHARTER.md](CHARTER.md)、[DEFINITION.md](DEFINITION.md) | `PARTIAL`，1 轮复核后停止（[RESULT](nodes/N016-autonomy-e6/RESULT.md)） |
 
 当前没有进行中的节点。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 

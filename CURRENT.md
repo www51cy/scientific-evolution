@@ -42,7 +42,7 @@ git branch --show-current
 | N013 | `PASS`；角色默认只读规则与文档校验器（`tools/check_docs.py`；见 `nodes/N013-root-docs-check/RESULT.md`） |
 | N014 | `PASS`；基线 v1 与升级/回退规则（`BASELINE.md`；见 `nodes/N014-baseline-v1/RESULT.md`） |
 | N015 | `PASS`；首个经验周期：检查器检出边界实验（科学/经验 `SUPPORTED`，仅限九类缺陷与固定快照；见 `nodes/N015-first-empirical-cycle/RESULT.md`） |
-| N016 | `PENDING`；恢复自主与出处双维度并拆分 E6（待独立复核） |
+| N016 | `PARTIAL` 停止；恢复自主与出处双维度并拆分 E6（见 `nodes/N016-autonomy-e6/RESULT.md`） |
 
 ## 未决/暂定判断
 
