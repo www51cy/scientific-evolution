@@ -1,0 +1,96 @@
+{
+  "snapshot": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+  "checker": "tools/check_docs.py at snapshot",
+  "results": [
+    {
+      "id": "CLEAN",
+      "description": "unmodified snapshot",
+      "expected": "not_detected",
+      "observed": "not_detected",
+      "matches_prediction": true,
+      "returncode": 0,
+      "stderr_summary": ""
+    },
+    {
+      "id": "D1",
+      "description": "README adds broken relative link",
+      "expected": "detected",
+      "observed": "detected",
+      "matches_prediction": true,
+      "returncode": 1,
+      "stderr_summary": "ERROR: README.md: broken link no-such-file.md"
+    },
+    {
+      "id": "D2",
+      "description": "BASELINE SHA-256 first hex char altered",
+      "expected": "detected",
+      "observed": "detected",
+      "matches_prediction": true,
+      "returncode": 1,
+      "stderr_summary": "ERROR: BASELINE.md: sha256 mismatch for 9b106f949938ed8d486655993f1691b17f88d01c:CHARTER.md (expected aa2320468d9caadd76b7743f73ecf735ddeefd58591e98db17ae8f16450ce0d3, got 9a2320468d9caadd76b7743f73ecf735ddeefd58591e98db17ae8f16450ce0d3)"
+    },
+    {
+      "id": "D3",
+      "description": "delete N001 RESULT.md",
+      "expected": "detected",
+      "observed": "detected",
+      "matches_prediction": true,
+      "returncode": 1,
+      "stderr_summary": "ERROR: README.md: broken link nodes/N001-define-scientific-evolution/RESULT.md | ERROR: nodes/N001-define-scientific-evolution: missing RESULT.md"
+    },
+    {
+      "id": "D4",
+      "description": "CURRENT N011 status PASS -> PARTIAL",
+      "expected": "detected",
+      "observed": "detected",
+      "matches_prediction": true,
+      "returncode": 1,
+      "stderr_summary": "ERROR: CURRENT.md: N011 status PARTIAL != RESULT verdict PASS"
+    },
+    {
+      "id": "D5",
+      "description": "CURRENT adds stale marker 本轮处理中",
+      "expected": "detected",
+      "observed": "detected",
+      "matches_prediction": true,
+      "returncode": 1,
+      "stderr_summary": "ERROR: CURRENT.md: stale marker '本轮处理中'"
+    },
+    {
+      "id": "D6",
+      "description": "AGENTS reading order drops CURRENT/HANDOFF",
+      "expected": "not_detected",
+      "observed": "not_detected",
+      "matches_prediction": true,
+      "returncode": 0,
+      "stderr_summary": ""
+    },
+    {
+      "id": "D7",
+      "description": "README claims all nodes PASS despite PARTIAL",
+      "expected": "not_detected",
+      "observed": "not_detected",
+      "matches_prediction": true,
+      "returncode": 0,
+      "stderr_summary": ""
+    },
+    {
+      "id": "D8",
+      "description": "BASELINE full commit shortened to 7 chars",
+      "expected": "not_detected",
+      "observed": "not_detected",
+      "matches_prediction": true,
+      "returncode": 0,
+      "stderr_summary": ""
+    },
+    {
+      "id": "D9",
+      "description": "README upstream source section removed",
+      "expected": "not_detected",
+      "observed": "not_detected",
+      "matches_prediction": true,
+      "returncode": 0,
+      "stderr_summary": ""
+    }
+  ]
+}

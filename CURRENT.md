@@ -41,6 +41,7 @@ git branch --show-current
 | N012 | `PASS`；远端多窗口协作入口（CURRENT/HANDOFF/AGENTS/GOVERNANCE；见 `nodes/N012-multi-window-collaboration/RESULT.md`） |
 | N013 | `PASS`；角色默认只读规则与文档校验器（`tools/check_docs.py`；见 `nodes/N013-root-docs-check/RESULT.md`） |
 | N014 | `PASS`；基线 v1 与升级/回退规则（`BASELINE.md`；见 `nodes/N014-baseline-v1/RESULT.md`） |
+| N015 | `PENDING`；首个经验周期：检查器检出边界实验（待独立复核） |
 
 ## 未决/暂定判断
 
