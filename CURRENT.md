@@ -46,7 +46,7 @@ git branch --show-current
 | N016 | `PARTIAL` 停止；恢复自主与出处双维度并拆分 E6（见 `nodes/N016-autonomy-e6/RESULT.md`） |
 | N017 | `PASS`；修复 N016 入口一致性并完成双维度修订（基线 v2；见 `nodes/N017-autonomy-e6-fix/RESULT.md`） |
 | N018 | `PASS`；科学演化关系图与主线/支线规则（基线 v3；见 `nodes/N018-map-lines/RESULT.md`） |
-| N019 | `PENDING`；科学演化系统自身演化关系图修正（待独立复核） |
+| N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正（见 `nodes/N019-map-actual-evolution/RESULT.md`） |
 
 ## 未决/暂定判断
 
