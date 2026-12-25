@@ -2,7 +2,7 @@
 
 ## 任务状态
 
-`OPEN_FOR_REVIEW`。本任务由构造窗口登记；等待委方/科研经理指派独立复核窗口。未获指派的窗口默认只读，不得修改本任务或实施分支。
+`REVIEWED`。独立复核结果已由复核窗口直接提交到 `review/N024-independent-review`，提交 `db941cb0622e17882ca23fb0e8f8b8b8ec2faf63`；报告见 [N024 独立复核结果](https://github.com/www51cy/scientific-evolution/blob/db941cb0622e17882ca23fb0e8f8b8b8ec2faf63/handoffs/N024-independent-review-result.md)。PR #1 已合并到 main，合并提交 `a7f0977e813ff84764702f5b42c61a985aa253c0`。裁定为限定范围 `LIMITED PASS`。
 
 ## 固定复核对象
 
