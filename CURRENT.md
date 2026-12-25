@@ -103,4 +103,4 @@ git branch --show-current
 | N038 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅受控合成任务）；未知变化时点/规则下的全联合模型选择与查询 EIG，独立复核通过（见 [RESULT](nodes/N038-full-joint-change-detection/RESULT.md)） |
 | N039 | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅 PR001 固定数据）；候选方法选择与随机化留出评估，独立复核通过（见 [RESULT](nodes/N039-pr001-method-selection/RESULT.md)） |
 | N040 | `PASS`（工程/治理，限定范围）；科研推演网络最小核心、查询接口与能力清单，独立复核通过（见 [RESULT](nodes/N040-research-network-core/RESULT.md)） |
-| N041 | `PENDING`；网络修正、AI 实际使用与上下文反事实测试，待独立复核（见 [RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
+| N041 | `PASS`（工程/治理，限定范围；科学/经验 `INCONCLUSIVE`；独立复核待完成）；网络修正、AI 实际使用与上下文反事实测试（见 [RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
