@@ -25,8 +25,10 @@
 | N007 强制 commit + SHA-256 证据绑定 | [GOVERNANCE.md](GOVERNANCE.md)、[STRUCTURE.md](STRUCTURE.md) | `PARTIAL`，1 轮后停止（[RESULT](nodes/N007-hash-evidence-binding/RESULT.md)） |
 | N008 修复模板哈希证据字段 | [templates/NODE.md](templates/NODE.md) | `PASS`（[RESULT](nodes/N008-hash-template-fix/RESULT.md)） |
 | N009 防止现状被当作不可改边界 | [AGENTS.md](AGENTS.md)、[GOVERNANCE.md](GOVERNANCE.md)、[templates/NODE.md](templates/NODE.md) | `PASS`（[RESULT](nodes/N009-revision-openness/RESULT.md)） |
+| N010 评估 §58 五问是否吸收 | 评估报告 | `PARTIAL` 后停止；科学裁定 `INCONCLUSIVE`（[RESULT](nodes/N010-five-question-evaluation/RESULT.md)） |
+| N011 修复 N010 评估精度 | 评估修正版 | `PASS`；科学裁定 `INCONCLUSIVE`（[RESULT](nodes/N011-five-question-evaluation-fix/RESULT.md)） |
 
-当前没有进行中的节点。现行元目标已去掉“自主”，要求每个新开始有可核验出处；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）。N004/N005/N007 未通过记录保留。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
+当前没有进行中的节点。现行元目标已去掉“自主”，要求每个新开始有可核验出处；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
 ## 目录与文档
 
@@ -47,6 +49,8 @@ nodes/N006-provenance-completion/       出处修订完成：预注册、案例�
 nodes/N007-hash-evidence-binding/       哈希证据绑定：未通过记录
 nodes/N008-hash-template-fix/           模板哈希字段修复：预注册、复核、结果
 nodes/N009-revision-openness/           暂定判断/拒绝性结论规则：预注册、案例、复核、结果
+nodes/N010-five-question-evaluation/    §58 五问评估：预注册、来源、评估、未通过记录
+nodes/N011-five-question-evaluation-fix/ 评估精度修复：预注册、修正版、复核、结果
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
 nautilus_trader/             子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
 scientific_evolution_pilot/  子项目（固定 commit；已发生 PR001 证据载体）
