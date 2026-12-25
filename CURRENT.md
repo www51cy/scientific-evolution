@@ -12,12 +12,12 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随 N015 收尾更新（N015 产物 `59d723b0c11680beeeac256853dc4b9734ea3a90`；基线 v1 固定 `9b106f949938ed8d486655993f1691b17f88d01c`）。当前 HEAD 可能已前进；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。
+- 本文件随最近节点收尾更新，不绑定旧节点时点；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。当前周期参照基线 v1 固定 `9b106f949938ed8d486655993f1691b17f88d01c`（N017 PASS 后按 `BASELINE.md` 升级为 v2）。
 - `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
 
 ## 当前状态摘要
 
-- N001–N015 均已裁定或按预算停止；当前没有遗留进行中的节点（N012–N015 已收尾，见各自 `RESULT.md`）。
+- N001–N016 均已裁定或按预算停止；N017 本轮待复核（以 `nodes/N017-autonomy-e6-fix/RESULT.md` 为准），不存在其他进行中的节点。
 - 现行元目标：见 `CHARTER.md`（要求“自主、持续实现科学演化”，同时要求每个新开始有可核验出处；N016 修订）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
 - 当前周期参照基线：`BASELINE.md` v1（固定提交 `9b106f949938ed8d486655993f1691b17f88d01c`；可依证据升级/回退，不是永久冻结）。
@@ -43,6 +43,7 @@ git branch --show-current
 | N014 | `PASS`；基线 v1 与升级/回退规则（`BASELINE.md`；见 `nodes/N014-baseline-v1/RESULT.md`） |
 | N015 | `PASS`；首个经验周期：检查器检出边界实验（科学/经验 `SUPPORTED`，仅限九类缺陷与固定快照；见 `nodes/N015-first-empirical-cycle/RESULT.md`） |
 | N016 | `PARTIAL` 停止；恢复自主与出处双维度并拆分 E6（见 `nodes/N016-autonomy-e6/RESULT.md`） |
+| N017 | `PENDING`；修复 N016 入口一致性并完成双维度修订（待独立复核） |
 
 ## 未决/暂定判断
 
