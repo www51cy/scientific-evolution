@@ -1,0 +1,51 @@
+{
+  "criteria": {
+    "selected_abs_err_lt_crude": true,
+    "selected_cv_mse_lt_crude": true,
+    "selected_not_crude": true
+  },
+  "inputs": {
+    "observational.csv": {
+      "matches_expected": true,
+      "path": "scientific_evolution_pilot/evidence/PR001/observational.csv",
+      "sha256": "77910e24d858e96f987ec379951f50738ff895bfc94baf3a40dbfe09964c041f"
+    },
+    "randomized.csv": {
+      "matches_expected": true,
+      "path": "scientific_evolution_pilot/evidence/PR001/randomized.csv",
+      "sha256": "030488ae2f9dede1a4799313395f4ada4746c306dbbfcc3fc637ca80ffd6177e"
+    },
+    "result.json": {
+      "matches_expected": true,
+      "path": "scientific_evolution_pilot/evidence/PR001/result.json",
+      "sha256": "5e7d49fc84dd274c4fd25f98c809fbe78229e00adcda20374e775f1025be2d34"
+    }
+  },
+  "methods": {
+    "crude": {
+      "abs_err_vs_randomized": 1.010904,
+      "cv_mse": 1.544314,
+      "full_obs_ate": 1.086782
+    },
+    "ols_add": {
+      "abs_err_vs_randomized": 0.629935,
+      "cv_mse": 1.132852,
+      "full_obs_ate": -0.554057
+    },
+    "ols_interact": {
+      "abs_err_vs_randomized": 0.688279,
+      "cv_mse": 1.174662,
+      "full_obs_ate": -0.612401
+    },
+    "stratified": {
+      "abs_err_vs_randomized": 0.688279,
+      "cv_mse": 1.174662,
+      "full_obs_ate": -0.612401
+    }
+  },
+  "node": "N039",
+  "notes": "method selection uses observational 5-fold CV only; randomized arm only evaluated; ground_truth not used",
+  "randomized_holdout_difference": 0.075878,
+  "selected": "ols_add",
+  "verdict": "SUPPORTED"
+}
