@@ -12,16 +12,16 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随最近节点收尾更新，不绑定旧节点时点；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。当前周期参照基线以 `BASELINE.md` 当前版本为准（现为 v3；后续复核 PASS 后按升级规则建 v4）。
+- 本文件随最近节点收尾更新，不绑定旧节点时点；使用前必须以 `git rev-parse HEAD` 为准，若不同，先读 `nodes/` 中较新的 `RESULT.md`/`REVIEW.md` 和 `git log`，不得把本页旧摘要当成现状。当前周期参照基线以 `BASELINE.md` 当前版本为准（现为 v4；v1–v3 保留历史）。
 - `CURRENT.md` 与 `HANDOFF.md` 只是导航/恢复入口；规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`。
 
 ## 当前状态摘要
 
-- N001–N021 均已裁定或按预算停止；N022 本轮待复核（以 `nodes/N022-state-cleanup/RESULT.md` 为准），不存在其他进行中的节点。
+- N001–N022 均已裁定或按预算停止；当前没有进行中的节点。
 - 现行元目标：见 `CHARTER.md`（要求“自主、持续实现科学演化”，同时要求每个新开始有可核验出处；N016/N017 修订，历史基线 v2 已由 v3 取代）。
 - 现行规则：`DEFINITION.md`（E1–E6/分级）、`GOVERNANCE.md`（含 §4.1.1 强制 commit + SHA-256、§5.5 复核预算、§6.4 暂定拒绝、多窗口协作）、`STRUCTURE.md`、`AGENTS.md`、`templates/NODE.md`。
-- 当前周期参照基线：`BASELINE.md` v3（固定提交 `5eb0c5ffce4ad3c4b592d236eab5a95a296096e4`；v1/v2 保留于历史基线，可依证据升级/回退，不是永久冻结；后续复核 PASS 后按升级规则建 v4）。
-- 当前科学演化：主动科学主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 L002–L007（返回或停止，见 `PROJECT_MAP.md`）；N001–N018 为科学演化系统自身演化历史；首个领域/子项目应用线尚未开始（GAP-01）。后续复核 PASS 后将按 `BASELINE.md` 升级规则建 v4。
+- 当前周期参照基线：`BASELINE.md` v4（固定提交 `b7d2f8d5f4ba386e708494e7a4f7c9284a5ea92e`；v1/v2/v3 保留于历史基线，可依证据升级/回退，不是永久冻结）。
+- 当前科学演化：主动科学主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 L002–L007（返回或停止，见 `PROJECT_MAP.md`）；N001–N018 为科学演化系统自身演化历史；首个领域/子项目应用线尚未开始（GAP-01）。当前基线 v4 已建立；后续如升级按 `BASELINE.md` 规则记录。
 - 本项目尚未被证明具备科学演化能力；尚无真实经验节点走完 E1–E6。
 
 ## 节点状态
@@ -49,7 +49,7 @@ git branch --show-current
 | N019 | `PARTIAL` 停止；科学演化系统自身演化关系图修正（见 `nodes/N019-map-actual-evolution/RESULT.md`） |
 | N020 | `PARTIAL` 停止；地图证据字段与入口状态修复（见 `nodes/N020-map-evidence-fix/RESULT.md`） |
 | N021 | `PARTIAL` 停止；N020 残留入口矛盾与升级表述修复（见 `nodes/N021-entry-fix/RESULT.md`） |
-| N022 | `PENDING`；入口统一待复核/升级表述（待独立复核） |
+| N022 | `PASS`；入口统一待复核/升级表述（基线 v4；见 `nodes/N022-state-cleanup/RESULT.md`） |
 
 ## 未决/暂定判断
 
