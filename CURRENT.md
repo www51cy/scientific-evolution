@@ -12,7 +12,7 @@ git rev-parse HEAD
 git branch --show-current
 ```
 
-- 本文件随最近节点收尾更新；若 HEAD 与记录不同，先读 `nodes/` 较新 `RESULT.md`/`REVIEW.md` 与 `git log`，不得把本页旧摘要当现状。当前周期基线以 `BASELINE.md` 当前版本为准（现为 v5；v1–v4 保留历史）。
+- 本文件随最近节点收尾更新；若 HEAD 与记录不同，先读 `nodes/` 较新 `RESULT.md`/`REVIEW.md` 与 `git log`，不得把本页旧摘要当现状。当前周期基线以 `BASELINE.md` 当前版本为准（历史版本保留）。
 - 规范见 `GOVERNANCE.md`、`DEFINITION.md`、`AGENTS.md`；方法经验见 [science/MULTI_WINDOW_COLLABORATION.md](science/MULTI_WINDOW_COLLABORATION.md)。
 
 ## 当前科研坐标
@@ -54,7 +54,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029 已裁定或按预算停止；N030 复核 PARTIAL 停止（见节点结果）；当前无实施中节点。
+- **科学节点状态**：N001–N026、N029 已裁定；N030 复核 PARTIAL 停止；N031 当前处于实施/待独立复核阶段（以 `CURRENT.md`/`README.md` 为准）。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -93,3 +93,4 @@ git branch --show-current
 | N026 | `PASS`（工程/治理，限定范围）；科学/经验 `REFUTED`；由 PR001 阴性结果驱动的后继经验周期，独立复核通过（见 [RESULT](nodes/N026-pr001-successor-cycle/RESULT.md)） |
 | N029 | `PASS`（限定范围）；按 chatgpt_asm 模式修正 handoff 索引状态协议，独立复核通过（见 [RESULT](nodes/N029-handoff-state-protocol/RESULT.md)） |
 | N030 | `PARTIAL`；地图 N025/N029 线归属与节点结果冲突，独立复核阻断，未建基线 v6（见 [RESULT](nodes/N030-baseline-v6-map-sync/RESULT.md)） |
+| N031 | `PENDING`；修正 N025/N029 地图线归属并建立基线 v6（保留 v5），待独立复核（见 [RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)） |
