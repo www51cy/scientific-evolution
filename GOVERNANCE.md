@@ -2,7 +2,7 @@
 
 > **对象契约**：类型=治理规则；初衷=使 [DEFINITION.md](DEFINITION.md) 的 E1–E6 与修订原则可稳定执行；职责=规定角色、节点与候选、证据、裁定、修订与禁止事项；边界=不裁定具体机制是否等同科学演化，不规定目录与子项目职责，不预装领域结论、权重、语义映射或因果图。
 >
-> **状态**：N005 修订稿（修复 N004 复核问题，待独立复核）；来源为 N002 产物、N004 方向与 [N005 PREREGISTRATION](nodes/N005-provenance-fix/PREREGISTRATION.md)。
+> **状态**：N005 修订稿（独立复核 `PARTIAL`，已按预算停止，修订未生效；见 [N005 RESULT](nodes/N005-provenance-fix/RESULT.md)）。
 
 ## 1. 权威与适用范围
 
