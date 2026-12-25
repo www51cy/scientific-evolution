@@ -8,7 +8,7 @@
 ## 1. 固定入口与上下文恢复
 
 - 仓库：`www51cy/scientific-evolution`
-- 本任务创建前的 `main` HEAD：`56b52638f694c972df53c6b00ac20d2925cff178` 的父提交，即构造窗口复核记录提交 `56b52638f694c972df53c6b00ac20d2925cff178` 本身（若读取时 main 已前进，记录实际 HEAD 和差异）。
+- 本任务登记前的 `main` HEAD：`56b52638f694c972df53c6b00ac20d2925cff178`（即构造窗口消费复核记录提交；本任务登记提交 `9b5f59a81de889a3ca91b394cfcf59243dcfba7f` 以其为父提交）。若读取时 main 已前进，记录实际 HEAD 和差异。
 - 先读取本任务、`handoffs/README.md`、`handoffs/N024-N026-constructor-consumption-review-and-N027.md`，再恢复相关系统定义与历史证据。
 - 不依赖构造窗口聊天记录；所有判断从远端共同历史恢复。
 
