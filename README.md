@@ -56,6 +56,7 @@
 | N034 最小因果闭环与结果驱动后继对照实验 | [EXPERIMENT.md](nodes/N034-causal-loop-experiment/EXPERIMENT.md)、[results.json](nodes/N034-causal-loop-experiment/results.json) | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅合成任务），独立复核通过（[RESULT](nodes/N034-causal-loop-experiment/RESULT.md)） |
 | N035 从空白开始的最小科学思维与自我修正原型 | [trace.md](nodes/N035-thinking-evolution-prototype/trace.md)、[results.json](nodes/N035-thinking-evolution-prototype/results.json) | `PASS`（工程/治理，限定范围）；科学/经验 `SUPPORTED`（仅受控原型），独立复核通过（[RESULT](nodes/N035-thinking-evolution-prototype/RESULT.md)） |
 | N036 合并修复地图/入口一致性、N033 修订与当前复跑 | [PROJECT_MAP.md](PROJECT_MAP.md)、[CURRENT.md](CURRENT.md)、[science/README.md](science/README.md) | `PASS`（限定范围）；地图/入口一致性、N033 修订裁决、当前复跑与基线 v7，独立复核通过（[RESULT](nodes/N036-consistency-merge/RESULT.md)） |
+| N037 多候选表示/方法选择与问题选择原型 | [EXPERIMENT.md](nodes/N037-method-question-selection/EXPERIMENT.md)、[trace.md](nodes/N037-method-question-selection/trace.md) | `PENDING`；受控原型阶段 `SUPPORTED`，待独立复核（[RESULT](nodes/N037-method-question-selection/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -110,6 +111,7 @@ nodes/N033-scientific-evolution-design/  科学演化运行与自演化详细设
 nodes/N034-causal-loop-experiment/       最小因果闭环与结果驱动后继对照实验：预注册、脚本、结果
 nodes/N035-thinking-evolution-prototype/ 从空白开始的最小科学思维与自我修正原型：预注册、脚本、轨迹、结果
 nodes/N036-consistency-merge/             合并一致性修复与基线 v7：预注册、复核、结果
+nodes/N037-method-question-selection/     多候选表示/方法选择与问题选择原型：预注册、脚本、轨迹、结果
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）

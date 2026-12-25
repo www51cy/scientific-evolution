@@ -1,0 +1,358 @@
+{
+  "budget": 12,
+  "criteria": {
+    "counterfactual_method_sensitive": true,
+    "full_shifted_budget": true,
+    "full_shifted_changes_once": true,
+    "full_shifted_explained": true,
+    "full_shifted_final_one_switch": true,
+    "full_shifted_post_XNOR": true,
+    "full_shifted_pre_XOR": true,
+    "full_shifted_starts_static": true,
+    "full_stationary_XOR": true,
+    "full_stationary_explained": true,
+    "full_stationary_static": true,
+    "static_only_falsified": true,
+    "static_only_no_method_change": true,
+    "static_only_partial_history": true
+  },
+  "limits": "toy Boolean two-method environment; not real-domain science, not E6b met",
+  "node": "N037",
+  "verdict": "SUPPORTED",
+  "worlds": {
+    "shifted": {
+      "Full": {
+        "arm": "Full",
+        "final_method": "one_switch",
+        "final_model": {
+          "explained": 1.0,
+          "kind": "one_switch",
+          "post_rule": "XNOR",
+          "pre_rule": "XOR",
+          "rule": null,
+          "rule_candidates": 2,
+          "split_c": 5
+        },
+        "history": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            6,
+            1,
+            0
+          ],
+          [
+            7,
+            2,
+            0
+          ],
+          [
+            8,
+            3,
+            1
+          ],
+          [
+            9,
+            0,
+            1
+          ],
+          [
+            10,
+            0,
+            1
+          ],
+          [
+            11,
+            0,
+            1
+          ],
+          [
+            12,
+            0,
+            1
+          ]
+        ],
+        "method_after_step5": "one_switch",
+        "method_changes": 1,
+        "method_sequence": [
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "one_switch",
+          "one_switch",
+          "one_switch",
+          "one_switch",
+          "one_switch",
+          "one_switch",
+          "one_switch"
+        ],
+        "queries_used": 12,
+        "world": "shifted"
+      },
+      "Static-only": {
+        "arm": "Static-only",
+        "final_method": "static",
+        "final_model": {
+          "explained": 0.0,
+          "kind": "static",
+          "post_rule": null,
+          "pre_rule": null,
+          "rule": null,
+          "rule_candidates": 0,
+          "split_c": null
+        },
+        "history": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "method_changes": 0,
+        "method_sequence": [
+          "static",
+          "static",
+          "static",
+          "static",
+          "static"
+        ],
+        "queries_used": 5,
+        "static_falsified": true,
+        "world": "shifted"
+      }
+    },
+    "stationary": {
+      "Full": {
+        "arm": "Full",
+        "final_method": "static",
+        "final_model": {
+          "explained": 1.0,
+          "kind": "static",
+          "post_rule": null,
+          "pre_rule": null,
+          "rule": "XOR",
+          "rule_candidates": 1,
+          "split_c": null
+        },
+        "history": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            0
+          ]
+        ],
+        "method_after_step5": "static",
+        "method_changes": 0,
+        "method_sequence": [
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static"
+        ],
+        "queries_used": 12,
+        "world": "stationary"
+      },
+      "Static-only": {
+        "arm": "Static-only",
+        "final_method": "static",
+        "final_model": {
+          "explained": 1.0,
+          "kind": "static",
+          "post_rule": null,
+          "pre_rule": null,
+          "rule": "XOR",
+          "rule_candidates": 1,
+          "split_c": null
+        },
+        "history": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            0
+          ]
+        ],
+        "method_changes": 0,
+        "method_sequence": [
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static",
+          "static"
+        ],
+        "queries_used": 12,
+        "static_falsified": false,
+        "world": "stationary"
+      }
+    }
+  }
+}
