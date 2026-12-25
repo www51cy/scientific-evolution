@@ -2,9 +2,27 @@
 
 > **对象契约**：类型=周期参照基线；初衷=为真实经验周期提供可复现的固定规则版本，同时保留有据升级/回退的演化能力；职责=记录基线 v1 的固定文件与 SHA-256、升级/回退规则与记录表；边界=不是不可变公理、不替代 `CHARTER.md`/`DEFINITION.md`/`GOVERNANCE.md`、不是运行授权或状态机、不自动等于科学演化成果。
 
-## 当前基线：v1
+## 当前基线：v2
 
-- 状态：`ACTIVE`（用于即将开始的第一个真实经验周期；该周期尚未开始）
+- 状态：`ACTIVE`
+- 固定提交：`61326bdac3bb10d535982f266fbe09c621cc9530`
+- 建立节点：N017（`nodes/N017-autonomy-e6-fix/`；承接 N016 核心修订，经 N017 复核 PASS）
+- 与 v1 差异：`CHARTER.md` 恢复“自主、持续”双维度目标（自主生成/选择后继 + 可核验出处）；`DEFINITION.md` 将 E6 拆为 E6a/E6b 并给出合成规则；`README.md`/`CURRENT.md` 入口与状态同步；其余规范文件与 v1 相同。
+- 说明：以下列出构成基线 v2 的规范与执行文件；每个引用的 SHA-256 对固定提交中的文件字节计算。`README.md`/`CURRENT.md` 为入口/派生视图，不列入规范基线；`BASELINE.md` 自身由节点与基线记录管理。
+
+### 基线 v2 文件清单
+
+- `61326bdac3bb10d535982f266fbe09c621cc9530:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1ac2110090555487a4306688e52074a0`
+- `61326bdac3bb10d535982f266fbe09c621cc9530:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b`
+- `61326bdac3bb10d535982f266fbe09c621cc9530:GOVERNANCE.md#sha256:f2f3fbfde3c1abe20fea61519c5c70ec7448145067fc3c4784d1d104950f342d`
+- `61326bdac3bb10d535982f266fbe09c621cc9530:STRUCTURE.md#sha256:bc2de1a20fc745e2ef202943dd7225c1ec2b8b7517c0f4e49c8f50023f6ff559`
+- `61326bdac3bb10d535982f266fbe09c621cc9530:AGENTS.md#sha256:b1ebe98c92ddf4cf96effc668e5c31842978955a663dd215599a91ac97f74ba2`
+- `61326bdac3bb10d535982f266fbe09c621cc9530:HANDOFF.md#sha256:d450a7d82e75a3e2d2578f236258b46683df91fc96abfdf9848062250cc241b1`
+- `61326bdac3bb10d535982f266fbe09c621cc9530:templates/NODE.md#sha256:f7abd69744b696d877629c4f6bdd86aa6acafeacda379b339634d17b052e02a4`
+
+## 历史基线：v1（已被 v2 取代，保留可查）
+
+- 状态：`SUPERSEDED`（原 v1 清单与哈希保留）
 - 固定提交：`9b106f949938ed8d486655993f1691b17f88d01c`
 - 建立节点：N014（`nodes/N014-baseline-v1/`）
 - 说明：以下列出构成基线 v1 的规范与执行文件；每个引用的 SHA-256 对固定提交中的文件字节计算。`README.md`/`CURRENT.md` 为入口/派生视图，不列入规范基线；`BASELINE.md` 自身由本节点与后续基线记录管理。
@@ -45,7 +63,7 @@
 
 | 时间 | 旧基线 | 新基线 | 变动对象/差异 | 事实与反事实依据 | 验证方法 | 独立复核/裁定 | 提交 |
 |---|---|---|---|---|---|---|---|
-| —（尚无升级） | v1 | — | — | — | — | — | — |
+| 2026-12-25 | v1（`9b106f9`） | v2（`61326bd`） | `CHARTER.md` 恢复自主+出处双维度；`DEFINITION.md` E6→E6a/E6b+合成；`README/CURRENT` 同步 | 事实：N004/N006 以 `REPORTED` 会话输入删除自主且只做内部复核；X2 表明全外部指定但出处完整在旧 E6 可得 `met`；当前委方明确认同自主理解；原初来源 `UNKNOWN/REPORTED`。反事实：仅出处无法区分外部全指定与系统自主选择；新规则 E6b `not_met`→E6 `not_met` | X1–X4 盲评（X1 met/met/met；X2 met/not_met/not_met；X3 met/partial/partial；X4 na/na/na）+ N016/N017 独立复核 | N016 `PARTIAL`（入口问题）→ N017 独立上下文 AI 复核 `PASS`（非外部人类审计） | `61326bdac3bb10d535982f266fbe09c621cc9530` |
 
 ## 与检查器的关系
 
