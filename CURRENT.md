@@ -42,7 +42,7 @@ git branch --show-current
 - `GAP-04` N013 检查器 fail-open 与 D6–D9 漏检；N015 已测边界，检查器通过不能替代独立复核。
 - `GAP-05` N001–N003 复核轮次 3/2/2 对预算 1/1/1，历史偏差未追认。
 - `GAP-06` L001–L007 线归属为对既有 N001–N018 节点记录的追溯派生，旧记录未含 line_id。
-- `GAP-07` 网络仍非完整历史：N032/N033/N036–N042 活动已迁入，但 N001–N003、N010–N018、N023–N025、N029、N034–N035 等缺完整活动节点；N043 自身未入图/网；N015/N040/N041 工具未入能力清单。
+- `GAP-07` 网络仍非完整历史：N001–N003/N010–N018/N023–N025/N029/N034–N035 已由 N047 迁入，N032/N033/N036–N042 已由 N043 迁入，N009 已由 N046 迁入；N043–N047 自身未入图/网；N015/N040/N041 工具未入能力清单；lifecycle 与部分分支归属仍缺。
 - 详见 [PROJECT_MAP.md](PROJECT_MAP.md) §4。
 
 ## 科研方法资产（当前输入）
@@ -55,7 +55,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N046 已裁定或按预算停止；N047 实施中；N046 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N045 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
+- **科学节点状态**：N001–N026、N029–N047 已裁定或按预算停止；当前无实施中节点；N047 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N046 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N045 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -110,4 +110,4 @@ git branch --show-current
 | N044 | `PARTIAL`（工程/治理：1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；历史网络的无前史上下文消费验证与剩余缺口审计（见 [REVIEW](nodes/N044-history-network-consumption-validation/REVIEW.md)、[RESULT](nodes/N044-history-network-consumption-validation/RESULT.md)） |
 | N045 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 阻塞修正核验与网络状态语义最小实施（见 [REVIEW](nodes/N045-status-semantics-implementation/REVIEW.md)、[RESULT](nodes/N045-status-semantics-implementation/RESULT.md)） |
 | N046 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N009 历史迁入与非法状态字段校验测试补强（见 [REVIEW](nodes/N046-n009-migration-and-invalid-status-tests/REVIEW.md)、[RESULT](nodes/N046-n009-migration-and-invalid-status-tests/RESULT.md)） |
-| N047 | `PENDING`；剩余历史活动迁入科研推演网络（见 [RESULT](nodes/N047-remaining-history-network-migration/RESULT.md)） |
+| N047 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；剩余历史活动迁入科研推演网络（见 [REVIEW](nodes/N047-remaining-history-network-migration/REVIEW.md)、[RESULT](nodes/N047-remaining-history-network-migration/RESULT.md)） |
