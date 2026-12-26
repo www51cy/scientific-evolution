@@ -19,13 +19,13 @@
 
 | 假设 | 预测 | 实测 | 裁定 |
 |---|---|---|---|
-| H1（R8） | D8 注入 `S0` 至少 1 处 R8 命中；干净 `S0–S3` 0 命中 | D8 案例 R8=0；干净 `S0–S3` R8=0 | **否证（refuted）**：N015 的 D8 变异替换 `BASELINE.md` 中首个完整 commit（第121行独立“固定提交”行），不在 `commit:path#sha256:` 引用内；预注册 R8 形状不匹配该注入，故漏检 |
+| H1（R8） | D8 注入 `S0` 至少 1 处 R8 命中；干净 `S0–S3` 0 命中 | D8 案例 R8=0；干净 `S0–S3` R8=0 | **否证（refuted）**：N015 的 D8 变异替换 S0 快照 `BASELINE.md` 中首个完整 commit（该快照第8行独立“固定提交”行；当前仓库 `BASELINE.md` 同内容在第121行），不在 `commit:path#sha256:` 引用内；预注册 R8 形状不匹配该注入，故漏检 |
 | H2（R9） | D9 注入 `S0` 报缺失；干净 `S0–S3` 通过 | D9 案例 R9=1（`README.md: missing upstream source section`）；干净 `S0–S3` R9=0 | **支持（limited：固定快照/规则）** |
 | H3（R6） | D6 注入 `S0` 报链断裂；干净 `S0–S3` 通过 | 干净 `S0` R6=1（`chain line not found`）；干净 `S1–S3` R6=0；D6 案例 R6=1（同为 `chain line not found`） | **否证/受限（refuted）**：`S0` 的 `AGENTS.md` 阅读顺序行为旧版（`... templates/NODE.md → CURRENT.md → HANDOFF.md → 当前节点记录`，不含 `PROJECT_MAP.md`/`science/README.md`/`BASELINE.md`），导致干净 `S0` 误报；D6 检出与干净 `S0` 误报不可区分 |
 | H4（基线复现/D7） | 快照 `S0` 自身检查器：CLEAN 0、D1–D5 检出、D6–D9 未检出；D7 未被扩展规则检出 | baseline 检出 `D1,D2,D3,D4,D5`；CLEAN/D6/D7/D8/D9 未检出；R9/R8 对 D7 为 0（R6 在 `S0` 恒报错，不构成对 D7 的特异检出） | **支持**（复现 N015；D7 仍未解决） |
 | H5（干净快照基线） | `S0–S3` 快照自身检查器均 exit 0 | S0/S1/S2/S3 均 rc=0 | **支持** |
 
-补充观察（非事后调参）：R8 在 4 个干净快照 0 命中，说明当前仓库历史中不存在“截断 commit + `:path#sha256:`”形状的既有证据引用；但 N015 的 D8 变异针对独立固定 commit 行，若改为检测独立短哈希会与历史文档中合法的缩写（如 BASELINE 表中的 `9b106f9`）冲突，未在本次预注册中检验，不宣称可行。
+补充观察（非事后调参）：R8 在 4 个干净快照（S0–S3）中 0 命中，说明这 4 个快照中不存在“截断 commit + `:path#sha256:`”形状的既有证据引用；但 N015 的 D8 变异针对独立固定 commit 行，若改为检测独立短哈希会与历史文档中合法的缩写（如 BASELINE 表中的 `9b106f9`）冲突，未在本次预注册中检验，不宣称可行。
 
 ## 4. 解释与下一轮判断
 
@@ -33,6 +33,13 @@
 - 结果回流（GAP-04 仍未关闭）：候选规则均未采纳、未改 `tools/check_docs.py`/BASELINE；若继续，须另立预注册：(i) 对 R9 做更大历史范围/负例评估后再决定是否提议纳入检查器；(ii) D8 需明确“独立固定 commit 行”与“哈希引用”两种形态及合法缩写边界；(iii) R6 需版本感知基线链规则；(iv) D7 语义措辞仍只能留待独立复核/语义判定。
 - 边界：内部固定快照与方法规则研究（给定条件下）；无外部领域数据；不构成真实领域科学发现、科学能力继承、无前史自主选择、I2 或 E6b 证据；阴性/否证结果完整保留。
 
-## 5. 局限
+## 5. 实现细节与指标说明（复核后补记，不改结果）
+
+- **R6 实现细化**：脚本在预注册“含 `README.md` 且含 `→`”基础上额外要求行内含 `BASELINE.md` 才作为候选链行；因此干净 S0 报错文本为 `chain line not found`（预注册文本若不做该过滤，S0 会报缺少 `PROJECT_MAP.md` 等 token），二者在 S0 均报错，H3 否证结论不变。
+- **R8 目录过滤**：脚本 `SKIP_DIRS` 仅含 `.git` 与 `scientific_evolution_pilot`（未列 `qlib`/`nautilus_trader`）；本次 worktree 中这两个目录为空，不影响 R8 计数（S0–S3 干净快照 R8 均为 0）。
+- **`results.json` 的 `extended_detected` 指标**：定义为 `baseline.detected OR 任一规则 count>0`，是“任一规则有信号”，**不是**“对应缺陷被特异检出”；S0 上 R6 对 CLEAN/D1–D9 恒报 1，因此该列表包含 CLEAN/D7 等，不代表这些缺陷被检出；逐缺陷判断以 `baseline` 与 `rules` 字段及预注册假设为准。下一版本建议改名为 `any_rule_signal`。
+- **运行前提**：脚本需仓库子模块 `scientific_evolution_pilot` 存在（脚本以符号链接指向 `REPO/scientific_evolution_pilot`）；未初始化该子模块时快照自身 `check_docs` 会因 `STRUCTURE.md` 子模块引用解析失败而全案例报错，属环境前提，不影响已记录结果（固定提交 `872ba893...`/复核在初始化子模块后逐字节复现 `results.json`）。
+
+## 6. 局限
 
 - 仅 4 个固定快照、10 例单一注入；规则为预注册原型；未评估运行时间/大规模误报/其他仓库；R6 在 S1–S3 干净通过但未在 S1–S3 注入 D6（未测其版本感知检出）；未检验 D6/D8 重新设计后的规则。
