@@ -6,18 +6,18 @@
 
 - 预注册：`679386c95c23bd7520ed62062e56730d029c2af3:nodes/N061-n060-network-flowback/PREREGISTRATION.md#sha256:3c5c4e84c4ff392db58b024069152a7779674a32f3db0621fe63534f979e0f48`。
 - 固定源提交：`f66c71f0e7ed90ec5d818c681f0bf2232f327d98`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实施摘要与固定引用（产品提交待固定）
 
-- 网络：`PRODUCT_COMMIT_PLACEHOLDER:science/network/network.json#sha256:a4f0d5193529dd5363207c64e57ef2c759b151461242d53e2f7f809da9c6ae38`
+- 网络：`dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f:science/network/network.json#sha256:a4f0d5193529dd5363207c64e57ef2c759b151461242d53e2f7f809da9c6ae38`
   - 节点 83→84：新增 `N060`（kind=experiment，status=completed，engineering `PARTIAL`，scientific `SUPPORTED_LIMITED`，scope「Q_GAP04 第二轮受控研究（给定条件下）：6 固定快照/11 注入/干净对照；R6_VERSION/R8_LINE/R8_REF/R9_CONTENT 干净 0 且对应注入检出；R9_HEAD 不能检出 D9_CONTENT；D7 未解决；候选规则未采纳、GAP-04 未关闭；复核 PARTIAL 修订/补充未再复核；非真实领域、不证明 E6b/I2/自主闭环」；source_refs 为 `f66c71f...` 的 PREREG/RESULT/REVIEW/EXPERIMENT/REVISION/baseline_supplement）。
   - 边 111→113：`Q_GAP04 --derives--> N060`（N060 执行 Q_GAP04/审计下一步 2；不表示问题已解决）、`N060 --informs--> Q_GAP04`（N060 限域结果部分回应 Q_GAP04；D7 未解决；GAP-04 未关闭）；无其他边；未增能力节点/探针（7/8）。
   - 分支/元数据：`B_MAIN.node_refs` 追加 N060；其余 7 分支不变；旧 83 节点/111 边/旧 status/能力/探针不变；`meta.version` 1.0→1.1；`meta.note` 记录 N061；`meta.known_gaps` 更新（N001–N056 历史 + N058/N060 研究节点覆盖；N057 未入网；N060 限域 SUPPORTED_LIMITED、D7 未解决、规则未采纳、GAP-04 未关闭、Q_GAP04 仍 open_partial；真实领域 GAP-01 未开始；不证明自主连续闭环）；`current_position.summary` 更新；`source_refs` 追加 N060 RESULT/REVIEW。
-- 地图：`PRODUCT_COMMIT_PLACEHOLDER:PROJECT_MAP.md#sha256:6e81540d74fc75833fe442e74715da14fd4723a6ea400d9eac9d73bfc7237954`（节点表 +N060；L001 状态/引用 +N060；关系表 +Q_GAP04→N060、+N060→Q_GAP04；覆盖说明 N001–N056 历史 + N058/N060 研究节点、N057 未入图；§3.2 网络行 84/113/8 与 C 线第二轮 N060 行；GAP-04/GAP-07 更新；旧记录未改）。
-- 测试：`PRODUCT_COMMIT_PLACEHOLDER:science/network/test_network.py#sha256:a59899077184047e111c665491d236faab267121fd40e536585583422e09e7b9` 新增 `test_n060_network_flowback`，同步旧计数/版本断言；共 19 tests。
-- 说明：`PRODUCT_COMMIT_PLACEHOLDER:science/network/README.md#sha256:a29ba555b2614303e1773cfdd44a61b9a5a1df969177353a481cdfb65086944a`、`PRODUCT_COMMIT_PLACEHOLDER:science/README.md#sha256:cc0216117a406f0063d7e5ca9f43c44ff3df6ada4c83437b2bda916e4f1582e9`。
+- 地图：`dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f:PROJECT_MAP.md#sha256:6e81540d74fc75833fe442e74715da14fd4723a6ea400d9eac9d73bfc7237954`（节点表 +N060；L001 状态/引用 +N060；关系表 +Q_GAP04→N060、+N060→Q_GAP04；覆盖说明 N001–N056 历史 + N058/N060 研究节点、N057 未入图；§3.2 网络行 84/113/8 与 C 线第二轮 N060 行；GAP-04/GAP-07 更新；旧记录未改）。
+- 测试：`dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f:science/network/test_network.py#sha256:a59899077184047e111c665491d236faab267121fd40e536585583422e09e7b9` 新增 `test_n060_network_flowback`，同步旧计数/版本断言；共 19 tests。
+- 说明：`dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f:science/network/README.md#sha256:a29ba555b2614303e1773cfdd44a61b9a5a1df969177353a481cdfb65086944a`、`dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f:science/README.md#sha256:cc0216117a406f0063d7e5ca9f43c44ff3df6ada4c83437b2bda916e4f1582e9`。
 
 ## 3. 验证
 
