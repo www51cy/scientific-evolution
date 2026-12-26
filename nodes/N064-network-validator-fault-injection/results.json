@@ -1,0 +1,350 @@
+{
+  "study": "N064 network validator fault injection (N015 method reuse)",
+  "source_commit": "504fefa42da4cf475f697a85061a17b52761998e",
+  "source_network_sha256": "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8",
+  "validator": "504fefa42da4cf475f697a85061a17b52761998e:science/network/query.py",
+  "cases": [
+    {
+      "id": "V1",
+      "description": "duplicate node id (N016 id -> N015)",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: duplicate node ids | ERROR: edge endpoint missing: {'from': 'C_N006', 'to': 'N016', 'type': 'informs', 'reason': 'N016 复核 N006 对“自主”的删除与原始文本/委方表态'} | ERROR: edge endpoint missing: {'from': 'N016', 'to': 'N017', 'type': 'derives', 'reason': 'N016 入口不一致 PARTIAL 引出 N017 修复'}",
+      "error_lines": [
+        "ERROR: duplicate node ids",
+        "ERROR: edge endpoint missing: {'from': 'C_N006', 'to': 'N016', 'type': 'informs', 'reason': 'N016 复核 N006 对“自主”的删除与原始文本/委方表态'}",
+        "ERROR: edge endpoint missing: {'from': 'N016', 'to': 'N017', 'type': 'derives', 'reason': 'N016 入口不一致 PARTIAL 引出 N017 修复'}",
+        "ERROR: branch B_PROV unknown node N016"
+      ]
+    },
+    {
+      "id": "V2",
+      "description": "delete ROOT node",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: missing ROOT | ERROR: root intent mismatch | ERROR: edge endpoint missing: {'from': 'ROOT', 'to': 'Q_DEF', 'type': 'expands', 'reason': '根目标要求先定义科学演化'}",
+      "error_lines": [
+        "ERROR: missing ROOT",
+        "ERROR: root intent mismatch",
+        "ERROR: edge endpoint missing: {'from': 'ROOT', 'to': 'Q_DEF', 'type': 'expands', 'reason': '根目标要求先定义科学演化'}",
+        "ERROR: edge endpoint missing: {'from': 'ROOT', 'to': 'Q_E6B', 'type': 'expands', 'reason': '根目标第二要求：自主生成/选择后继'}",
+        "ERROR: edge endpoint missing: {'from': 'ROOT', 'to': 'Q_DOMAIN', 'type': 'expands', 'reason': '根目标需要真实领域落地'}"
+      ]
+    },
+    {
+      "id": "V3",
+      "description": "edge endpoint set to missing node",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: edge endpoint missing: {'from': 'ROOT', 'to': 'NO_SUCH_NODE', 'type': 'expands', 'reason': '根目标要求先定义科学演化'} | ERROR: unreachable non-capability node Q_DEF",
+      "error_lines": [
+        "ERROR: edge endpoint missing: {'from': 'ROOT', 'to': 'NO_SUCH_NODE', 'type': 'expands', 'reason': '根目标要求先定义科学演化'}",
+        "ERROR: unreachable non-capability node Q_DEF"
+      ]
+    },
+    {
+      "id": "V4",
+      "description": "B_MAIN.node_refs add missing node",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: branch B_MAIN unknown node NO_SUCH_NODE",
+      "error_lines": [
+        "ERROR: branch B_MAIN unknown node NO_SUCH_NODE"
+      ]
+    },
+    {
+      "id": "V5",
+      "description": "add isolated non-capability node N999 with valid source_refs",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: unreachable non-capability node N999",
+      "error_lines": [
+        "ERROR: unreachable non-capability node N999"
+      ]
+    },
+    {
+      "id": "V6",
+      "description": "N015 first source_ref malformed 'badref'",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: bad source ref N015: badref",
+      "error_lines": [
+        "ERROR: bad source ref N015: badref"
+      ]
+    },
+    {
+      "id": "V7",
+      "description": "N015 first source_ref expected sha last char altered",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: N015: sha mismatch f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N015-first-empirical-cycle/PREREGISTRATION.md expected 5bd67da3474a844e720af884dc88341f8efbd035dc6c622968ac891f5fc9b420 got 5bd67da3474a844e720af884dc88341f8efbd035dc6c622968ac891f5fc9b42c",
+      "error_lines": [
+        "ERROR: N015: sha mismatch f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N015-first-empirical-cycle/PREREGISTRATION.md expected 5bd67da3474a844e720af884dc88341f8efbd035dc6c622968ac891f5fc9b420 got 5bd67da3474a844e720af884dc88341f8efbd035dc6c622968ac891f5fc9b42c"
+      ]
+    },
+    {
+      "id": "V8",
+      "description": "N015 engineering_status -> BOGUS",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: bad engineering_status N015: BOGUS",
+      "error_lines": [
+        "ERROR: bad engineering_status N015: BOGUS"
+      ]
+    },
+    {
+      "id": "V9",
+      "description": "N015 scientific_status -> BOGUS",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: bad scientific_status N015: BOGUS",
+      "error_lines": [
+        "ERROR: bad scientific_status N015: BOGUS"
+      ]
+    },
+    {
+      "id": "V10",
+      "description": "N015 scope -> 123 (non-string)",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: bad scope N015: 123",
+      "error_lines": [
+        "ERROR: bad scope N015: 123"
+      ]
+    },
+    {
+      "id": "V11",
+      "description": "meta.root_intent changed",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: root intent mismatch",
+      "error_lines": [
+        "ERROR: root intent mismatch"
+      ]
+    },
+    {
+      "id": "V12",
+      "description": "N015 source_refs emptied []",
+      "predicted_detected": true,
+      "observed_detected": true,
+      "matches_prediction": true,
+      "returncode": 1,
+      "detected": true,
+      "stdout": "",
+      "stderr_summary": "ERROR: missing source_refs N015",
+      "error_lines": [
+        "ERROR: missing source_refs N015"
+      ]
+    },
+    {
+      "id": "V13",
+      "description": "current_position.open_questions add Q_NOSUCH",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V14",
+      "description": "current_position.refuted_paths add R_NOSUCH",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V15",
+      "description": "first edge type -> bogus_type",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V16",
+      "description": "first edge reason deleted",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V17",
+      "description": "B_MAIN status -> bogus_status",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V18",
+      "description": "N015 kind -> wrongkind",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V19",
+      "description": "N015 title deleted",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V20",
+      "description": "append duplicate of first edge",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 116 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    },
+    {
+      "id": "V21",
+      "description": "meta.version -> 999",
+      "predicted_detected": false,
+      "observed_detected": false,
+      "matches_prediction": true,
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "stderr_summary": "",
+      "error_lines": []
+    }
+  ],
+  "summary": {
+    "clean": {
+      "returncode": 0,
+      "detected": false,
+      "stdout": "OK: network valid (85 nodes, 115 edges, 8 branches)"
+    },
+    "predicted_detected_ids": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12"
+    ],
+    "predicted_missed_ids": [
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21"
+    ],
+    "observed_detected_ids": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12"
+    ],
+    "observed_missed_ids": [
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21"
+    ],
+    "mismatches": []
+  }
+}
