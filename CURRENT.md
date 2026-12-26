@@ -19,7 +19,7 @@ git branch --show-current
 
 - **元目标/根科学问题**：见 `CHARTER.md`；根问题“科学演化系统如何实现自主、持续的科学演化？”
 - **运行模式**：科学演化系统自身的规则/判据/证据/基线演化就是当前科学演化内容；不是等待“空”子项目才成立。
-- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029–N051 见本文件节点状态；`PROJECT_MAP` 地图登记范围为 N001–N026、N029–N050（N051 当前节点尚未入图；N027/N028 为 handoff 任务编号，不是节点）。
+- **主动科学主线**：`L001`（科学演化系统自身机制/规则/证据/基线演化，`active`）；分支 `L002–L007` 由 `returned`/`stopped` 记录（见 [PROJECT_MAP.md](PROJECT_MAP.md)）；科学演化系统自身演化节点 N001–N026、N029–N056 见本文件节点状态；`PROJECT_MAP` 地图登记范围为 N001–N026、N029–N056（N057 迁移后 N051–N056 已入图/网；N027/N028 为 handoff 任务编号，不是节点）。
 - **领域/子项目应用线**：尚未开始（`GAP-01`）；首个真实领域问题出现时按 `GOVERNANCE.md` §6.3 从候选线/支线进入。
 
 ## 已确立科研事实与边界
@@ -31,7 +31,7 @@ git branch --show-current
 | 证据绑定 | 强制完整 40 位 commit + 路径 + 64 位小写 SHA-256；哈希仅证明内容/版本一致，不证明结论成立 | [GOVERNANCE.md](GOVERNANCE.md) §4.1.1、[N007/N008 RESULT](nodes/N008-hash-template-fix/RESULT.md) |
 | 拒绝性判断 | 不得以当前规则/复核通过/当前无证据作为不可变边界；拒绝须给出当前依据、否证/反例条件、复评触发 | [GOVERNANCE.md](GOVERNANCE.md) §6.4、[N009 RESULT](nodes/N009-revision-openness/RESULT.md) |
 | 首个经验周期 | 固定快照缺陷注入：检查器检出 D1–D5（断链/坏 SHA-256/缺 RESULT/状态不一致/过期占位词），未检出 D6–D9（阅读顺序/语义措辞/短哈希/上游来源段缺失）；`SUPPORTED` 仅限九类与固定快照 | [N015 EXPERIMENT](nodes/N015-first-empirical-cycle/EXPERIMENT.md)、[results.json](nodes/N015-first-empirical-cycle/results.json) |
-| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018，并补登记 N019–N026、N029–N050（N027/N028 为 handoff 任务非节点）；E/D/I/N 关系与 GAP-01–07；v6 归因与地图覆盖由 N036 合并修复，N043 补 N036–N042 与 N019 线表引用，N048 补 N043–N047，N051 补 N048–N050 节点行/关系 | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N031 RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)、[N036 RESULT](nodes/N036-consistency-merge/RESULT.md)、[N043 RESULT](nodes/N043-history-network-map-migration/RESULT.md) |
+| 关系图/主线机制 | L001 主线、L002–L007 分支覆盖 N001–N018，并补登记 N019–N026、N029–N050（N027/N028 为 handoff 任务非节点）；E/D/I/N 关系与 GAP-01–07；v6 归因与地图覆盖由 N036 合并修复，N043 补 N036–N042 与 N019 线表引用，N048 补 N043–N047，N051 补 N048–N050 节点行/关系，N057 补 N051–N056 节点行/关系与能力继承审计（工具调用记录，非科学能力） | [PROJECT_MAP.md](PROJECT_MAP.md)、[N022 RESULT](nodes/N022-state-cleanup/RESULT.md)、[N031 RESULT](nodes/N031-baseline-v6-map-fix/RESULT.md)、[N036 RESULT](nodes/N036-consistency-merge/RESULT.md)、[N043 RESULT](nodes/N043-history-network-map-migration/RESULT.md) |
 | 基线 | 基线 v1→v6 演化；N036 按升级规则建立 v7 并保留 v6；升级/回退须按 `BASELINE.md` | [BASELINE.md](BASELINE.md) |
 
 ## 当前未解问题 / GAP
@@ -42,7 +42,7 @@ git branch --show-current
 - `GAP-04` N013 检查器 fail-open 与 D6–D9 漏检；N015 已测边界，检查器通过不能替代独立复核。
 - `GAP-05` N001–N003 复核轮次 3/2/2 对预算 1/1/1，历史偏差未追认。
 - `GAP-06` L001–L007 线归属为对既有 N001–N018 节点记录的追溯派生，旧记录未含 line_id。
-- `GAP-07` 网络仍非完整历史：N001–N050 历史活动/过程已覆盖（N048–N050 由 N051 迁入；部分以结果/过程节点表示）；N051 自身尚未入图/网；N015/N040/N041 工具未入能力清单；lifecycle 与部分分支归属仍缺；E6b I1 试验仍限域 partial。
+- `GAP-07` 网络仍非完整历史：N001–N056 历史活动/过程已覆盖（N048–N050 由 N051、N051–N056 由 N057 迁入；部分以结果/过程节点表示）；N015/N040/N041 工具未入能力清单；lifecycle 与部分分支归属仍缺；能力继承仅工具调用审计，跨问题复用未证明；E6b I1 试验仍限域 partial，I2 未执行。2026-12-26 科研经理裁决 A/B/C 三线：A 线本节点补网络/能力继承；B 线 N056 修订未再复核、I2 未执行；C 线真实演化闭环未执行（见 [INPUT_RULING](nodes/N057-n051-n056-network-capability-migration/INPUT_RULING_20261226.md)）。
 - 详见 [PROJECT_MAP.md](PROJECT_MAP.md) §4。
 
 ## 科研方法资产（当前输入）
@@ -55,9 +55,9 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N056 已裁定或按预算停止；N056 工程/治理 `PARTIAL`（1/1 轮独立上下文 AI 复核 PARTIAL，7 项发现已在 `5d1951d7ce811b81ced5a9c858158e3a151422ac` 修订但未再复核，不签发 PASS；科学/经验 `N/A`；不启动 I2）；N055 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，3 项阻塞已在修订提交更正但未再复核，不得据此启动 I2；科学/经验 `N/A`）；N054 工程/治理 `PASS`（限定范围：设计文档层面；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；不改变 N053 `PARTIAL`/I2 未执行/E6b `partial`）；N053 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，1 项阻塞已在修订提交更正但未再复核；科学/经验 `N/A`）；N052 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；I2 handoff 任务待独立窗口执行；I1 降级结果已消费、I2 未通过）；N051 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N050 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS）；科学/经验 `SUPPORTED` 仅限 I1 预注册操作性判据；N049 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，原始输出已补存、判据已更正但未再复核）；科学/经验 `INCONCLUSIVE`（限 I1）；N048 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N047 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N046 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N045 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
+- **科学节点状态**：N001–N026、N029–N056 已裁定或按预算停止；N057 实施中（待独立复核，A 线 N051–N056 网络/地图迁移与能力继承审计）；N056 工程/治理 `PARTIAL`（1/1 轮独立上下文 AI 复核 PARTIAL，7 项发现已在 `5d1951d7ce811b81ced5a9c858158e3a151422ac` 修订但未再复核，不签发 PASS；科学/经验 `N/A`；不启动 I2）；N055 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，3 项阻塞已在修订提交更正但未再复核，不得据此启动 I2；科学/经验 `N/A`）；N054 工程/治理 `PASS`（限定范围：设计文档层面；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；不改变 N053 `PARTIAL`/I2 未执行/E6b `partial`）；N053 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，1 项阻塞已在修订提交更正但未再复核；科学/经验 `N/A`）；N052 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；I2 handoff 任务待独立窗口执行；I1 降级结果已消费、I2 未通过）；N051 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N050 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS）；科学/经验 `SUPPORTED` 仅限 I1 预注册操作性判据；N049 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，原始输出已补存、判据已更正但未再复核）；科学/经验 `INCONCLUSIVE`（限 I1）；N048 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N047 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N046 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N045 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
-- **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
+- **下一步科学工作**：在有明确角色指派后，按 2026-12-26 科研经理裁决三线推进：A 线（历史网络/能力继承）本节点 N057 继续补工具清单/lifecycle/分支归属；B 线须另立新工作包（新预注册+新复核预算）对 N056 修订版 `5d1951d7...` 复核通过后才可进入 I2 执行预注册，无隔离环境须标 I1/停止；C 线（真实演化闭环）须另立预注册，从固定历史缺口/反例/不确定结果选可检验问题并标明“给定条件下研究推进”，不得制造真实领域结论或冒称无前史自主性。先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
 - 多窗口接入先读 [HANDOFF.md](HANDOFF.md) 与 [science/README.md](science/README.md)；任何新开始须有可核验出处；任何拒绝/不吸收/不改变按 §6.4 给否证与复评条件。
 - 本仓库尚未被证明具备完整科学演化能力；机器能力/真实领域结论尚未建立。
@@ -120,3 +120,4 @@ git branch --show-current
 | N054 | `PASS`（工程/治理，限定范围：设计文档层面；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；不改变 N053 `PARTIAL`/I2 未执行/E6b `partial`）；N053 修订版 I2 设计的独立复核验证（见 [REVIEW](nodes/N054-n053-revised-design-verification/REVIEW.md)、[RESULT](nodes/N054-n053-revised-design-verification/RESULT.md)） |
 | N055 | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，3 项阻塞已在修订提交更正但未再复核，不得据此启动 I2；科学/经验 `N/A`）；真正 I2 验证的准备包实现（见 [REVIEW](nodes/N055-i2-preparation-package/REVIEW.md)、[RESULT](nodes/N055-i2-preparation-package/RESULT.md)） |
 | N056 | `PARTIAL`（工程/治理：1/1 轮独立上下文 AI 复核 PARTIAL，7 项发现已在 `5d1951d7ce811b81ced5a9c858158e3a151422ac` 修订但未再复核，不签发 PASS；科学/经验 `N/A`；不启动 I2）；N055 I2 准备包的后继修订与语义边界/源漂移修复（见 [REVIEW](nodes/N056-i2-package-revision/REVIEW.md)、[REVISION](nodes/N056-i2-package-revision/REVISION.md)、[RESULT](nodes/N056-i2-package-revision/RESULT.md)） |
+| N057 | `PENDING`（待独立复核）；科研经理 2026-12-26 三线裁决后 A 线：N051–N056 活动回流网络/地图与机器能力继承审计（见 [PREREGISTRATION](nodes/N057-n051-n056-network-capability-migration/PREREGISTRATION.md)、[RESULT](nodes/N057-n051-n056-network-capability-migration/RESULT.md)） |

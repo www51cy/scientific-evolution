@@ -70,8 +70,8 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn("N032 --derives--> N036", n.stdout)
         self.assertIn("N036 --derives--> N037", n.stdout)
         pos = run("position")
-        self.assertIn("N001–N050", pos.stdout)
-        self.assertIn("N051 自身", pos.stdout)
+        self.assertIn("N001–N056", pos.stdout)
+        self.assertIn("N015/N040/N041 工具未入能力清单", pos.stdout)
 
     def test_status_semantics_fields(self):
         p = run("node", "--id", "N041")
@@ -114,7 +114,7 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertEqual(node.returncode, 0, node.stderr)
         self.assertIn("N017 --returns_to--> C_DEF", node.stdout)
         pos = run("position")
-        self.assertIn("N048–N050", pos.stdout)
+        self.assertIn("N048–N056", pos.stdout)
 
     def test_recent_history_migration(self):
         p = run("path", "--to", "N043")
@@ -141,10 +141,36 @@ class ResearchNetworkTests(unittest.TestCase):
     def test_n052_data_quality(self):
         raw = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
         gaps = raw["meta"]["known_gaps"]
-        self.assertEqual(sum("N051 自身" in g for g in gaps), 1)
+        self.assertEqual(sum("N051 自身" in g for g in gaps), 0)
+        self.assertEqual(sum("lifecycle" in g for g in gaps), 2)
         refs = raw["current_position"]["source_refs"]
         self.assertTrue(any("nodes/N050-e6b-strict-open-generation-replication/RESULT.md" in r for r in refs))
         self.assertTrue(any("nodes/N051-recent-n048-n050-network-map-migration/RESULT.md" in r for r in refs))
+
+    def test_n051_n056_migration(self):
+        p = run("path", "--to", "N056")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("N050 --derives--> N051", p.stdout)
+        self.assertIn("N055 --derives--> N056", p.stdout)
+        for nid in ("N051", "N052", "N054"):
+            node = run("node", "--id", nid)
+            self.assertEqual(node.returncode, 0, node.stderr)
+            self.assertIn('"engineering_status": "PASS"', node.stdout)
+            self.assertIn('"scientific_status": "N/A"', node.stdout)
+        for nid in ("N053", "N055", "N056"):
+            node = run("node", "--id", nid)
+            self.assertEqual(node.returncode, 0, node.stderr)
+            self.assertIn('"engineering_status": "PARTIAL"', node.stdout)
+            self.assertIn('"scientific_status": "N/A"', node.stdout)
+            self.assertIn('"status": "completed"', node.stdout)
+        raw = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
+        self.assertEqual(raw["meta"]["version"], "0.9")
+        bmain = [b for b in raw["branches"] if b["id"] == "B_MAIN"][0]
+        for nid in ("N051", "N052", "N053", "N054", "N055", "N056"):
+            self.assertIn(nid, bmain["node_refs"])
+        refs = raw["current_position"]["source_refs"]
+        self.assertTrue(any("nodes/N056-i2-package-revision/RESULT.md" in r for r in refs))
+        self.assertTrue(any("nodes/N056-i2-package-revision/REVIEW.md" in r for r in refs))
 
     def test_invalid_status_fields_rejected(self):
         base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
