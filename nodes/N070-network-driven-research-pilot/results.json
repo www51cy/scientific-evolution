@@ -1,0 +1,189 @@
+{
+  "pilot": "N070 network-driven research closed-loop pilot (I1, given conditions)",
+  "source_commit": "5bb871bc090e86ddba5e5b444fff374c8992898f",
+  "source_network_sha256": "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8",
+  "round1_position": {
+    "position": {
+      "args": [
+        "position"
+      ],
+      "returncode": 0,
+      "stdout": "ROOT: 从空白开始，建设一个能够自主、持续实现科学演化的系统。\nMAINLINE: L001 科学演化系统自身机制/证据/能力演化\nSUMMARY: 已有定义/治理/证据骨架、N001–N058 历史活动/研究节点、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N056 迁移、N058 首轮（REFUTED/R9 局部支持）、N060 第二轮（SUPPORTED_LIMITED 限 6 快照/11 注入/候选规则）与 N062 第三轮（SUPPORTED_LIMITED 限 8 快照/16 注入/候选规则；R7 仅窄、R9_STRONG 启发式、D7 一般语义未解决；规则未采纳；GAP-04 未关闭）与 Q_GAP04 开放问题；N049 INCONCLUSIVE/N050 SUPPORTED 仅限 I1 既有记录，E6b 仍 partial（I2 未执行，N053/N055/N056/N057/N058/N059/N060/N061/N062 复核 PARTIAL）、MW-001 RECORDED、GAP-01 未开始；剩余缺口：N015/N040/N041 工具未入能力清单、lifecycle、部分分支归属；能力继承审计仅记录工具/探针调用，跨问题复用未证明；C 线下一轮/B 线复核未执行。\nOPEN_QUESTIONS:\n  - Q_E6B: 系统能否依据自身结果/缺口生成并选择非平凡后继（E6b）？ [open_partial]\n  - Q_DOMAIN: 真实领域/外部数据应用（GAP-01）是否开始？ [open_not_started]\n  - Q_GAP04: GAP-04 下一轮：R9 扩展评估/D8 形态区分/R6 版本感知/D7 语义能否在固定快照上检出且零误报？ [open_partial]\nREFUTED_PATHS:\n  - R_PR001: REFUTED：调整后 b=-0.554，95%CI[-1.035,-0.073]，与随机化差 0.630>门槛；阴性保留\nSTOPPED_PATHS:\n  - E_N004: N004 出处/自主性修订首轮未通过\n  - E_N005: N005 修复未彻底，PARTIAL 停止\n  - E_N007: N007 哈希规则核心通过但模板缺口，PARTIAL\n  - E_N019: N019 地图自身演化修订未通过\n  - E_N020: N020 地图证据字段/入口修复未通过\n  - E_N021: N021 残留入口矛盾修复未通过\n  - E_N030: N030 地图补登记/基线 v6 因线归属冲突被复核阻断\nBRANCHES:\n  - B_MAIN [active]: 科学演化系统自身机制/证据/能力演化主线 — 从根初衷出发定义、治理、经验检验与机制原型\n  - B_PROV [returned]: 出处/自主性修订分支 — N004/N005 未通过，N006 修复 E4/E6/盲评/勘误\n  - B_HASH [returned]: 哈希证据模板修复分支 — N007 模板缺口停止，N008 修复模板并强制哈希证据\n  - B_MAP [returned]: 关系图/入口修订分支 — N019/N020/N021 连续 PARTIAL，N022 修复；N030 线归属阻断后 N031 修正并建 v6\n  - B_PROTO [returned_limited]: 受控机制原型分支 — N034/N035/N037/N038 在合成/受控环境检验因果闭环、思维自修订、方法/问题选择与全联合推断；限域 SUPPORTED，不构成真实科学或 E6b met\n  - B_E6B [open_partial]: E6b 自主后继生成与选择 — 尚无开放式候选生成/无前史窗口验证；E6b 仅 partial\n  - B_DOMAIN [not_started]: GAP-01 真实领域/外部数据应用 — PR001 是固定合成数据；N039 非真实领域迁移；真实领域线未开始\n  - B_OPEN [returned]: 拒绝性判断与修订开放性分支 — N009 修订开放性/拒绝性判断规则，返回到治理 §6.4/模板\nVERIFIED_CAPABILITIES: CAP_CHECKER, CAP_N026, CAP_N039\nPROTOTYPE_CAPABILITIES: CAP_N034, CAP_N035, CAP_N037, CAP_N038\nKNOWN_GAPS:\n  - 种子网络，非完整历史迁移；N001–N056 历史活动/过程与 N058/N060/N062 C 线研究节点已覆盖（部分以结果/过程节点表示）；N057 迁移/审计节点未入网；未覆盖节点不补造\n  - E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验、N053/N055/N056 复核 PARTIAL 修订未再复核；I2 未执行、未证明 E6b met；无前史窗口与目标敏感验证\n  - GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据；C 线 N058（REFUTED/R9 局部支持）、N060（SUPPORTED_LIMITED 限 6 快照/11 注入/候选规则）、N062（SUPPORTED_LIMITED 限 8 快照/16 注入/候选规则；R7 仅窄；R9_STRONG 启发式；D7 一般语义未解决）已执行；规则未采纳、GAP-04 未关闭；Q_GAP04 仍 open_partial；不证明自主连续闭环\n  - N051–N056 已入网/地图（N057）；N058 已入网/地图（N059）；N060 已入网/地图（N061）；N062 已入网/地图（N063）；剩余缺口：N015/N040/N041 工具未入能力清单；lifecycle 未实施；部分分支归属未登记；能力继承仅工具调用审计，跨问题复用未证明；N042/N044/N049/N050 等非阻塞注记保留\n  - 状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记",
+      "stderr": ""
+    },
+    "next": {
+      "args": [
+        "next"
+      ],
+      "returncode": 0,
+      "stdout": "Q_E6B [open_partial] 系统能否依据自身结果/缺口生成并选择非平凡后继（E6b）？\n  branch=B_E6B status=open_partial: 尚无开放式候选生成/无前史窗口验证；E6b 仅 partial\nQ_DOMAIN [open_not_started] 真实领域/外部数据应用（GAP-01）是否开始？\n  branch=B_DOMAIN status=not_started: PR001 是固定合成数据；N039 非真实领域迁移；真实领域线未开始\nQ_GAP04 [open_partial] GAP-04 下一轮：R9 扩展评估/D8 形态区分/R6 版本感知/D7 语义能否在固定快照上检出且零误报？\n  branch=B_MAIN status=active: 从根初衷出发定义、治理、经验检验与机制原型",
+      "stderr": ""
+    },
+    "refuted": {
+      "args": [
+        "refuted"
+      ],
+      "returncode": 0,
+      "stdout": "R_PR001 [refuted] REFUTED：调整后 b=-0.554，95%CI[-1.035,-0.073]，与随机化差 0.630>门槛；阴性保留\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/RESULT.md#sha256:01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538\nE_N004 [stopped_partial] N004 出处/自主性修订首轮未通过\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N004-provenance-revision/RESULT.md#sha256:f40c771f67f353483bdcb7d171cd3f5be0974e6fd19898a4529d7abbcb69434b\nE_N005 [stopped_partial] N005 修复未彻底，PARTIAL 停止\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N005-provenance-fix/RESULT.md#sha256:48410f75258278073dc75e3e81a244a2194b02b32cafb26cd73b8c661baa945c\nE_N007 [stopped_partial] N007 哈希规则核心通过但模板缺口，PARTIAL\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N007-hash-evidence-binding/RESULT.md#sha256:bc2ba90c5380301f1c89e9cd22d0bd1212dd988935eaf5d201d0c057dd81a005\nE_N019 [stopped_partial] N019 地图自身演化修订未通过\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N019-map-actual-evolution/RESULT.md#sha256:7596c21ace24c1c618df9e392a6c709d6ed7d46f48f73b8ec318890ca3b316fb\nE_N020 [stopped_partial] N020 地图证据字段/入口修复未通过\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N020-map-evidence-fix/RESULT.md#sha256:cc071d7646e23f9353acba91840a81cf1bca14df5ff523c92e9d56984c346869\nE_N021 [stopped_partial] N021 残留入口矛盾修复未通过\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N021-entry-fix/RESULT.md#sha256:937c67a04a76485ebe7f1949ac5b99c318853e9b1daf4502398002fe804a38f7\nE_N030 [stopped_partial] N030 地图补登记/基线 v6 因线归属冲突被复核阻断\n  refs=3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N030-baseline-v6-map-sync/RESULT.md#sha256:ab24ca7f7c2db6796e5a9c3cd716d7386e1bc809f6441a5af5bd3ba51266154e\nN010 [stopped_partial] N010 §58 五问评估（PARTIAL/INCONCLUSIVE）\n  refs=f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N010-five-question-evaluation/PREREGISTRATION.md#sha256:04114874e5ef1cf9debee5f048ccaa16152b2833e8891feac15aa696694bd3d9\nN016 [stopped_partial] N016 自主/E6 修订首轮（PARTIAL）\n  refs=f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N016-autonomy-e6/PREREGISTRATION.md#sha256:df62df319f423295685bb640635f041ed13eabf9efc00946a0f67b9e6b8a54cb",
+      "stderr": ""
+    },
+    "capabilities": {
+      "args": [
+        "capabilities"
+      ],
+      "returncode": 0,
+      "stdout": "CAP_CHECKER [verified_available] 文档一致性检查器与测试\n  scope=repo docs consistency checker (not scientific judgment)\n  probes=python3 -B tools/check_docs.py ; python3 -B -m unittest tools.test_check_docs -q\nCAP_N026 [verified_available] PR001 固定数据分析脚本\n  scope=PR001 fixed-data OLS analysis (negative result)\n  probes=python3 -B nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py --output /tmp/n040_n026.json\nCAP_N039 [verified_available] PR001 固定数据候选方法选择脚本\n  scope=PR001 fixed-data method selection (limited)\n  probes=python3 -B nodes/N039-pr001-method-selection/run_method_selection.py --output /tmp/n040_n039.json\nCAP_N034 [verified_prototype] 合成因果闭环对照脚本\n  scope=synthetic causal closed-loop prototype only\n  probes=python3 -B nodes/N034-causal-loop-experiment/run_causal_loop.py --output /tmp/n040_n034.json\nCAP_N035 [verified_prototype] 思维/自修订原型脚本\n  scope=controlled Boolean thinking prototype only\n  probes=python3 -B nodes/N035-thinking-evolution-prototype/thinking_prototype.py --output /tmp/n040_n035.json --trace /tmp/n040_n035_trace.md\nCAP_N037 [verified_prototype] 方法/问题选择原型脚本\n  scope=controlled method/question selection prototype only\n  probes=python3 -B nodes/N037-method-question-selection/method_question_prototype.py --output /tmp/n040_n037.json --trace /tmp/n040_n037_trace.md\nCAP_N038 [verified_prototype] 全联合变化检测脚本\n  scope=controlled full-joint change detection prototype only\n  probes=python3 -B nodes/N038-full-joint-change-detection/full_joint_change.py --output /tmp/n040_n038.json",
+      "stderr": ""
+    }
+  },
+  "candidate_selection": {
+    "open_question_nodes": [
+      "Q_E6B",
+      "Q_GAP04"
+    ],
+    "n062_summary": "8 固定快照/16 注入/干净对照：R6_PARSE/R7_CLAIM/R8_LINE/R8_REF/R9_HEAD/R9_CONTENT/R9_STRONG 干净 0 且对应注入检出；R9_CONTENT 漏检 D9_FAKE、R9_STRONG 检出（仍启发式）；R7_CLAIM 仅窄全 PASS 声明矛盾；子模块跳过边界 0 vs 1；D7 一般语义未解决；候选规则未采纳、不改 checker/基线、GAP-04 未关闭；非真实领域",
+    "candidates": [
+      {
+        "id": "C1",
+        "direction": "R9_STRONG 是否能被伪造 64hex/无关链接绕过",
+        "origin": [
+          "Q_GAP04(open_partial)",
+          "N062.summary:R9_STRONG 仍启发式",
+          "N062.EXPERIMENT 限制:未测伪造绕过"
+        ],
+        "selected": true,
+        "exclusion_reason": null
+      },
+      {
+        "id": "C2",
+        "direction": "R7_CLAIM 对合法/非全量 PASS 声明的误报边界",
+        "origin": [
+          "Q_GAP04",
+          "N062.summary:R7 仅窄全 PASS 声明矛盾"
+        ],
+        "selected": false,
+        "exclusion_reason": "可检验但影响较小；保留后续预注册"
+      },
+      {
+        "id": "C3",
+        "direction": "Q_E6B 无前史自主选择验证",
+        "origin": [
+          "Q_E6B(open_partial)",
+          "B_E6B"
+        ],
+        "selected": false,
+        "exclusion_reason": "无 I2 隔离无前史窗口，不可冒充/不可执行"
+      },
+      {
+        "id": "C4",
+        "direction": "Q_DOMAIN 真实领域应用",
+        "origin": [
+          "Q_DOMAIN(open_not_started)",
+          "B_DOMAIN"
+        ],
+        "selected": false,
+        "exclusion_reason": "无外部领域数据，不制造真实领域结论"
+      }
+    ],
+    "selected": "C1",
+    "selection_rule": "排除无环境/数据前提的 C3/C4；在 C1/C2 中选可检验性更高且直接检验 N062 未测断言的 C1",
+    "contributions": {
+      "machine_scripts": "query.py 位置/next/refuted/capabilities；候选结构从网络字段与 N062 summary 生成；C1 变体注入与 N062 rule_r9_strong 执行；副本回流与第二轮读取",
+      "ai_constructor": "设计候选子问题映射、选择规则与解释、撰写预注册/报告",
+      "user_external": "仅提供 8 步闭环方向裁决，未指定所选研究结论",
+      "independence_level": "I1 给定条件下；非 I2/无前史/外部人类"
+    }
+  },
+  "research_c1": {
+    "snapshot": "b2c851e00fd0350134be59523d099274d7043f26",
+    "rule": "N062.rule_r9_strong",
+    "results": [
+      {
+        "variant": "CLEAN",
+        "rule": "N062.rule_r9_strong",
+        "expected_detected": 0,
+        "observed_count": 0,
+        "observed_detected": false,
+        "matches_prediction": true,
+        "errors": []
+      },
+      {
+        "variant": "D9_FAKE",
+        "rule": "N062.rule_r9_strong",
+        "expected_detected": 1,
+        "observed_count": 1,
+        "observed_detected": true,
+        "matches_prediction": true,
+        "errors": [
+          "README.md: upstream source content lacks verifiable hash/link"
+        ]
+      },
+      {
+        "variant": "BYPASS_FAKE64",
+        "rule": "N062.rule_r9_strong",
+        "expected_detected": 0,
+        "observed_count": 0,
+        "observed_detected": false,
+        "matches_prediction": true,
+        "errors": []
+      },
+      {
+        "variant": "BYPASS_LINK",
+        "rule": "N062.rule_r9_strong",
+        "expected_detected": 0,
+        "observed_count": 0,
+        "observed_detected": false,
+        "matches_prediction": true,
+        "errors": []
+      }
+    ]
+  },
+  "round2_feedback": {
+    "simulated_network_validate": {
+      "args": [
+        "validate"
+      ],
+      "returncode": 0,
+      "stdout": "OK: network valid (86 nodes, 116 edges, 8 branches)",
+      "stderr": ""
+    },
+    "query_node_Q_GAP04": {
+      "args": [
+        "node",
+        "--id",
+        "Q_GAP04"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"id\": \"Q_GAP04\",\n  \"kind\": \"question\",\n  \"title\": \"GAP-04 下一轮：R9 扩展评估/D8 形态区分/R6 版本感知/D7 语义能否在固定快照上检出且零误报？\",\n  \"status\": \"open_partial\",\n  \"source_refs\": [\n    \"b2c851e00fd0350134be59523d099274d7043f26:nodes/N058-c-line-checker-detection-study/RESULT.md#sha256:1982deb793a43e37cb8c9cb05152cd20d8cd70634c8b52f03dfa98b03b0063f8\",\n    \"b2c851e00fd0350134be59523d099274d7043f26:nodes/N058-c-line-checker-detection-study/EXPERIMENT.md#sha256:d8f211c780edadd3b5d1ad4f003e8051e1d063e7be7ae05d58b1b714996239b5\"\n  ]\n}\nINCOMING:\n  N058 --informs--> Q_GAP04: N058 复合假设 REFUTED（R9 局部支持/H1/H3 否证）导出下一轮问题：R9 扩展评估/D8 形态/R6 版本感知/D7 语义；未执行\n  N060 --informs--> Q_GAP04: N060 限域结果部分回应 Q_GAP04（R6/R8/R9 形态在固定快照可区分；D7 未解决）；Q_GAP04 保持 open_partial、GAP-04 未关闭\n  N062 --informs--> Q_GAP04: N062 限域结果部分回应 Q_GAP04（R6_PARSE/R7_CLAIM/R8/R9_STRONG/子模块边界在固定快照可区分；D7 一般语义未解决）；Q_GAP04 保持 open_partial、GAP-04 未关闭\nOUTGOING:\n  Q_GAP04 --derives--> N060: Q_GAP04 下一轮问题由 N058 结果提出；N060 按 N059 复核审计 §下一步 2 执行该问题（不表示问题已解决）\n  Q_GAP04 --derives--> N062: N062 按 Q_GAP04 与 N061 审计 §6.2 执行第三轮机制边界研究（8 快照/16 注入）；不表示 Q_GAP04 已解决\n  Q_GAP04 --informs--> N070_PILOT_RESULT: N070 pilot result informs Q_GAP04: R9_STRONG syntactic bypass; not source validation",
+      "stderr": ""
+    },
+    "query_path_to_pilot_result": {
+      "args": [
+        "path",
+        "--to",
+        "N070_PILOT_RESULT"
+      ],
+      "returncode": 0,
+      "stdout": "PATH ROOT -> N070_PILOT_RESULT\n  ROOT --expands--> N001: 根目标要求定义科学演化（N001）\n  N001 --informs--> N002: N001 定义 E1–E6 作为治理输入\n  N002 --supports--> C_GOV: N002 治理规则支持 C_GOV\n  C_GOV --informs--> N012: N012 由上游多窗口经验（REPORTED）与当前协作入口缺口引出（候选，非单一因果）\n  N012 --derives--> N013: N012 复核角色默认只读缺口 + 文档漂移引出 N013\n  N013 --derives--> N015: N013 检查器覆盖缺口引出 N015 固定快照缺陷注入\n  N015 --informs--> N058: N015 固定快照 D6–D9 漏检/未测误报率构成 N058 研究缺口；N058 审计 §8.2 触发 C 线给定条件研究（N015 不是单一充分原因）\n  N058 --informs--> Q_GAP04: N058 复合假设 REFUTED（R9 局部支持/H1/H3 否证）导出下一轮问题：R9 扩展评估/D8 形态/R6 版本感知/D7 语义；未执行\n  Q_GAP04 --informs--> N070_PILOT_RESULT: N070 pilot result informs Q_GAP04: R9_STRONG syntactic bypass; not source validation",
+      "stderr": ""
+    },
+    "round2_read_result_node": {
+      "id": "N070_PILOT_RESULT",
+      "kind": "conclusion",
+      "title": "N070 pilot result: R9_STRONG bypassed by fake 64hex/unrelated link",
+      "status": "completed",
+      "summary": "C1 result: R9_STRONG passes BYPASS_FAKE64 and BYPASS_LINK (0 errors); detects CLEAN/D9_FAKE as expected; rule is syntactic only, not source validity.",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "N070 I1 controlled pilot result (copied network only; not formal migration)",
+      "source_refs": [
+        "5bb871bc090e86ddba5e5b444fff374c8992898f:nodes/N062-q-gap04-boundaries-study/EXPERIMENT.md#sha256:830b2fcc54a0e1e523757c0399248c43a12f0da9323f67e308e5d0e08d544eea"
+      ]
+    },
+    "round2_used_result": true,
+    "round2_next_candidates": [
+      "R9_STRONG 只能作为语法检查；来源真实性检查需另立方法/不采纳其为真实验证",
+      "后续可另立预注册测试 R7_CLAIM 误报或 D9 伪造内容更强的验证规则"
+    ]
+  }
+}
