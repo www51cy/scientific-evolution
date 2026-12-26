@@ -40,10 +40,18 @@
 
 ## 6. 结果裁定
 
-- 工程/治理验收：`PENDING`（待 1 轮独立复核；不预判 PASS）。
+- 工程/治理验收：`PARTIAL`（1/1 轮独立复核 `PARTIAL`：固定历史/位置输出/四变体代码逻辑与记录/副本查询烟测保留；第二轮真实消费与候选运行时生成未证明，MAJOR-01 及 MINOR/NOTE 记录；不签发 PASS，不据此做正式网络回流）。
 - 科学/经验裁定：`N/A`（I1 方法学试点；不产生真实领域经验主张；不改变 E6b/I2/MW-001 等）。
-- 复核轮次与预算核对：0 / 1（待复核）。
+- 复核轮次与预算核对：1 / 1（已用尽；复核对象 `048ac73499f3b0e62dd158f02387e798f04f8388`，复核记录 `e2b0c5679d59a6debd16e133213de9a486a32c47:nodes/N070-network-driven-research-pilot/REVIEW.md#sha256:50ee1baeea98cb4b6e710dd8d4726c4f15749668fbeb701ad26413e4221ba214`）。
 - 内部一致与外部/经验有效性分开：机器脚本/固定快照/副本回流可复核为工程证据；不证明无前史自主/真实领域。
+
+## 6.1 复核发现与处置（构造窗口消费）
+
+- 复核记录（远端提交 `e2b0c5679d59a6debd16e133213de9a486a32c47`）：`nodes/N070-network-driven-research-pilot/REVIEW.md#sha256:50ee1baeea98cb4b6e710dd8d4726c4f15749668fbeb701ad26413e4221ba214`，裁定 `PARTIAL`。审计/下一步：`handoffs/20261226-n070-review-and-next-step.md`（`3ab093d2a5b9efe273027d1f3ceabce7912369aa441358d197a53e0bb703e4e6`）。
+- MAJOR-01：`round2_used_result=true` 是脚本检查刚写入摘要固定字符串 + 查询/路径返回码，后续候选固定文本；不证明第二轮研究主体真实消费结果并重新推演。
+- MINOR：C1–C4/选择/排除硬编码（应表述为 AI 构造者设计候选、脚本记录执行）；副本结果节点 source_refs 仅 N062 EXPERIMENT 未引 N070 自身证据；仅测一个伪造 64hex 与一个无关链接，不能写“任意”。
+- NOTE：运行时未 fail-closed 固定 query/N062 工具；复核环境无法克隆未独立重跑（运行结果仅静态核对/机器记录）。
+- 处置：不把 N070 当作已通过节点做正式网络/PROJECT_MAP 回流；按审计下一步另立 N071（新预注册、独立复核预算）验证第二轮结果真实消费与后继选择；保留 N070 正向有限证据与 PARTIAL 裁定。
 
 ## 7. 认识变化
 
