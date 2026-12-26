@@ -1,15 +1,15 @@
 {
   "meta": {
-    "version": "0.5",
+    "version": "0.6",
     "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage",
     "known_gaps": [
-      "种子网络，非完整历史迁移；N001–N003/N010–N018/N023–N025/N029/N034–N035 活动已由 N047 迁入；N043–N047 自身及部分分支归属仍未迁移，不补造",
+      "种子网络，非完整历史迁移；N001–N047 历史活动/过程已覆盖（部分以结果/过程节点表示）；N048 自身未入网/地图，不补造",
       "E6b 仅 partial；无开放候选生成/无前史窗口验证",
       "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
-      "N043–N047 自身未入网/地图；N042 审计非阻塞注记保留；N015/N040/N041 工具未入能力清单",
-      "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留"
+      "N048 自身未入网/地图；N042/N044 审计非阻塞注记保留；N015/N040/N041 工具未入能力清单",
+      "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
     ]
   },
   "nodes": [
@@ -939,6 +939,81 @@
         "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N035-thinking-evolution-prototype/RESULT.md#sha256:c2da3b4022a7a85ada29456ab32ad1c72ebeb8126f51b008162f6dfd53b019ac",
         "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N035-thinking-evolution-prototype/REVIEW.md#sha256:f700e0bb013a664acbc29f8e1ff050ba5e365c94fbcafc534866652d2f775826"
       ]
+    },
+    {
+      "id": "N043",
+      "kind": "conclusion",
+      "title": "N043 N036–N042 历史迁入地图与网络",
+      "status": "completed",
+      "summary": "N036–N042 活动节点迁入地图/网络、测试与入口同步；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N036–N042 历史迁入 PROJECT_MAP/科研推演网络（限定工程）",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N043-history-network-map-migration/PREREGISTRATION.md#sha256:86e6516857a486db2d7f2e30d8ddacf5de6e2953ba299d432e437388ff1a0c89",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N043-history-network-map-migration/RESULT.md#sha256:58a0d9d2e70620aaa5a7bf932a0d5187c35458517b2c03c31d08b04e9c5cc8cb",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N043-history-network-map-migration/REVIEW.md#sha256:1f75c6a6f78283a49efd103915dde436bc7f97ab287230b9219f5dedaf83f710"
+      ]
+    },
+    {
+      "id": "N044",
+      "kind": "conclusion",
+      "title": "N044 历史网络消费验证与缺口审计",
+      "status": "completed",
+      "summary": "I1 独立上下文消费验证/缺口审计/提案；工程 PARTIAL（复核 1/1 PARTIAL，修正未再复核），科学 N/A；非 I2",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "独立上下文消费验证与剩余缺口审计；复核 1/1 PARTIAL，3 阻塞修正未再复核；消费验证仅 I1",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N044-history-network-consumption-validation/PREREGISTRATION.md#sha256:f22e42e08fc5ea3b5b6c6de23947a5dda447e85ee4347e32b59212b58b927e3c",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N044-history-network-consumption-validation/RESULT.md#sha256:5c23621c9da4dac34083a57722ac2d50e051ba77d1e64febad79bb2f812c0d63",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N044-history-network-consumption-validation/REVIEW.md#sha256:916eb220f77fa7bc13fec3b50031abaec8201ff0568dfc0e81730e40570e977c"
+      ]
+    },
+    {
+      "id": "N045",
+      "kind": "conclusion",
+      "title": "N045 N044 核验与状态语义最小实施",
+      "status": "completed",
+      "summary": "核验 N044 3 项阻塞修正；30 节点新增状态字段/枚举校验/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N044 阻塞修正核验与状态语义最小实施（engineering/scientific/scope；lifecycle 未实施）",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N045-status-semantics-implementation/PREREGISTRATION.md#sha256:e9932b25e13eda342cb7dcbb009419d88329f0763995534d1ddd3f72b1426be5",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N045-status-semantics-implementation/RESULT.md#sha256:2af2fa4f684836af25a95d1a63e72ef1cfc1de75eeb45274d8111056d4cac074",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N045-status-semantics-implementation/REVIEW.md#sha256:684c10de7232880a7002412d4e64f763b4c256604da1fe82577c948d91f3316c"
+      ]
+    },
+    {
+      "id": "N046",
+      "kind": "conclusion",
+      "title": "N046 N009 迁移与非法状态测试",
+      "status": "completed",
+      "summary": "N009 节点/边/分支迁入；非法状态字段自动化测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N009 历史迁入与非法状态字段测试补强",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N046-n009-migration-and-invalid-status-tests/PREREGISTRATION.md#sha256:d3da01b4eec998aed4925a48676d868dd66b2fe8c0fe173c745ba7c30bdbc0d9",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N046-n009-migration-and-invalid-status-tests/RESULT.md#sha256:cf2aebd51a20b8a5f6e5969211155df8f06bb127cf9bedeaa132c0274cf70f1d",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N046-n009-migration-and-invalid-status-tests/REVIEW.md#sha256:e38781d1e14669b04d720578999cc68e2393735ea0c2bbcdddac6b244ab8bae9"
+      ]
+    },
+    {
+      "id": "N047",
+      "kind": "conclusion",
+      "title": "N047 剩余历史活动迁入网络",
+      "status": "completed",
+      "summary": "18 历史活动节点/28 最小边/分支引用/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "剩余 18 个历史活动迁入网络（最小连接边/状态字段）",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/PREREGISTRATION.md#sha256:7ccd5ad147b8e190d5a136fdfd566a552f6d36515a6647acfc84942ac4303301",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/RESULT.md#sha256:b8d506cb8a9c8747fdbbb205f399e32635b9cd005efed1dc0bda80505534a52a",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/REVIEW.md#sha256:d74fd3483f9e1593954d25abb899bb9fb76d9b77725396b1c96998291b44edcb"
+      ]
     }
   ],
   "edges": [
@@ -1499,6 +1574,36 @@
       "to": "R_N035",
       "type": "supports",
       "reason": "N035 活动结果对应 R_N035（SUPPORTED 限受控）"
+    },
+    {
+      "from": "N042",
+      "to": "N043",
+      "type": "derives",
+      "reason": "N043 执行 N042 RESULT/CURRENT_POSITION 候选 A：历史迁入地图/网络"
+    },
+    {
+      "from": "N043",
+      "to": "N044",
+      "type": "derives",
+      "reason": "N044 由 N043 审计与 N044 handoff 引出消费验证/缺口审计"
+    },
+    {
+      "from": "N044",
+      "to": "N045",
+      "type": "derives",
+      "reason": "N045 执行 N044 RESULT/REVIEW：核验 3 项阻塞修正并实施状态语义"
+    },
+    {
+      "from": "N045",
+      "to": "N046",
+      "type": "derives",
+      "reason": "N046 执行 N045 RESULT/REVIEW 下一步：N009 缺口与非法状态测试"
+    },
+    {
+      "from": "N046",
+      "to": "N047",
+      "type": "derives",
+      "reason": "N047 执行 N046 RESULT/REVIEW 下一步：剩余历史活动迁移"
     }
   ],
   "branches": [
@@ -1537,7 +1642,12 @@
         "N025",
         "N029",
         "N034",
-        "N035"
+        "N035",
+        "N043",
+        "N044",
+        "N045",
+        "N046",
+        "N047"
       ]
     },
     {
@@ -1642,7 +1752,7 @@
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N001–N035 历史活动（含 N009/N047 迁移）与 N036–N042 历史迁移活动；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N043–N047 自身、工具清单与 lifecycle/部分分支归属。",
+    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N001–N047 历史活动（含 N009/N043–N047 迁移）与状态语义/测试补强；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N048 自身、工具清单、lifecycle 与部分分支归属。",
     "open_questions": [
       "Q_E6B",
       "Q_DOMAIN"

@@ -70,8 +70,8 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn("N032 --derives--> N036", n.stdout)
         self.assertIn("N036 --derives--> N037", n.stdout)
         pos = run("position")
-        self.assertIn("N036–N042", pos.stdout)
-        self.assertIn("N043–N047 自身", pos.stdout)
+        self.assertIn("N001–N047", pos.stdout)
+        self.assertIn("N048 自身", pos.stdout)
 
     def test_status_semantics_fields(self):
         p = run("node", "--id", "N041")
@@ -115,6 +115,17 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn("N017 --returns_to--> C_DEF", node.stdout)
         pos = run("position")
         self.assertIn("N043–N047", pos.stdout)
+
+    def test_recent_history_migration(self):
+        p = run("path", "--to", "N043")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("N042 --derives--> N043", p.stdout)
+        p = run("path", "--to", "N047")
+        self.assertIn("N046 --derives--> N047", p.stdout)
+        node = run("node", "--id", "N044")
+        self.assertEqual(node.returncode, 0, node.stderr)
+        self.assertIn('"engineering_status": "PARTIAL"', node.stdout)
+        self.assertIn('"scientific_status": "N/A"', node.stdout)
 
     def test_invalid_status_fields_rejected(self):
         base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
