@@ -79,3 +79,18 @@ N043 REVIEW 记录 1 轮 I1 独立上下文 AI 只读复核，工程/治理限�
 项目已从 39 节点种子网络推进到 48 节点/63 边的部分历史网络，且 N036–N042 活动已经进入地图与机器可查询网络。但网络仍非完整历史，因果关系和机器能力继承未全部恢复；尚未证明无前史 AI 能准确消费网络、恢复科学位置并基于证据产生后继；E6b 仍 partial，真实领域科学线未开始。
 
 因此当前处于“部分历史已结构化、待验证 AI 是否能真实消费并据此推演”的阶段，距完整目标仍有关键验证缺口。
+---
+
+## 附：构造窗口消费记录（N044 结果返回后追加）
+
+> 说明：本条由同一会话的科研经理/构造视角在独立上下文 I1 复核（以及独立上下文 I1 消费验证）后追加；不是第二个独立窗口或 I2 无前史验收。
+
+- 后继结果提交 SHA：`89dbbc7c7dbc65848836e44c2570af36bd7dd25e`（N044 closure；预注册 `c2d19ae6bed26f176697208a64149dafbdf1163c`；草案 `1ed43a62b0e2fed4d2d4ef0d9f1ff99ecde49fd9`；待复核结果 `3747c695f9988dc80ab7b7ee95f605379c01d13d`；修正 `72ee348fd6e5767f9427612b87c74b855882ba72`）。
+- 实际读取/复算范围：读取 N044 预注册、RESULT、GAP_AUDIT、STATUS_SEMANTICS_PROPOSAL、DATA_QUALITY_PROPOSAL、CONSUMPTION_TEST、REVIEW；复跑 check_docs、5 项工具单测、网络 validate/verify-capabilities/9 项测试；复核 I1 独立上下文消费输出的 6 项恢复内容与 N042/N043 历史对照，并核对 N043/N044 REVIEW 的阻塞项与修正。
+- 验收裁定：N044 工程/治理 **`PARTIAL`**（复核 1/1 轮 PARTIAL；3 项阻塞：GAP_AUDIT 引用不存在 `C_CHECK`、遗漏 N009、状态提案示例 `N026` 应为 `R_PR001`；修正提交 `72ee348...` 已更正但按 1/1 预算未再复核，故不签发 PASS）；科学/经验 `N/A`。消费验证结论 `SUPPORTED` 仅限 I1 独立上下文（非 I2/外部人类），不构成 E6b/科学能力提升。
+- 证据：
+  - `89dbbc7c7dbc65848836e44c2570af36bd7dd25e:nodes/N044-history-network-consumption-validation/RESULT.md#sha256:5c23621c9da4dac34083a57722ac2d50e051ba77d1e64febad79bb2f812c0d63`
+  - `89dbbc7c7dbc65848836e44c2570af36bd7dd25e:nodes/N044-history-network-consumption-validation/REVIEW.md#sha256:916eb220f77fa7bc13fec3b50031abaec8201ff0568dfc0e81730e40570e977c`
+  - 修正版草案引用见 N044 RESULT §2（固定于 `72ee348fd6e5767f9427612b87c74b855882ba72`）。
+- 未解决分歧/缺口：N044 仍 `PARTIAL`，3 项阻塞需后续新节点或第二轮复核（须显式偏差裁定）关闭；消费窗口下一初衷（E6b 开放候选生成/穷尽消融检验）与 N042 候选 A（先迁剩余历史）分歧保留待裁决；网络仍非完整历史（N009 等缺口）；状态语义/数据质量提案未实施；I1 非 I2；E6b 仍 partial、GAP-01 未开始、MW-001 RECORDED。
+- 下一步：建议下一步优先处理 N044 阻塞修正的复核关闭（或新节点修正+复核），并裁决“先实施状态语义/剩余历史迁移”还是“先预注册 I2/开放 E6b 检验”；不得把本次 I1 消费成功写成 I2/无前史验证通过。
