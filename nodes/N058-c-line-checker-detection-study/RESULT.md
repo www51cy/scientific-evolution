@@ -6,14 +6,14 @@
 
 - 预注册提交：`5e6a6597e4a4134ec33f63342706efde4bb24e2f`；预注册：`5e6a6597e4a4134ec33f63342706efde4bb24e2f:nodes/N058-c-line-checker-detection-study/PREREGISTRATION.md#sha256:9e5ddd459be59feaf173eb9b0cab8ec13083f90839bd70498be8eddc369be9f1`。
 - 固定源提交：`27f868b4b37f048898093d37e8e0c27e9cf4b5f3`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`872ba893900ef3d7c108f37b22601e03eb1dbf7c`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实验与结果（产品提交待固定）
 
-- 实验脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N058-c-line-checker-detection-study/run_detection_study.py#sha256:a8a2da629cda7750eeea3b75a0791643a45bf37b6f4c6e4ae166a2ea89769df2`
-- 机器结果：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N058-c-line-checker-detection-study/results.json#sha256:ed9337bf80eac668b38ba7d108d77a412ed221f89c45bd0c84424cb37a390483`
-- 研究报告：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N058-c-line-checker-detection-study/EXPERIMENT.md#sha256:22921068b8c48405ddce4da4ca976b6411a708e226e4c58a7dfc29b132ccb63e`
+- 实验脚本：`872ba893900ef3d7c108f37b22601e03eb1dbf7c:nodes/N058-c-line-checker-detection-study/run_detection_study.py#sha256:a8a2da629cda7750eeea3b75a0791643a45bf37b6f4c6e4ae166a2ea89769df2`
+- 机器结果：`872ba893900ef3d7c108f37b22601e03eb1dbf7c:nodes/N058-c-line-checker-detection-study/results.json#sha256:ed9337bf80eac668b38ba7d108d77a412ed221f89c45bd0c84424cb37a390483`
+- 研究报告：`872ba893900ef3d7c108f37b22601e03eb1dbf7c:nodes/N058-c-line-checker-detection-study/EXPERIMENT.md#sha256:22921068b8c48405ddce4da4ca976b6411a708e226e4c58a7dfc29b132ccb63e`
 - 固定快照：S0 `9fa5214f9853cc477bcca5b4b726339bc42b168e`、S1 `6cc060cd0ec0fb8da8c6558c6b772610971d3273`、S2 `76096c1b08003c6023470e047267de593b94e7ef`、S3 `27f868b4b37f048898093d37e8e0c27e9cf4b5f3`。
 - 结果摘要：
   - H1（R8 截断哈希引用）：**否证**。D8 注入 `S0` 后 R8=0；干净 S0–S3 R8=0。原因：N015 的 D8 变异替换 `BASELINE.md` 第121行独立“固定提交”行（首个完整 commit 出现处），不在 `commit:path#sha256:` 引用形状内，预注册规则不匹配。
@@ -32,7 +32,7 @@
 
 - `CURRENT.md` GAP-04 与“已确立科研事实”表新增 N058 行；`PROJECT_MAP.md` GAP-04 更新为 N058 结果与下一轮条件；`GAP-04` 保持未关闭；候选规则未采纳、未改 `tools/check_docs.py`/BASELINE。
 - 下一轮判断：若继续，须新预注册：(i) R9 更大历史范围/负例评估后再决定是否提议纳入检查器；(ii) D8 明确独立固定 commit 行 vs 哈希引用两种形态及合法缩写边界；(iii) R6 版本感知链规则；(iv) D7 语义措辞仍需独立复核/语义判定。
-- 附带完成审计 §8.4：N057 预注册 `INPUT_RULING` 引用补全为 `c693c43d8f4bb02e65cd2b6eab8667a690c4f98e:nodes/N057-n051-n056-network-capability-migration/INPUT_RULING_20261226.md#sha256:35e3b65acc059f68ec50cb918620b76de833fe6bb9f4bc368094587d18b16999`（`PRODUCT_COMMIT_PLACEHOLDER:nodes/N057-n051-n056-network-capability-migration/PREREGISTRATION.md#sha256:d740a93e3ea3a3d7776f5d3a911898c19b75487f831ea9c79a9eaf6cb4d6b52f`）；补正记录：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N057-n051-n056-network-capability-migration/REVISION_EVIDENCE_REF.md#sha256:82603942816007e1b434c9b8a602e4d12b8285e8ea2a0339e815c7718bcdd6bc`；旧版保留于 git 历史；N057 仍 `PARTIAL`。
+- 附带完成审计 §8.4：N057 预注册 `INPUT_RULING` 引用补全为 `c693c43d8f4bb02e65cd2b6eab8667a690c4f98e:nodes/N057-n051-n056-network-capability-migration/INPUT_RULING_20261226.md#sha256:35e3b65acc059f68ec50cb918620b76de833fe6bb9f4bc368094587d18b16999`（`872ba893900ef3d7c108f37b22601e03eb1dbf7c:nodes/N057-n051-n056-network-capability-migration/PREREGISTRATION.md#sha256:d740a93e3ea3a3d7776f5d3a911898c19b75487f831ea9c79a9eaf6cb4d6b52f`）；补正记录：`872ba893900ef3d7c108f37b22601e03eb1dbf7c:nodes/N057-n051-n056-network-capability-migration/REVISION_EVIDENCE_REF.md#sha256:82603942816007e1b434c9b8a602e4d12b8285e8ea2a0339e815c7718bcdd6bc`；旧版保留于 git 历史；N057 仍 `PARTIAL`。
 
 ## 5. 边界与未证明事项
 
