@@ -6,14 +6,14 @@
 
 - 预注册提交：`a3052996c8e85f70c6cd29330b460822e4eeaae4`；预注册：`a3052996c8e85f70c6cd29330b460822e4eeaae4:nodes/N062-q-gap04-boundaries-study/PREREGISTRATION.md#sha256:de2db7012416907d9250b0d7b2335a15068e1f7c828c5510423cb9f6a3a188ad`。
 - 固定源提交：`069fa74cca185dd056b6262cbdf67b7a3b0590a8`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`c6992e77cb7046733da25e12f6ed46756e1fd8f8`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实验与结果（产品提交待固定）
 
-- 实验脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N062-q-gap04-boundaries-study/run_boundaries_study.py#sha256:60700e2bb564c02ea91ce9c80704243b03a42aab01a8480f9fc315f08078ef25`
-- 机器结果：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N062-q-gap04-boundaries-study/results.json#sha256:600acea6d6b308a94b291840cabee6e0199847793c5553253e73fd1ce18f4a08`
-- 研究报告：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N062-q-gap04-boundaries-study/EXPERIMENT.md#sha256:15c55bf766f1397c3340da80ebf670193c1bf24ba1ba1a26c3f50edf09a5a41a`
+- 实验脚本：`c6992e77cb7046733da25e12f6ed46756e1fd8f8:nodes/N062-q-gap04-boundaries-study/run_boundaries_study.py#sha256:60700e2bb564c02ea91ce9c80704243b03a42aab01a8480f9fc315f08078ef25`
+- 机器结果：`c6992e77cb7046733da25e12f6ed46756e1fd8f8:nodes/N062-q-gap04-boundaries-study/results.json#sha256:600acea6d6b308a94b291840cabee6e0199847793c5553253e73fd1ce18f4a08`
+- 研究报告：`c6992e77cb7046733da25e12f6ed46756e1fd8f8:nodes/N062-q-gap04-boundaries-study/EXPERIMENT.md#sha256:15c55bf766f1397c3340da80ebf670193c1bf24ba1ba1a26c3f50edf09a5a41a`
 - 固定快照（8 个）：S0 `9fa5214f9853cc477bcca5b4b726339bc42b168e`、S1 `6cc060cd0ec0fb8da8c6558c6b772610971d3273`、S2 `76096c1b08003c6023470e047267de593b94e7ef`、S3 `27f868b4b37f048898093d37e8e0c27e9cf4b5f3`、S4 `b2c851e00fd0350134be59523d099274d7043f26`、S5 `4c45b3488823b377af15c5dd7883af854f50666d`、S6 `7197361310c0c6e6574cab089c80633affedef70`、S7 `ea083ac3bdabeb42fb645bb9f39dea1add2a202f`。
 - 结果摘要：
   - 干净对照：S0–S7 快照自身 `tools/check_docs.py` 均 exit 0（H6 支持）；7 条候选规则（R6_PARSE/R7_CLAIM/R8_LINE/R8_REF/R9_HEAD/R9_CONTENT/R9_STRONG）在 8 快照均 0 报错。
