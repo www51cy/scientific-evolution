@@ -6,14 +6,14 @@
 
 - 预注册提交：`6efe6d75fc7daa6ac8fdefa4fd3e767182987be1`；预注册：`6efe6d75fc7daa6ac8fdefa4fd3e767182987be1:nodes/N060-q-gap04-checker-rules-study/PREREGISTRATION.md#sha256:9241f7a15a65d110701445ab7b3acc2e9d0d8aa7d20a3e61ea1b2561900fcaf7`。
 - 固定源提交：`4c45b3488823b377af15c5dd7883af854f50666d`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`0566060aad81d367646da2d64920f32169ac5644`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实验与结果（产品提交待固定）
 
-- 实验脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N060-q-gap04-checker-rules-study/run_q_gap04_study.py#sha256:e6b8f46de7cfd8fb7a5e0d1ee96f98609da1bb10f930f6ac71e89ed9479473a6`
-- 机器结果：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N060-q-gap04-checker-rules-study/results.json#sha256:0dc6dd6cd6d4315041652e8d45a858aa25162d55cadc05e303a5e7adecacb366`
-- 研究报告：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N060-q-gap04-checker-rules-study/EXPERIMENT.md#sha256:86bd35c2a0affaf7f09895ffb09577f8ad900639e334935541a5d8e916856cf0`
+- 实验脚本：`0566060aad81d367646da2d64920f32169ac5644:nodes/N060-q-gap04-checker-rules-study/run_q_gap04_study.py#sha256:e6b8f46de7cfd8fb7a5e0d1ee96f98609da1bb10f930f6ac71e89ed9479473a6`
+- 机器结果：`0566060aad81d367646da2d64920f32169ac5644:nodes/N060-q-gap04-checker-rules-study/results.json#sha256:0dc6dd6cd6d4315041652e8d45a858aa25162d55cadc05e303a5e7adecacb366`
+- 研究报告：`0566060aad81d367646da2d64920f32169ac5644:nodes/N060-q-gap04-checker-rules-study/EXPERIMENT.md#sha256:86bd35c2a0affaf7f09895ffb09577f8ad900639e334935541a5d8e916856cf0`
 - 固定快照：S0 `9fa5214f9853cc477bcca5b4b726339bc42b168e`、S1 `6cc060cd0ec0fb8da8c6558c6b772610971d3273`、S2 `76096c1b08003c6023470e047267de593b94e7ef`、S3 `27f868b4b37f048898093d37e8e0c27e9cf4b5f3`、S4 `b2c851e00fd0350134be59523d099274d7043f26`、S5 `4c45b3488823b377af15c5dd7883af854f50666d`。
 - 结果摘要：
   - 干净对照：S0–S5 快照自身 `tools/check_docs.py` 均 exit 0（H6 支持）；5 条候选规则（R6_VERSION/R8_LINE/R8_REF/R9_HEAD/R9_CONTENT）在 6 快照均 0 报错。
