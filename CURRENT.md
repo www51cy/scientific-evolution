@@ -55,7 +55,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N043 已裁定或按预算停止；当前无实施中节点；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
+- **科学节点状态**：N001–N026、N029–N043 已裁定或按预算停止；N044 实施中；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -107,3 +107,4 @@ git branch --show-current
 | N041 | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核；科学/经验 `INCONCLUSIVE`）；网络修正、AI 实际使用与上下文反事实测试（见 [REVIEW](nodes/N041-network-use-counterfactual/REVIEW.md)、[RESULT](nodes/N041-network-use-counterfactual/RESULT.md)） |
 | N042 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N001–N041 科研历史重建第一轮证据审计（见 [REVIEW](nodes/N042-history-reconstruction-audit/REVIEW.md)、[RESULT](nodes/N042-history-reconstruction-audit/RESULT.md)） |
 | N043 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N036–N042 科研历史迁入地图与科研推演网络（见 [REVIEW](nodes/N043-history-network-map-migration/REVIEW.md)、[RESULT](nodes/N043-history-network-map-migration/RESULT.md)） |
+| N044 | `PENDING`；历史网络的无前史上下文消费验证与剩余缺口审计（见 [RESULT](nodes/N044-history-network-consumption-validation/RESULT.md)） |
