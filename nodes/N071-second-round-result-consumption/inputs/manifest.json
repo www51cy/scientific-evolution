@@ -1,0 +1,19 @@
+{
+  "source_commit": "259df093dc9c8e47ad3b76259fbae491066d1d6c",
+  "inputs": {
+    "with": {
+      "path": "nodes/N071-second-round-result-consumption/inputs/arm_with_result.json",
+      "sha256": "5ca30317750655399be2598091efdc62aef169e2df53a0fbcfe817ef046a414a",
+      "validate_rc": 0,
+      "validate_out": "OK: network valid (86 nodes, 116 edges, 8 branches)",
+      "err": ""
+    },
+    "without": {
+      "path": "nodes/N071-second-round-result-consumption/inputs/arm_without_result.json",
+      "sha256": "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8",
+      "validate_rc": 0,
+      "validate_out": "OK: network valid (85 nodes, 115 edges, 8 branches)",
+      "err": ""
+    }
+  }
+}
