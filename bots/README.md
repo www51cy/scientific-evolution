@@ -8,6 +8,7 @@
   - 科研经理：`bots/research-manager.md`
   - 独立复核者：`bots/reviewer.md`
   - 构造窗口：`bots/constructor.md`
+  - 长期独立科学顾问组合（复合工作模式）：`bots/scientific-advisory-panel.md`
 - 角色由委方/科研经理指派；未获指派前默认只读恢复并确认，不得写入。
 - **冲突规则**：角色卡仅描述角色职责；任何项目规范、阈值、门禁、裁定/预算规则与角色卡不一致时，一律以 `CHARTER/DEFINITION/GOVERNANCE/STRUCTURE/AGENTS/HANDOFF` 及固定节点记录为准。
 - 若需要新增/修改项目规则，应按 `GOVERNANCE.md` 走规范修订，不写进角色卡；角色卡自身为暂定可修订操作工件。
