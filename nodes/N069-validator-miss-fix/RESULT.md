@@ -26,11 +26,11 @@
 
 ## 5. 实施（实际修改）
 
-- `science/network/query.py`：`PRODUCT_COMMIT_PLACEHOLDER:science/network/query.py#sha256:dc4dc11f96205c8f2d841a7783e2f62e18e731d30e5a0ae67309d73a77b842ae`
-- `science/network/test_network.py`：`PRODUCT_COMMIT_PLACEHOLDER:science/network/test_network.py#sha256:5ea527e63cdc1482515b0d7e50b41a6bb0fd7627f28ad2e1c3eca024a2b8f679`
-- `science/network/README.md`：`PRODUCT_COMMIT_PLACEHOLDER:science/network/README.md#sha256:b09f5be016538aa42722229148e3348d5def4830e389c952cf04f8150ce2a467`
-- 验证脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N069-validator-miss-fix/run_fix_verification.py#sha256:09f8d828f22835be5287d3fd6fbfd42983b958f060d5a0a3560006802b632600`
-- 验证结果：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N069-validator-miss-fix/results.json#sha256:e7af9887ba22be7d32325151cd215152b5214d72842b89aedbd4daae2ee182ae`
+- `science/network/query.py`：`363f5f1cb3c4c789d8ccdd6c57f7c61236ec6b43:science/network/query.py#sha256:dc4dc11f96205c8f2d841a7783e2f62e18e731d30e5a0ae67309d73a77b842ae`
+- `science/network/test_network.py`：`363f5f1cb3c4c789d8ccdd6c57f7c61236ec6b43:science/network/test_network.py#sha256:5ea527e63cdc1482515b0d7e50b41a6bb0fd7627f28ad2e1c3eca024a2b8f679`
+- `science/network/README.md`：`363f5f1cb3c4c789d8ccdd6c57f7c61236ec6b43:science/network/README.md#sha256:b09f5be016538aa42722229148e3348d5def4830e389c952cf04f8150ce2a467`
+- 验证脚本：`363f5f1cb3c4c789d8ccdd6c57f7c61236ec6b43:nodes/N069-validator-miss-fix/run_fix_verification.py#sha256:09f8d828f22835be5287d3fd6fbfd42983b958f060d5a0a3560006802b632600`
+- 验证结果：`363f5f1cb3c4c789d8ccdd6c57f7c61236ec6b43:nodes/N069-validator-miss-fix/results.json#sha256:e7af9887ba22be7d32325151cd215152b5214d72842b89aedbd4daae2ee182ae`
 
 ## 6. 实际结果与直接证据
 
