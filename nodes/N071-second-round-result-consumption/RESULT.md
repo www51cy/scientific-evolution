@@ -21,8 +21,8 @@
 
 ## 4. 实施与固定引用
 
-- 输入生成脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N071-second-round-result-consumption/prepare_inputs.py#sha256:9e0a48a24d0d31f355513598b2d16c5dcbf5423b4e622b67cfb5f82704a346da`
-- 固定输入 manifest：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N071-second-round-result-consumption/inputs/manifest.json#sha256:12ecbb30181c97e40cfb6c9d1ae2f2a2adc3142c4f5d37cba043829360ad0dae`
+- 输入生成脚本：`2c21df92df7fb31b626921a970c529c9b9288978:nodes/N071-second-round-result-consumption/prepare_inputs.py#sha256:9e0a48a24d0d31f355513598b2d16c5dcbf5423b4e622b67cfb5f82704a346da`
+- 固定输入 manifest：`2c21df92df7fb31b626921a970c529c9b9288978:nodes/N071-second-round-result-consumption/inputs/manifest.json#sha256:12ecbb30181c97e40cfb6c9d1ae2f2a2adc3142c4f5d37cba043829360ad0dae`
 - WITH 输入：`.../inputs/arm_with_result.json#sha256:5ca30317750655399be2598091efdc62aef169e2df53a0fbcfe817ef046a414a`（86/116，validate rc0）
 - WITHOUT 输入：`.../inputs/arm_without_result.json#sha256:7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8`（85/115，validate rc0）
 - WITH 原始输出：`.../outputs/with_result.md#sha256:6c78b9c0765851de5faabc62e8591bbc8e5663aa451668beba2eea604b46abae`
