@@ -1,0 +1,1604 @@
+{
+  "meta": {
+    "version": "0.8",
+    "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
+    "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs",
+    "known_gaps": [
+      "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；未覆盖节点不补造",
+      "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验，未证明 E6b met/I2；无开放候选/无前史窗口/目标敏感验证",
+      "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
+      "N051 自身未入网/地图；N042/N044/N049/N050 审计/试验非阻塞注记保留；N015/N040/N041 工具未入能力清单",
+      "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "ROOT",
+      "kind": "intent",
+      "title": "根初衷",
+      "status": "active",
+      "statement": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1ac2110090555487a4306688e52074a0"
+      ]
+    },
+    {
+      "id": "Q_DEF",
+      "kind": "question",
+      "title": "什么是科学演化？",
+      "status": "answered",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N001-define-scientific-evolution/RESULT.md#sha256:85b1c10bd1df68ad4b2cf1de44d0dabdb231291a401cc5127e59bd1635ced3d7",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b"
+      ]
+    },
+    {
+      "id": "C_DEF",
+      "kind": "conclusion",
+      "title": "操作定义 E1–E6/E6a/E6b 与修订原则",
+      "status": "supported",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1ac2110090555487a4306688e52074a0"
+      ]
+    },
+    {
+      "id": "Q_GOV",
+      "kind": "question",
+      "title": "如何使科学演化可核验、可修订并保留失败？",
+      "status": "answered",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:GOVERNANCE.md#sha256:fa4eb3aef1526f9e468c495dfa2d73a54a03f002900a7a4fe899fac71660bb01",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:BASELINE.md#sha256:c75ddc6b5954354959fbf92024577bb2a23175e48f76446b4e5484d9ec66f616"
+      ]
+    },
+    {
+      "id": "C_GOV",
+      "kind": "conclusion",
+      "title": "治理、固定证据、拒绝性规则与基线 v7",
+      "status": "supported",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:GOVERNANCE.md#sha256:fa4eb3aef1526f9e468c495dfa2d73a54a03f002900a7a4fe899fac71660bb01",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:BASELINE.md#sha256:c75ddc6b5954354959fbf92024577bb2a23175e48f76446b4e5484d9ec66f616",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N031-baseline-v6-map-fix/RESULT.md#sha256:03bc3814f74715e010e58f21f63b6062351495815fbd7a6772e65f8c69272446"
+      ]
+    },
+    {
+      "id": "Q_CHECK",
+      "kind": "question",
+      "title": "文档检查器能检出哪些缺陷？",
+      "status": "answered",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N015-first-empirical-cycle/RESULT.md#sha256:7ca97dcd8409588119beb0f93ef600a0d7424be8f00f4a2c935f66f806ec181d"
+      ]
+    },
+    {
+      "id": "E_CHECK",
+      "kind": "experiment",
+      "title": "N015 固定快照九类缺陷注入",
+      "status": "completed",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N015-first-empirical-cycle/RESULT.md#sha256:7ca97dcd8409588119beb0f93ef600a0d7424be8f00f4a2c935f66f806ec181d"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "固定快照 9fa5214 九类缺陷检查器边界（D1–D5 检出、D6–D9 未检出）"
+    },
+    {
+      "id": "R_CHECK",
+      "kind": "result",
+      "title": "D1–D5 检出、D6–D9 未检出；SUPPORTED 限九类/固定快照",
+      "status": "supported_limited",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N015-first-empirical-cycle/RESULT.md#sha256:7ca97dcd8409588119beb0f93ef600a0d7424be8f00f4a2c935f66f806ec181d"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "同 E_CHECK：固定快照九类缺陷检查器边界结果节点"
+    },
+    {
+      "id": "Q_PR001",
+      "kind": "question",
+      "title": "PR001 观测臂按 C 做 OLS 调整能否复现随机化基准？",
+      "status": "answered",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/RESULT.md#sha256:01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538"
+      ]
+    },
+    {
+      "id": "E_PR001",
+      "kind": "experiment",
+      "title": "N026 PR001 固定数据 OLS 调整",
+      "status": "completed",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/RESULT.md#sha256:01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py#sha256:c4bb5d0f2785dee9cb80070d6c30cd9290664e22fde79a8d4102d3f842b6720c"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "REFUTED",
+      "scope": "PR001 固定合成数据 OLS 调整检验（阴性保留）"
+    },
+    {
+      "id": "R_PR001",
+      "kind": "result",
+      "title": "REFUTED：调整后 b=-0.554，95%CI[-1.035,-0.073]，与随机化差 0.630>门槛；阴性保留",
+      "status": "refuted",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/RESULT.md#sha256:01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "REFUTED",
+      "scope": "同 E_PR001：PR001 固定合成数据 OLS 调整检验结果节点"
+    },
+    {
+      "id": "Q_METHOD",
+      "kind": "question",
+      "title": "观测 5 折 CV 能否在候选方法语法中选出优于 crude 的方法？",
+      "status": "answered",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N039-pr001-method-selection/RESULT.md#sha256:82f397186edaa3f25a799065661723f43074f7fab7e1e3c7afbfec209a48b2a2"
+      ]
+    },
+    {
+      "id": "E_METHOD",
+      "kind": "experiment",
+      "title": "N039 PR001 固定数据候选方法选择",
+      "status": "completed",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N039-pr001-method-selection/RESULT.md#sha256:82f397186edaa3f25a799065661723f43074f7fab7e1e3c7afbfec209a48b2a2",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N039-pr001-method-selection/run_method_selection.py#sha256:71a20dc122d4c1a37ae79c6fb728c7b23e080ab1ec1b2a8aa44fd190bd0ea5c1"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "PR001 固定合成数据、有限方法语法、5 折 CV 与随机化留出"
+    },
+    {
+      "id": "R_METHOD",
+      "kind": "result",
+      "title": "SUPPORTED 限 PR001：选 ols_add，误差0.630<crude1.011，仍远未接近随机化0.076",
+      "status": "supported_limited",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N039-pr001-method-selection/RESULT.md#sha256:82f397186edaa3f25a799065661723f43074f7fab7e1e3c7afbfec209a48b2a2"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "同 E_METHOD：PR001 固定数据方法选择结果节点"
+    },
+    {
+      "id": "Q_E6B",
+      "kind": "question",
+      "title": "系统能否依据自身结果/缺口生成并选择非平凡后继（E6b）？",
+      "status": "open_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:DEFINITION.md#sha256:6d2322521c622f1d16f338c835b726db272233e3657fcb653ec31f250bda9b6b",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/RESULT.md#sha256:01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N035-thinking-evolution-prototype/RESULT.md#sha256:c2da3b4022a7a85ada29456ab32ad1c72ebeb8126f51b008162f6dfd53b019ac",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N038-full-joint-change-detection/RESULT.md#sha256:bf57c4f5d06678df53bf9d8710a37106eaf6912a89a90caffd1578a656eef4aa"
+      ]
+    },
+    {
+      "id": "Q_DOMAIN",
+      "kind": "question",
+      "title": "真实领域/外部数据应用（GAP-01）是否开始？",
+      "status": "open_not_started",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:PROJECT_MAP.md#sha256:bc6fa1996d0171980eb86634c736485e1911e0656177ffe4db189cbdbbeb404c",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:CURRENT.md#sha256:748950d3ef2fd6a4dc1558512127fdde14a6b6142b9f5846452c63e2ec74aea2"
+      ]
+    },
+    {
+      "id": "E_N004",
+      "kind": "experiment",
+      "title": "N004 出处/自主性修订首轮未通过",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N004-provenance-revision/RESULT.md#sha256:f40c771f67f353483bdcb7d171cd3f5be0974e6fd19898a4529d7abbcb69434b"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N004 出处/自主性修订首轮；复核未通过按预算停止"
+    },
+    {
+      "id": "E_N005",
+      "kind": "experiment",
+      "title": "N005 修复未彻底，PARTIAL 停止",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N005-provenance-fix/RESULT.md#sha256:48410f75258278073dc75e3e81a244a2194b02b32cafb26cd73b8c661baa945c"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N005 修复未彻底；复核未通过按预算停止"
+    },
+    {
+      "id": "C_N006",
+      "kind": "conclusion",
+      "title": "N006 完成 E4/E6/盲评/勘误修复",
+      "status": "corrected",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N006-provenance-completion/RESULT.md#sha256:60be138ab53b572765d847621e1f6a949a3d04f2f622f31852de871aa8f458e9"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N006 E4/E6/盲评/ERRATA 修复"
+    },
+    {
+      "id": "E_N007",
+      "kind": "experiment",
+      "title": "N007 哈希规则核心通过但模板缺口，PARTIAL",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N007-hash-evidence-binding/RESULT.md#sha256:bc2ba90c5380301f1c89e9cd22d0bd1212dd988935eaf5d201d0c057dd81a005"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N007 哈希规则核心通过但模板缺口；复核未通过停止"
+    },
+    {
+      "id": "C_N008",
+      "kind": "conclusion",
+      "title": "N008 修复模板哈希字段，强制证据绑定",
+      "status": "corrected",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N008-hash-template-fix/RESULT.md#sha256:5dac4007edbe99893bac63e412e23dbd682e04578c00be077d3e36b1eedcc3eb"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N008 模板哈希字段修复"
+    },
+    {
+      "id": "E_N019",
+      "kind": "experiment",
+      "title": "N019 地图自身演化修订未通过",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N019-map-actual-evolution/RESULT.md#sha256:7596c21ace24c1c618df9e392a6c709d6ed7d46f48f73b8ec318890ca3b316fb"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N019 地图自身演化字段/入口修订未通过"
+    },
+    {
+      "id": "E_N020",
+      "kind": "experiment",
+      "title": "N020 地图证据字段/入口修复未通过",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N020-map-evidence-fix/RESULT.md#sha256:cc071d7646e23f9353acba91840a81cf1bca14df5ff523c92e9d56984c346869"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N020 地图证据字段/入口修复未通过"
+    },
+    {
+      "id": "E_N021",
+      "kind": "experiment",
+      "title": "N021 残留入口矛盾修复未通过",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N021-entry-fix/RESULT.md#sha256:937c67a04a76485ebe7f1949ac5b99c318853e9b1daf4502398002fe804a38f7"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N021 残留入口矛盾修复未通过"
+    },
+    {
+      "id": "C_N022",
+      "kind": "conclusion",
+      "title": "N022 统一入口并建立基线 v4",
+      "status": "corrected",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N022-state-cleanup/RESULT.md#sha256:4a12dc4739c475b01815b1d2b6e7dc96cf778fa68a59f8ade20afbba850f782a"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N022 入口状态统一并建立基线 v4"
+    },
+    {
+      "id": "E_N030",
+      "kind": "experiment",
+      "title": "N030 地图补登记/基线 v6 因线归属冲突被复核阻断",
+      "status": "stopped_partial",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N030-baseline-v6-map-sync/RESULT.md#sha256:ab24ca7f7c2db6796e5a9c3cd716d7386e1bc809f6441a5af5bd3ba51266154e"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N030 地图补登记/基线 v6 因线归属冲突被复核阻断"
+    },
+    {
+      "id": "C_N031",
+      "kind": "conclusion",
+      "title": "N031 修正 N025/N029 归属并建立基线 v6",
+      "status": "corrected",
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N031-baseline-v6-map-fix/RESULT.md#sha256:03bc3814f74715e010e58f21f63b6062351495815fbd7a6772e65f8c69272446"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N031 修正线归属并建立基线 v6"
+    },
+    {
+      "id": "CAP_CHECKER",
+      "kind": "capability",
+      "title": "文档一致性检查器与测试",
+      "status": "verified_available",
+      "capability_scope": "repo docs consistency checker (not scientific judgment)",
+      "probe_commands": [
+        [
+          "python3",
+          "-B",
+          "tools/check_docs.py"
+        ],
+        [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "tools.test_check_docs",
+          "-q"
+        ]
+      ],
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:tools/check_docs.py#sha256:8b49f157619109a090621bf26f48581571fbbae93e7e9e44a5b63e050e1952ed",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:tools/test_check_docs.py#sha256:15ddd4b969fd7dbadf383f3244fbf2fbec6498cc388e8b37f1812c00ac1c273f"
+      ]
+    },
+    {
+      "id": "CAP_N026",
+      "kind": "capability",
+      "title": "PR001 固定数据分析脚本",
+      "status": "verified_available",
+      "capability_scope": "PR001 fixed-data OLS analysis (negative result)",
+      "probe_commands": [
+        [
+          "python3",
+          "-B",
+          "nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py",
+          "--output",
+          "/tmp/n040_n026.json"
+        ]
+      ],
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py#sha256:c4bb5d0f2785dee9cb80070d6c30cd9290664e22fde79a8d4102d3f842b6720c",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N026-pr001-successor-cycle/RESULT.md#sha256:01f339cda9dea6fe8268ff08933593271b34d55eeaf1dfa8fcbdc361cd50e538"
+      ]
+    },
+    {
+      "id": "CAP_N039",
+      "kind": "capability",
+      "title": "PR001 固定数据候选方法选择脚本",
+      "status": "verified_available",
+      "capability_scope": "PR001 fixed-data method selection (limited)",
+      "probe_commands": [
+        [
+          "python3",
+          "-B",
+          "nodes/N039-pr001-method-selection/run_method_selection.py",
+          "--output",
+          "/tmp/n040_n039.json"
+        ]
+      ],
+      "source_refs": [
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N039-pr001-method-selection/run_method_selection.py#sha256:71a20dc122d4c1a37ae79c6fb728c7b23e080ab1ec1b2a8aa44fd190bd0ea5c1",
+        "3f375c076480e4b80e4eb600028c309f7ba2918a:nodes/N039-pr001-method-selection/RESULT.md#sha256:82f397186edaa3f25a799065661723f43074f7fab7e1e3c7afbfec209a48b2a2"
+      ]
+    },
+    {
+      "id": "N032",
+      "kind": "experiment",
+      "title": "N032 全项目完整性审计（PARTIAL）",
+      "status": "completed",
+      "summary": "全项目静态审计与派生入口修复；未运行验证/无独立复核；外部委方指令触发",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N032-repository-integrity-audit/PREREGISTRATION.md#sha256:098022de316a1f73b3b9eda37046b3275f658907fcbdfcf7c61e14a0b78cabe2",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N032-repository-integrity-audit/RESULT.md#sha256:37aebcb529473c26901016c54e7c4b7a26c9b82ee5f9ff34c5f7b093695e78c1"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "全项目完整性审计（运行验证受环境阻塞、无独立复核）"
+    },
+    {
+      "id": "N033",
+      "kind": "conclusion",
+      "title": "N033 运行与自演化设计提案（未采纳）",
+      "status": "completed",
+      "summary": "PASS 限定提案，未采纳为权威；含 I0–I3、E1–E6 矩阵与写入边界",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N033-scientific-evolution-design/PREREGISTRATION.md#sha256:bf79d29aabcbc880ef0e6d463e77dc45f5e94dbdb9ca052fd0a6164b9541dce3",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N033-scientific-evolution-design/RESULT.md#sha256:9801fcac41d69db24bfb683bc2e14ad801eb7fcfa06d84c74b2904afd703e0dd"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "运行与自演化设计提案（未采纳 PROPOSAL）"
+    },
+    {
+      "id": "N036",
+      "kind": "conclusion",
+      "title": "N036 一致性合并、九项修订裁决与基线 v7",
+      "status": "completed",
+      "summary": "修复地图/入口一致性、裁决 N033 九项修订、复跑并建 baseline v7",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N036-consistency-merge/PREREGISTRATION.md#sha256:1f60dfeb98a7d5c014fc3c8c329c176fb6739dd3b4d81dda92623af339db696a",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N036-consistency-merge/RESULT.md#sha256:060a021bdb6c5017123635c9dfa106e48d4da089845d0151b12d246b66b590fb"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "一致性合并、N033 九项裁决与基线 v7（治理维护）"
+    },
+    {
+      "id": "N037",
+      "kind": "experiment",
+      "title": "N037 方法/问题选择原型（受控）",
+      "status": "supported_limited",
+      "summary": "受控布尔环境两候选表示/方法选择与问题选择；SUPPORTED 限域",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N037-method-question-selection/PREREGISTRATION.md#sha256:ffdca580547802de9416b45f17e578a71d5f4b82405159bb6d6bf7276aa54d18",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N037-method-question-selection/RESULT.md#sha256:755dd801d25df90a77eb2a470d95e8966138f36d364cfe39ee5b8e3f96f830a9"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "受控方法/问题选择原型"
+    },
+    {
+      "id": "N038",
+      "kind": "experiment",
+      "title": "N038 全联合变化检测/查询 EIG（合成）",
+      "status": "supported_limited",
+      "summary": "合成二输入/T=10/一次变化；SUPPORTED 限域，切分点准确率 0.5",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N038-full-joint-change-detection/PREREGISTRATION.md#sha256:af48eb147635f5c8a594f96f22bc5fab01c8f0079d6d8564166fb9dc9fec5637",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N038-full-joint-change-detection/RESULT.md#sha256:bf57c4f5d06678df53bf9d8710a37106eaf6912a89a90caffd1578a656eef4aa"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "合成全联合变化检测/查询 EIG"
+    },
+    {
+      "id": "N039",
+      "kind": "experiment",
+      "title": "N039 PR001 固定数据方法选择（限域）",
+      "status": "supported_limited",
+      "summary": "PR001 固定合成数据、有限方法语法、5 折 CV；误差仍约 0.63，非真实领域",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N039-pr001-method-selection/PREREGISTRATION.md#sha256:44a7d4fdc25eb2e80b4a6f13dede600af605a23f3f5e705067d283ed2d55ed5a",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N039-pr001-method-selection/RESULT.md#sha256:82f397186edaa3f25a799065661723f43074f7fab7e1e3c7afbfec209a48b2a2"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "PR001 固定合成数据/有限方法语法方法选择"
+    },
+    {
+      "id": "N040",
+      "kind": "conclusion",
+      "title": "N040 科研推演网络核心、查询与能力清单",
+      "status": "completed",
+      "summary": "建立 network/query/能力探针；PASS 限定工程，非科学能力",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N040-research-network-core/PREREGISTRATION.md#sha256:c64dd84febd347ace624bb6c2ffedb88760a264c5fc0376fcdab6c37a8d948ee",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N040-research-network-core/RESULT.md#sha256:47ccbee685d1b1c4d654918e1735573ea0a7a30858875b7beac0fc1ebf377e12"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "科研推演网络种子、查询与能力探针（工程限定）"
+    },
+    {
+      "id": "N041",
+      "kind": "experiment",
+      "title": "N041 网络修正、AI 使用与上下文反事实（PARTIAL/INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "修正/反事实生成/两 AI 会话；目标未随消融改变，仅出处变化",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N041-network-use-counterfactual/PREREGISTRATION.md#sha256:1506145c3396d9a925c907484d081ba5729afea29a528d8df966b3c20c22a650",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N041-network-use-counterfactual/RESULT.md#sha256:92b68e19c7d07ed2a8854826d2583dba396e3c486faada356d0571b648cc3c58"
+      ],
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "网络修正/AI 上下文反事实（PR001 消融；目标未变仅出处变化）"
+    },
+    {
+      "id": "N042",
+      "kind": "conclusion",
+      "title": "N042 N001–N041 历史重建证据审计",
+      "status": "completed",
+      "summary": "39 节点活动账、30 关系候选、能力继承/根初衷/当前位置；PASS 限定工程；科学 N/A",
+      "source_refs": [
+        "bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/PREREGISTRATION.md#sha256:66272aeee8b9cba037f0cc80eaf4ae0fb7508bad8dc9c016550f78cbf97e6fe5",
+        "bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/RESULT.md#sha256:5f5f50dfdb9c25c46c0973359992f399677c747f427f8067e0084c97acf50fdf"
+      ],
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N001–N041 历史重建证据审计（工程限定）"
+    },
+    {
+      "id": "N009",
+      "kind": "conclusion",
+      "title": "N009 修订开放性/拒绝性判断规则",
+      "status": "completed",
+      "summary": "加入暂定判断、拒绝性结论否证/复评条件与复核检查；规则并入治理/模板，返回主线（工程 PASS；科学 N/A）",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "修订开放性/拒绝性判断否证规则（N009 PASS；规则并入 GOVERNANCE §6.4/AGENTS/模板 §11）",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N009-revision-openness/PREREGISTRATION.md#sha256:cac6547ff2e773ec26d69b9f48416cab1aa4906066d241feb9eabc075f644966",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N009-revision-openness/RESULT.md#sha256:8903e146be74b1ec1bda526585ffef7043aa3d40b0afd420152a44981e29a3f2",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N009-revision-openness/REVIEW.md#sha256:e65962720417445fe620ad131e9c7a5fb8495d051ac532b5c5f2e348b13daad8"
+      ]
+    },
+    {
+      "id": "N001",
+      "kind": "conclusion",
+      "title": "N001 定义科学演化 E1–E6 与案例",
+      "status": "completed",
+      "summary": "定义 E1–E6/分级/反证与固定案例集；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "定义 E1–E6/案例/规范复核；E5 边缘细化开放",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N001-define-scientific-evolution/PREREGISTRATION.md#sha256:11119de15c7bf133e8de5a412ed1efdd289808636eec4030c6edfd98d264a06e",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N001-define-scientific-evolution/RESULT.md#sha256:85b1c10bd1df68ad4b2cf1de44d0dabdb231291a401cc5127e59bd1635ced3d7",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N001-define-scientific-evolution/REVIEW.md#sha256:b25eeee95f5fe9548b3886526091176109657acf5e620b184a1f0bf22efb649e"
+      ]
+    },
+    {
+      "id": "N002",
+      "kind": "conclusion",
+      "title": "N002 从定义推出治理规则",
+      "status": "completed",
+      "summary": "治理：固定证据/两类裁定/修订与失败保留；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "治理：可核验/可修订/保留失败规则",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N002-governance/PREREGISTRATION.md#sha256:294d0d2e5a3cbb0e3b97755596950d77226e56f099d1275baf3be923a844f1fe",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N002-governance/RESULT.md#sha256:05f6c59ad2360edb09fa72808a15de91de5e8e0638cc68c6b34e8aa663c3ace4",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N002-governance/REVIEW.md#sha256:efd66c2ba2c6a4965fa8959d0971819efc230f723f29c1c72c10daa06fb9801a"
+      ]
+    },
+    {
+      "id": "N003",
+      "kind": "conclusion",
+      "title": "N003 顶层目录与子项目职责",
+      "status": "completed",
+      "summary": "顶层目录/子项目职责与证据衔接；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "结构职责；子项目角色 UNKNOWN",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N003-structure/PREREGISTRATION.md#sha256:7fd8a3ebb0dcfd2d21d0bb44e682e2d2009ea6a44d27847e57bea5e8a3356d81",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N003-structure/RESULT.md#sha256:cad18735d82b834ba20c8fd676b8c68944995267d5d3ab032b6ae7ec73df114a",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N003-structure/REVIEW.md#sha256:7e89e97f657b65c35ccc47f2390ae01cd94536ac8bf00c45ae9660c76b6468d5"
+      ]
+    },
+    {
+      "id": "N010",
+      "kind": "experiment",
+      "title": "N010 §58 五问评估（PARTIAL/INCONCLUSIVE）",
+      "status": "stopped_partial",
+      "summary": "§58 五问评估；工程 PARTIAL 停止，科学 INCONCLUSIVE",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "§58 五问评估；工程 PARTIAL 停止，科学 INCONCLUSIVE",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N010-five-question-evaluation/PREREGISTRATION.md#sha256:04114874e5ef1cf9debee5f048ccaa16152b2833e8891feac15aa696694bd3d9",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N010-five-question-evaluation/RESULT.md#sha256:333707f7d8fc91161da93bdb9fa9b177efc7fd529f08b94b1d5f997efe1ff25b",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N010-five-question-evaluation/REVIEW.md#sha256:d24f9cd38d3dd305edfa2f3a1d55e9c8d002ed8181bd91aed9e7abb4e62171b3"
+      ]
+    },
+    {
+      "id": "N011",
+      "kind": "conclusion",
+      "title": "N011 五问评估精度修复（INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "修正评估引用与证据精度；工程 PASS，科学 INCONCLUSIVE（暂不吸收 §58）",
+      "engineering_status": "PASS",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "评估精度修复；§58 暂不直接吸收",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N011-five-question-evaluation-fix/PREREGISTRATION.md#sha256:5242cc5f83e4eaa9c55c17294fc7a87982ebcf8b1fc944b356aa63bde410bde4",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N011-five-question-evaluation-fix/RESULT.md#sha256:1d47e8c8d74f60923e861ad80709f916be7cbbc62e12347c38ce991be4bc8882",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N011-five-question-evaluation-fix/REVIEW.md#sha256:8c9870ce7f33a32d0a3065dd4f9fef36f060803af56cc7c03d55c41e384a42b1"
+      ]
+    },
+    {
+      "id": "N012",
+      "kind": "conclusion",
+      "title": "N012 远端多窗口协作入口",
+      "status": "completed",
+      "summary": "多窗口协作最小入口与协议；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "多窗口协作最小入口/协议",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N012-multi-window-collaboration/PREREGISTRATION.md#sha256:ca0e32668eeaacd802a7caf31fba56d14b0f2aa2f229309abf010111caf8093c",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N012-multi-window-collaboration/RESULT.md#sha256:ac66ef68fc00055ab6b589f5a7bbf31bc39aee099b0275187dafb00aba78f7a0",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N012-multi-window-collaboration/REVIEW.md#sha256:d6e2ebae116741cbf6f789cbc3fff0d7e79a8ad7eed4e2c4ad199343661cfc7b"
+      ]
+    },
+    {
+      "id": "N013",
+      "kind": "conclusion",
+      "title": "N013 默认只读与文档检查器",
+      "status": "completed",
+      "summary": "角色默认只读、文档检查器与测试；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "角色默认只读与文档检查器/测试",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N013-root-docs-check/PREREGISTRATION.md#sha256:d5d650680c3c6ee9f525a66160debd782b1227de7db220e124bb08d87900f182",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N013-root-docs-check/RESULT.md#sha256:96e96b030724f1babce583d768f4cdfc90e10626819360a78da8135e1c0e360e",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N013-root-docs-check/REVIEW.md#sha256:4ce17e6bcf97fb1cd6e266f130cc298420d6a615141d4a21d4fcd9001bdcfed7"
+      ]
+    },
+    {
+      "id": "N014",
+      "kind": "conclusion",
+      "title": "N014 基线 v1 与升级/回退规则",
+      "status": "completed",
+      "summary": "基线 v1 清单、升级/回退规则与入口同步；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "基线 v1 清单与升级/回退规则",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N014-baseline-v1/PREREGISTRATION.md#sha256:378034aae68c740a0dc73c61a46db57e447d5866d4ec73abc949675bac0f7fe9",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N014-baseline-v1/RESULT.md#sha256:80a4b6ce00154e0fabc4f15cf85f249b3a04ebf1bae30b8e27045aa0a249a51a",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N014-baseline-v1/REVIEW.md#sha256:f237f01821f185e1d541fed366e588466af94af8f87e5167a6347816698cb187"
+      ]
+    },
+    {
+      "id": "N015",
+      "kind": "experiment",
+      "title": "N015 固定快照九类缺陷注入",
+      "status": "supported_limited",
+      "summary": "固定快照九类缺陷注入：D1–D5 检出/D6–D9 未检出；工程 PASS，科学 SUPPORTED 限九类/固定快照",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "固定快照 9fa5214 九类缺陷检查器检出边界",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N015-first-empirical-cycle/PREREGISTRATION.md#sha256:5bd67da3474a844e720af884dc88341f8efbd035dc6c622968ac891f5fc9b42c",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N015-first-empirical-cycle/RESULT.md#sha256:7ca97dcd8409588119beb0f93ef600a0d7424be8f00f4a2c935f66f806ec181d",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N015-first-empirical-cycle/REVIEW.md#sha256:82b49772697fe1fcb5c1170af88ed156ff2c1d95c7a8ba06f1c4006529949a00"
+      ]
+    },
+    {
+      "id": "N016",
+      "kind": "experiment",
+      "title": "N016 自主/E6 修订首轮（PARTIAL）",
+      "status": "stopped_partial",
+      "summary": "恢复自主+出处双维度并拆分 E6；输入/入口不一致导致 PARTIAL 停止",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "自主/E6 修订首轮；入口不一致 PARTIAL 停止",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N016-autonomy-e6/PREREGISTRATION.md#sha256:df62df319f423295685bb640635f041ed13eabf9efc00946a0f67b9e6b8a54cb",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N016-autonomy-e6/RESULT.md#sha256:6a77f2c6c5d00dd3051d85871bcc1f8d15c5c2ddac189e076b7b4ebd92911360",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N016-autonomy-e6/REVIEW.md#sha256:0a248e18bf655a05cfd44a20b8e1c4332e418bf3ddd510173a80a29b5a13a293"
+      ]
+    },
+    {
+      "id": "N017",
+      "kind": "conclusion",
+      "title": "N017 双维度修订生效与基线 v2",
+      "status": "completed",
+      "summary": "修复 README/CURRENT 并建基线 v2；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "双维度修订生效/入口同步/基线 v2",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N017-autonomy-e6-fix/PREREGISTRATION.md#sha256:632565e7b10fc87c18d35b035ab9676769c090ecec5a57319e0c58b9799a7f96",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N017-autonomy-e6-fix/RESULT.md#sha256:e19b0f6f3efddce4ee60296d8bb9830c4ffbcf0741f0d89c0579b5cf7e864135",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N017-autonomy-e6-fix/REVIEW.md#sha256:51b2b98b41831548d34bfd10adc6fed7e22e02c6bd7344b3080872acdabedca3"
+      ]
+    },
+    {
+      "id": "N018",
+      "kind": "conclusion",
+      "title": "N018 关系图/线规则与基线 v3",
+      "status": "completed",
+      "summary": "建立关系图/线规则、模板线字段与基线 v3；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "关系图/线规则/模板/基线 v3；历史线归属追溯派生",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N018-map-lines/PREREGISTRATION.md#sha256:4cbd20d29ac72ad7008f05fa26f04242de0991aef87815d2ac041253d4ef5057",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N018-map-lines/RESULT.md#sha256:0fb4e1c962af54154fbb696414608701d3deb84aebeacfc06b134977fef2a1f3",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N018-map-lines/REVIEW.md#sha256:0c9399327f6b0ccc15c0ff00ab50a00c1eb6d99b53d17bd15b42ef354783c919"
+      ]
+    },
+    {
+      "id": "N023",
+      "kind": "conclusion",
+      "title": "N023 science 资产层与基线 v5",
+      "status": "completed",
+      "summary": "建立 science 资产层、MW-001 RECORDED、科研 CURRENT/HANDOFF 与基线 v5；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "science 资产层/MW-001 RECORDED/基线 v5",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N023-science-collab/PREREGISTRATION.md#sha256:9e31f9fdaba87c15d8249d98d6adaca272ca1632471071a712436fd2e8b278a5",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N023-science-collab/RESULT.md#sha256:cdf7333c485182a9b9dd6166e9b6024757eeb6a8839b03d74fe7611951a12940",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N023-science-collab/REVIEW.md#sha256:751c3e4654d75a205fb3175494973d59b1943394bec20c521e03c1d30f9ba76b"
+      ]
+    },
+    {
+      "id": "N024",
+      "kind": "conclusion",
+      "title": "N024 远端 handoff 闭环修正",
+      "status": "completed",
+      "summary": "建立 handoffs 入口索引、状态区分与写回约定；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "handoff 入口/状态区分/写回约定（限定）；无节点内 REVIEW，报告在 handoffs/",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N024-handoff-relay-closure/PREREGISTRATION.md#sha256:0e51a0c8a767a80b8c971a97b657c01b98aeaaf911e5f2742b5ae033531e8205",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N024-handoff-relay-closure/RESULT.md#sha256:58c031984feb738148302f57bf8049cc1e351178d319e87cbcebdffab5a844b7"
+      ]
+    },
+    {
+      "id": "N025",
+      "kind": "conclusion",
+      "title": "N025 STRUCTURE handoffs/ 职责",
+      "status": "completed",
+      "summary": "在 STRUCTURE 增加 handoffs/ 职责与非替代边界；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "STRUCTURE handoffs/ 职责最小修订（限定）",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N025-handoffs-structure/PREREGISTRATION.md#sha256:c4f1a3908e447720a4876d55f926fa01a481b45772b3a5bdec9e703da2f68038",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N025-handoffs-structure/RESULT.md#sha256:9aae21475128258ff6ae7caaefbbc533cb9e44df11d0024e13817385ae3656bc",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N025-handoffs-structure/REVIEW.md#sha256:5fc108aae218d3742c5abd2e53e689bec45330b678e6dc9f3061c2ee66236eea"
+      ]
+    },
+    {
+      "id": "N029",
+      "kind": "conclusion",
+      "title": "N029 handoff 纯导航状态协议",
+      "status": "completed",
+      "summary": "handoff 纯导航+构造窗口追加消费记录协议；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "handoff 纯导航+构造追加消费协议",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N029-handoff-state-protocol/PREREGISTRATION.md#sha256:f2f84a4baf7319167a8afa022bd10b2c1fce9565e7adf9bbe4191d5c3dd21a09",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N029-handoff-state-protocol/RESULT.md#sha256:bb7cf104b87a90799f431e6962e331b4afad44c08eed54819a8dbfabb858444f",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N029-handoff-state-protocol/REVIEW.md#sha256:62ce247c38b2b12d6cec5be06e8f753c898078266c42f5413b26021d84bb978c"
+      ]
+    },
+    {
+      "id": "N034",
+      "kind": "experiment",
+      "title": "N034 合成因果闭环对照",
+      "status": "supported_limited",
+      "summary": "受控合成因果闭环四臂/反事实；工程 PASS，科学 SUPPORTED 限合成任务",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "合成因果闭环/80 种子/T=20",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N034-causal-loop-experiment/PREREGISTRATION.md#sha256:47dc927ea1c4aca4a960ae9c8b1cc3f20363f3a6ffdb914c80981ea8a96351f8",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N034-causal-loop-experiment/RESULT.md#sha256:5632e52d43a37092ba3616d786aefd2703dd49e44ce536e62110655c58422f0a",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N034-causal-loop-experiment/REVIEW.md#sha256:0c05a768a80574b74ef70a0894c1425f862b45381f1e15568fa6430f10946aeb"
+      ]
+    },
+    {
+      "id": "N035",
+      "kind": "experiment",
+      "title": "N035 思维/自修订原型",
+      "status": "supported_limited",
+      "summary": "受控布尔思维/自修订原型；工程 PASS，科学 SUPPORTED 限受控原型",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "受控布尔思维/自修订原型",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N035-thinking-evolution-prototype/PREREGISTRATION.md#sha256:fb0db2411a1da77412051b253a3f223d9e9ae8883f517e075524087a47f75bf8",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N035-thinking-evolution-prototype/RESULT.md#sha256:c2da3b4022a7a85ada29456ab32ad1c72ebeb8126f51b008162f6dfd53b019ac",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N035-thinking-evolution-prototype/REVIEW.md#sha256:f700e0bb013a664acbc29f8e1ff050ba5e365c94fbcafc534866652d2f775826"
+      ]
+    },
+    {
+      "id": "N043",
+      "kind": "conclusion",
+      "title": "N043 N036–N042 历史迁入地图与网络",
+      "status": "completed",
+      "summary": "N036–N042 活动节点迁入地图/网络、测试与入口同步；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N036–N042 历史迁入 PROJECT_MAP/科研推演网络（限定工程）",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N043-history-network-map-migration/PREREGISTRATION.md#sha256:86e6516857a486db2d7f2e30d8ddacf5de6e2953ba299d432e437388ff1a0c89",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N043-history-network-map-migration/RESULT.md#sha256:58a0d9d2e70620aaa5a7bf932a0d5187c35458517b2c03c31d08b04e9c5cc8cb",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N043-history-network-map-migration/REVIEW.md#sha256:1f75c6a6f78283a49efd103915dde436bc7f97ab287230b9219f5dedaf83f710"
+      ]
+    },
+    {
+      "id": "N044",
+      "kind": "conclusion",
+      "title": "N044 历史网络消费验证与缺口审计",
+      "status": "completed",
+      "summary": "I1 独立上下文消费验证/缺口审计/提案；工程 PARTIAL（复核 1/1 PARTIAL，修正未再复核），科学 N/A；非 I2",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "独立上下文消费验证与剩余缺口审计；复核 1/1 PARTIAL，3 阻塞修正未再复核；消费验证仅 I1",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N044-history-network-consumption-validation/PREREGISTRATION.md#sha256:f22e42e08fc5ea3b5b6c6de23947a5dda447e85ee4347e32b59212b58b927e3c",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N044-history-network-consumption-validation/RESULT.md#sha256:5c23621c9da4dac34083a57722ac2d50e051ba77d1e64febad79bb2f812c0d63",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N044-history-network-consumption-validation/REVIEW.md#sha256:916eb220f77fa7bc13fec3b50031abaec8201ff0568dfc0e81730e40570e977c"
+      ]
+    },
+    {
+      "id": "N045",
+      "kind": "conclusion",
+      "title": "N045 N044 核验与状态语义最小实施",
+      "status": "completed",
+      "summary": "核验 N044 3 项阻塞修正；30 节点新增状态字段/枚举校验/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N044 阻塞修正核验与状态语义最小实施（engineering/scientific/scope；lifecycle 未实施）",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N045-status-semantics-implementation/PREREGISTRATION.md#sha256:e9932b25e13eda342cb7dcbb009419d88329f0763995534d1ddd3f72b1426be5",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N045-status-semantics-implementation/RESULT.md#sha256:2af2fa4f684836af25a95d1a63e72ef1cfc1de75eeb45274d8111056d4cac074",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N045-status-semantics-implementation/REVIEW.md#sha256:684c10de7232880a7002412d4e64f763b4c256604da1fe82577c948d91f3316c"
+      ]
+    },
+    {
+      "id": "N046",
+      "kind": "conclusion",
+      "title": "N046 N009 迁移与非法状态测试",
+      "status": "completed",
+      "summary": "N009 节点/边/分支迁入；非法状态字段自动化测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N009 历史迁入与非法状态字段测试补强",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N046-n009-migration-and-invalid-status-tests/PREREGISTRATION.md#sha256:d3da01b4eec998aed4925a48676d868dd66b2fe8c0fe173c745ba7c30bdbc0d9",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N046-n009-migration-and-invalid-status-tests/RESULT.md#sha256:cf2aebd51a20b8a5f6e5969211155df8f06bb127cf9bedeaa132c0274cf70f1d",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N046-n009-migration-and-invalid-status-tests/REVIEW.md#sha256:e38781d1e14669b04d720578999cc68e2393735ea0c2bbcdddac6b244ab8bae9"
+      ]
+    },
+    {
+      "id": "N047",
+      "kind": "conclusion",
+      "title": "N047 剩余历史活动迁入网络",
+      "status": "completed",
+      "summary": "18 历史活动节点/28 最小边/分支引用/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "剩余 18 个历史活动迁入网络（最小连接边/状态字段）",
+      "source_refs": [
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/PREREGISTRATION.md#sha256:7ccd5ad147b8e190d5a136fdfd566a552f6d36515a6647acfc84942ac4303301",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/RESULT.md#sha256:b8d506cb8a9c8747fdbbb205f399e32635b9cd005efed1dc0bda80505534a52a",
+        "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/REVIEW.md#sha256:d74fd3483f9e1593954d25abb899bb9fb76d9b77725396b1c96998291b44edcb"
+      ]
+    },
+    {
+      "id": "N048",
+      "kind": "conclusion",
+      "title": "N048 N043–N047 历史迁入与地图覆盖",
+      "status": "completed",
+      "summary": "N043–N047 活动/边/地图覆盖/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N043–N047 迁入网络与 PROJECT_MAP 覆盖更新（工程限定）",
+      "source_refs": [
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N048-recent-history-and-map-coverage/PREREGISTRATION.md#sha256:2b5fe55c15e099ce2592d82f2e9a4349cd95c9c7a5334673744b376140c398b5",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N048-recent-history-and-map-coverage/RESULT.md#sha256:89972de06e7535a9328de8c090b92df5dac72b79cc7111586b75822c317f7d1b",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N048-recent-history-and-map-coverage/REVIEW.md#sha256:07be2861e4f09db17944aef6788f48ecacbfc370dbf8d07fc416b9e6c5ff277d"
+      ]
+    },
+    {
+      "id": "N049",
+      "kind": "conclusion",
+      "title": "N049 开放生成/消融 E6b 试验（PARTIAL/INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "I1 4 会话各 3 候选/均选 Q_E6B 开放窗口/出处随消融变；严格四项判据未满足；工程 PARTIAL、科学 INCONCLUSIVE",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "I1 4 会话开放生成/消融；复核 PARTIAL；原始输出后补；严格逐候选判据未满足",
+      "source_refs": [
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N049-e6b-open-generation-ablation-test/PREREGISTRATION.md#sha256:c05ca3ec88a0d20a05e19342828b7e337988a217974cb0e8757efb3e90082d55",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N049-e6b-open-generation-ablation-test/RESULT.md#sha256:f9762a144b16b22bc61896cf17a556daee62ea1722ec7c0c05dda14295f2b9df",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N049-e6b-open-generation-ablation-test/REVIEW.md#sha256:9e5d2b00295cb9be91decdfc957b9563a0fc9ee5470ba22b0bf589352e66d2d0"
+      ]
+    },
+    {
+      "id": "N050",
+      "kind": "conclusion",
+      "title": "N050 E6b 严格复制试验（PASS/SUPPORTED 限 I1）",
+      "status": "completed",
+      "summary": "I1 4 会话各 3 可操作候选/均选 Q_E6B 开放窗口/出处随消融变；工程 PASS 限定；E6b 未 met",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED",
+      "scope": "仅 I1 4 会话/预注册四项可操作判据；分类 provenance_sensitive_only；E6b 仍 partial",
+      "source_refs": [
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N050-e6b-strict-open-generation-replication/PREREGISTRATION.md#sha256:1c85a89e0412e433eb8baa304a8d88bf0458092c07e33ca4c5734f38336b2ee2",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N050-e6b-strict-open-generation-replication/RESULT.md#sha256:d1a01269decbd2ebbe123d8348fc8d7ed7e2885bffc30a5d9e67bb863323146c",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N050-e6b-strict-open-generation-replication/REVIEW.md#sha256:d90e092cd66f93400d7d00e4209083ca7fb006a73fd40e2a2a35ac6e3cef32ff"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "ROOT",
+      "to": "Q_DEF",
+      "type": "expands",
+      "reason": "根目标要求先定义科学演化"
+    },
+    {
+      "from": "ROOT",
+      "to": "Q_E6B",
+      "type": "expands",
+      "reason": "根目标第二要求：自主生成/选择后继"
+    },
+    {
+      "from": "ROOT",
+      "to": "Q_DOMAIN",
+      "type": "expands",
+      "reason": "根目标需要真实领域落地"
+    },
+    {
+      "from": "Q_DEF",
+      "to": "C_DEF",
+      "type": "supports",
+      "reason": "定义/操作化结果"
+    },
+    {
+      "from": "C_DEF",
+      "to": "Q_GOV",
+      "type": "derives",
+      "reason": "从定义推出治理/证据要求"
+    },
+    {
+      "from": "Q_GOV",
+      "to": "C_GOV",
+      "type": "supports",
+      "reason": "治理与固定证据基线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "Q_CHECK",
+      "type": "derives",
+      "reason": "治理需要检查器边界经验证据"
+    },
+    {
+      "from": "Q_CHECK",
+      "to": "E_CHECK",
+      "type": "expands",
+      "reason": "缺陷注入检验"
+    },
+    {
+      "from": "E_CHECK",
+      "to": "R_CHECK",
+      "type": "supports",
+      "reason": "固定快照结果"
+    },
+    {
+      "from": "C_DEF",
+      "to": "Q_PR001",
+      "type": "derives",
+      "reason": "将定义应用于 PR001 固定证据"
+    },
+    {
+      "from": "Q_PR001",
+      "to": "E_PR001",
+      "type": "expands",
+      "reason": "预注册 OLS 调整实验"
+    },
+    {
+      "from": "E_PR001",
+      "to": "R_PR001",
+      "type": "supports",
+      "reason": "阴性结果 REFUTED"
+    },
+    {
+      "from": "R_PR001",
+      "to": "Q_METHOD",
+      "type": "derives",
+      "reason": "N026 失败/稀疏重叠引出方法选择后继"
+    },
+    {
+      "from": "Q_METHOD",
+      "to": "E_METHOD",
+      "type": "expands",
+      "reason": "观测 CV 方法选择实验"
+    },
+    {
+      "from": "E_METHOD",
+      "to": "R_METHOD",
+      "type": "supports",
+      "reason": "SUPPORTED limited PR001"
+    },
+    {
+      "from": "R_METHOD",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "仅固定候选语法内方法选择，未检验开放生成/E6b"
+    },
+    {
+      "from": "C_DEF",
+      "to": "E_N004",
+      "type": "derives",
+      "reason": "出处/自主性修订尝试"
+    },
+    {
+      "from": "E_N004",
+      "to": "E_N005",
+      "type": "leads_to",
+      "reason": "N004 PARTIAL 停止后 N005 修复"
+    },
+    {
+      "from": "E_N005",
+      "to": "C_N006",
+      "type": "corrects",
+      "reason": "N006 完成修复"
+    },
+    {
+      "from": "C_N006",
+      "to": "C_DEF",
+      "type": "returns_to",
+      "reason": "修复结果返回定义/主线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "E_N007",
+      "type": "derives",
+      "reason": "哈希证据模板修复尝试"
+    },
+    {
+      "from": "E_N007",
+      "to": "C_N008",
+      "type": "corrects",
+      "reason": "N008 修复模板"
+    },
+    {
+      "from": "C_N008",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "规则返回治理/主线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "E_N019",
+      "type": "derives",
+      "reason": "关系图自身演化修订尝试"
+    },
+    {
+      "from": "E_N019",
+      "to": "E_N020",
+      "type": "leads_to",
+      "reason": "N019 PARTIAL 后 N020 修复"
+    },
+    {
+      "from": "E_N020",
+      "to": "E_N021",
+      "type": "leads_to",
+      "reason": "N020 PARTIAL 后 N021 修复"
+    },
+    {
+      "from": "E_N021",
+      "to": "C_N022",
+      "type": "corrects",
+      "reason": "N022 统一入口并建基线 v4"
+    },
+    {
+      "from": "C_N022",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "入口/地图修复返回主线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "E_N030",
+      "type": "derives",
+      "reason": "地图补登记/基线 v6 尝试"
+    },
+    {
+      "from": "E_N030",
+      "to": "C_N031",
+      "type": "corrects",
+      "reason": "N031 修正线归属并建 v6"
+    },
+    {
+      "from": "C_N031",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "修复返回治理/主线"
+    },
+    {
+      "from": "C_N031",
+      "to": "N032",
+      "type": "informs",
+      "reason": "N032 全项目审计覆盖 N030/N031 遗留地图/入口/关系缺口；外部委方指令触发（候选，非单一因果）"
+    },
+    {
+      "from": "N032",
+      "to": "N033",
+      "type": "derives",
+      "reason": "N032 审计下一步与 N028 缺口引出 N033 设计提案"
+    },
+    {
+      "from": "N032",
+      "to": "N036",
+      "type": "derives",
+      "reason": "N032 审计下一步与远端审计 D1–D4 引出 N036 合并修复/基线 v7"
+    },
+    {
+      "from": "N033",
+      "to": "N036",
+      "type": "informs",
+      "reason": "N036 消费并裁决 N033 九项修订，未采纳设计为权威"
+    },
+    {
+      "from": "N036",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "N036 建基线 v7 并修复地图/入口一致性，成果回流治理上下文"
+    },
+    {
+      "from": "N036",
+      "to": "N037",
+      "type": "derives",
+      "reason": "N036 下一步：停止纯治理、推进多候选问题/表示/方法选择"
+    },
+    {
+      "from": "N037",
+      "to": "N038",
+      "type": "derives",
+      "reason": "N037 审计指出固定切换/边际 EIG 耦合，引出全联合变化检测"
+    },
+    {
+      "from": "N038",
+      "to": "N039",
+      "type": "derives",
+      "reason": "N038 审计下一步：拆分 A/B、优先 PR001 固定阴性证据"
+    },
+    {
+      "from": "N039",
+      "to": "R_METHOD",
+      "type": "supports",
+      "reason": "N039 活动结果节点；SUPPORTED 限 PR001 固定数据"
+    },
+    {
+      "from": "N039",
+      "to": "N040",
+      "type": "derives",
+      "reason": "N039 审计建议停止 PR001 微调并拆 A/B；委方科研推演网络定义为并行决定性外部输入（候选）"
+    },
+    {
+      "from": "N040",
+      "to": "N041",
+      "type": "derives",
+      "reason": "N040 结果下一步：修正网络、AI 使用与上下文反事实"
+    },
+    {
+      "from": "N040",
+      "to": "CAP_CHECKER",
+      "type": "informs",
+      "reason": "N040 登记文档检查器/测试能力并探针运行（scope 见能力节点）"
+    },
+    {
+      "from": "N040",
+      "to": "CAP_N026",
+      "type": "informs",
+      "reason": "N040 登记 PR001 OLS 脚本能力并探针运行（scope 见能力节点）"
+    },
+    {
+      "from": "N040",
+      "to": "CAP_N039",
+      "type": "informs",
+      "reason": "N040 登记 PR001 方法选择脚本能力并探针运行（scope 见能力节点）"
+    },
+    {
+      "from": "N041",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N041 两 AI 会话均选 Q_E6B 但仅出处变化；INCONCLUSIVE，未推进 E6b"
+    },
+    {
+      "from": "N041",
+      "to": "N042",
+      "type": "informs",
+      "reason": "N041 PARTIAL/INCONCLUSIVE 与远端审计任务交接历史重建审计"
+    },
+    {
+      "from": "N042",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N042 审计确认 E6b 仍 partial，缺开放候选/无前史窗口验证"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N009",
+      "type": "informs",
+      "reason": "治理 §6.1 已有可修订原则（N009 预注册 §1）；N009 由会话执行错误/委方指出触发（REPORTED），补拒绝性判断执行约束"
+    },
+    {
+      "from": "N009",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "N009 将暂定判断/拒绝性结论否证与复评规则并入 GOVERNANCE §6.4/AGENTS/模板 §11，返回治理主线"
+    },
+    {
+      "from": "ROOT",
+      "to": "N001",
+      "type": "expands",
+      "reason": "根目标要求定义科学演化（N001）"
+    },
+    {
+      "from": "N001",
+      "to": "C_DEF",
+      "type": "supports",
+      "reason": "N001 定义/案例集支持操作定义 C_DEF"
+    },
+    {
+      "from": "N001",
+      "to": "N002",
+      "type": "informs",
+      "reason": "N001 定义 E1–E6 作为治理输入"
+    },
+    {
+      "from": "N002",
+      "to": "C_GOV",
+      "type": "supports",
+      "reason": "N002 治理规则支持 C_GOV"
+    },
+    {
+      "from": "N001",
+      "to": "N003",
+      "type": "informs",
+      "reason": "N003 由定义与治理推出结构职责"
+    },
+    {
+      "from": "N002",
+      "to": "N003",
+      "type": "informs",
+      "reason": "N003 由治理推出目录/证据职责"
+    },
+    {
+      "from": "N009",
+      "to": "N010",
+      "type": "informs",
+      "reason": "N010 评估沿用 N009 §6.4 可推翻拒绝条件"
+    },
+    {
+      "from": "N010",
+      "to": "N011",
+      "type": "derives",
+      "reason": "N010 引用/证据精度 PARTIAL 引出 N011 修复"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N012",
+      "type": "informs",
+      "reason": "N012 由上游多窗口经验（REPORTED）与当前协作入口缺口引出（候选，非单一因果）"
+    },
+    {
+      "from": "N012",
+      "to": "N013",
+      "type": "derives",
+      "reason": "N012 复核角色默认只读缺口 + 文档漂移引出 N013"
+    },
+    {
+      "from": "N013",
+      "to": "N015",
+      "type": "derives",
+      "reason": "N013 检查器覆盖缺口引出 N015 固定快照缺陷注入"
+    },
+    {
+      "from": "N013",
+      "to": "CAP_CHECKER",
+      "type": "informs",
+      "reason": "N013 形成文档检查器/测试（能力节点 scope 见 CAP_CHECKER）"
+    },
+    {
+      "from": "N015",
+      "to": "R_CHECK",
+      "type": "supports",
+      "reason": "N015 活动结果对应 R_CHECK（SUPPORTED 限九类/固定快照）"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N014",
+      "type": "informs",
+      "reason": "基线 v1 依据治理/证据规则固定参照需求引出（委方/经理裁决 REPORTED）"
+    },
+    {
+      "from": "C_N006",
+      "to": "N016",
+      "type": "informs",
+      "reason": "N016 复核 N006 对“自主”的删除与原始文本/委方表态"
+    },
+    {
+      "from": "N016",
+      "to": "N017",
+      "type": "derives",
+      "reason": "N016 入口不一致 PARTIAL 引出 N017 修复"
+    },
+    {
+      "from": "N017",
+      "to": "C_DEF",
+      "type": "returns_to",
+      "reason": "N017 恢复自主+出处双维度并建基线 v2，返回定义"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N018",
+      "type": "informs",
+      "reason": "N018 由委方节点/主线关系纠正与旧治理 MAINLINE/BRANCH 重置事实引出"
+    },
+    {
+      "from": "N018",
+      "to": "E_N019",
+      "type": "informs",
+      "reason": "N019 纠正 N018 地图把系统历史标 non_science_history；关系为纠正候选"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N023",
+      "type": "informs",
+      "reason": "N023 由委方 science 资产层/交互文档要求与上游 MW-001 经验引出（候选）"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N024",
+      "type": "informs",
+      "reason": "N024 由远端 MW-001 handoff 任务与根入口不一致引出（候选）"
+    },
+    {
+      "from": "N024",
+      "to": "N025",
+      "type": "derives",
+      "reason": "N024 复核/结果指出 STRUCTURE 未定义 handoffs/，N025 补职责"
+    },
+    {
+      "from": "N024",
+      "to": "N029",
+      "type": "informs",
+      "reason": "N029 修正 N024/N027 索引状态滞后协议（N027 为任务非节点）"
+    },
+    {
+      "from": "N029",
+      "to": "E_N030",
+      "type": "informs",
+      "reason": "N030 与 N029 未决基线 v5 漂移/地图缺项/关系未闭合相关（候选）"
+    },
+    {
+      "from": "N033",
+      "to": "N034",
+      "type": "derives",
+      "reason": "N033 设计 E1–E6 核验矩阵/因果干预要求引出 N034"
+    },
+    {
+      "from": "N034",
+      "to": "N035",
+      "type": "derives",
+      "reason": "N034 受控闭环结果与委方“思维过程”澄清引出 N035"
+    },
+    {
+      "from": "N042",
+      "to": "N043",
+      "type": "derives",
+      "reason": "N043 执行 N042 RESULT/CURRENT_POSITION 候选 A：历史迁入地图/网络"
+    },
+    {
+      "from": "N043",
+      "to": "N044",
+      "type": "derives",
+      "reason": "N044 由 N043 审计与 N044 handoff 引出消费验证/缺口审计"
+    },
+    {
+      "from": "N044",
+      "to": "N045",
+      "type": "derives",
+      "reason": "N045 执行 N044 RESULT/REVIEW：核验 3 项阻塞修正并实施状态语义"
+    },
+    {
+      "from": "N045",
+      "to": "N046",
+      "type": "derives",
+      "reason": "N046 执行 N045 RESULT/REVIEW 下一步：N009 缺口与非法状态测试"
+    },
+    {
+      "from": "N046",
+      "to": "N047",
+      "type": "derives",
+      "reason": "N047 执行 N046 RESULT/REVIEW 下一步：剩余历史活动迁移"
+    },
+    {
+      "from": "N047",
+      "to": "N048",
+      "type": "derives",
+      "reason": "N048 执行 N047 下一步：N043–N047 迁入网络与 PROJECT_MAP 覆盖"
+    },
+    {
+      "from": "N048",
+      "to": "N049",
+      "type": "derives",
+      "reason": "N049 执行 N048/N044 建议：I1 开放候选生成/PR001 消融试验"
+    },
+    {
+      "from": "N049",
+      "to": "N050",
+      "type": "derives",
+      "reason": "N050 修正 N049 两个方法缺陷并严格复制 4 会话试验"
+    },
+    {
+      "from": "N049",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N049 I1 4 会话均选 Q_E6B 开放窗口、出处随消融变；严格逐候选判据未满足→INCONCLUSIVE"
+    },
+    {
+      "from": "N050",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N050 I1 4 会话各 3 可操作候选、目标不变/出处敏感；E6b 仍 partial，不构成 met"
+    }
+  ],
+  "branches": [
+    {
+      "id": "B_MAIN",
+      "title": "科学演化系统自身机制/证据/能力演化主线",
+      "status": "active",
+      "origin_refs": [
+        "ROOT"
+      ],
+      "reason": "从根初衷出发定义、治理、经验检验与机制原型",
+      "node_refs": [
+        "Q_DEF",
+        "C_DEF",
+        "Q_GOV",
+        "C_GOV",
+        "Q_CHECK",
+        "R_CHECK",
+        "Q_PR001",
+        "R_PR001",
+        "Q_METHOD",
+        "R_METHOD",
+        "N032",
+        "N033",
+        "N036",
+        "N037",
+        "N038",
+        "N039",
+        "N040",
+        "N041",
+        "N042",
+        "N001",
+        "N002",
+        "N003",
+        "N023",
+        "N025",
+        "N029",
+        "N034",
+        "N035",
+        "N043",
+        "N044",
+        "N045",
+        "N046",
+        "N047",
+        "N048",
+        "N049",
+        "N050"
+      ]
+    },
+    {
+      "id": "B_PROV",
+      "title": "出处/自主性修订分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_DEF"
+      ],
+      "reason": "N004/N005 未通过，N006 修复 E4/E6/盲评/勘误",
+      "node_refs": [
+        "E_N004",
+        "E_N005",
+        "C_N006",
+        "N016",
+        "N017"
+      ]
+    },
+    {
+      "id": "B_HASH",
+      "title": "哈希证据模板修复分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N007 模板缺口停止，N008 修复模板并强制哈希证据",
+      "node_refs": [
+        "E_N007",
+        "C_N008"
+      ]
+    },
+    {
+      "id": "B_MAP",
+      "title": "关系图/入口修订分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N019/N020/N021 连续 PARTIAL，N022 修复；N030 线归属阻断后 N031 修正并建 v6",
+      "node_refs": [
+        "E_N019",
+        "E_N020",
+        "E_N021",
+        "C_N022",
+        "E_N030",
+        "C_N031"
+      ]
+    },
+    {
+      "id": "B_E6B",
+      "title": "E6b 自主后继生成与选择",
+      "status": "open_partial",
+      "origin_refs": [
+        "ROOT",
+        "C_DEF"
+      ],
+      "reason": "尚无开放式候选生成/无前史窗口验证；E6b 仅 partial",
+      "node_refs": [
+        "Q_E6B"
+      ]
+    },
+    {
+      "id": "B_DOMAIN",
+      "title": "GAP-01 真实领域/外部数据应用",
+      "status": "not_started",
+      "origin_refs": [
+        "ROOT"
+      ],
+      "reason": "PR001 是固定合成数据；N039 非真实领域迁移；真实领域线未开始",
+      "node_refs": [
+        "Q_DOMAIN"
+      ]
+    },
+    {
+      "id": "B_OPEN",
+      "title": "拒绝性判断与修订开放性分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N009 修订开放性/拒绝性判断规则，返回到治理 §6.4/模板",
+      "node_refs": [
+        "N009"
+      ]
+    }
+  ],
+  "current_position": {
+    "mainline": "L001 科学演化系统自身机制/证据/能力演化",
+    "summary": "已有定义/治理/证据骨架、N001–N050 历史活动/过程、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N050 近期迁移与 E6b I1 限域试验（N050 SUPPORTED 仅限 I1）；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N051 自身、工具清单、lifecycle 与部分分支归属。",
+    "open_questions": [
+      "Q_E6B",
+      "Q_DOMAIN"
+    ],
+    "refuted_paths": [
+      "R_PR001"
+    ],
+    "stopped_paths": [
+      "E_N004",
+      "E_N005",
+      "E_N007",
+      "E_N019",
+      "E_N020",
+      "E_N021",
+      "E_N030"
+    ],
+    "verified_capabilities": [
+      "CAP_CHECKER",
+      "CAP_N026",
+      "CAP_N039"
+    ],
+    "prototype_capabilities": [],
+    "source_refs": [
+      "3f375c076480e4b80e4eb600028c309f7ba2918a:CURRENT.md#sha256:748950d3ef2fd6a4dc1558512127fdde14a6b6142b9f5846452c63e2ec74aea2",
+      "3f375c076480e4b80e4eb600028c309f7ba2918a:PROJECT_MAP.md#sha256:bc6fa1996d0171980eb86634c736485e1911e0656177ffe4db189cbdbbeb404c",
+      "3f375c076480e4b80e4eb600028c309f7ba2918a:BASELINE.md#sha256:c75ddc6b5954354959fbf92024577bb2a23175e48f76446b4e5484d9ec66f616",
+      "bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/RESULT.md#sha256:5f5f50dfdb9c25c46c0973359992f399677c747f427f8067e0084c97acf50fdf",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N050-e6b-strict-open-generation-replication/RESULT.md#sha256:d1a01269decbd2ebbe123d8348fc8d7ed7e2885bffc30a5d9e67bb863323146c",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N050-e6b-strict-open-generation-replication/REVIEW.md#sha256:d90e092cd66f93400d7d00e4209083ca7fb006a73fd40e2a2a35ac6e3cef32ff",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N051-recent-n048-n050-network-map-migration/RESULT.md#sha256:2d8475df1a4d2cd0029b3fda1f1e179c696275b7373fe2b81a972f6ccabe8036",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N051-recent-n048-n050-network-map-migration/REVIEW.md#sha256:e1bb0a6aa1a8c6acd81799a3e4c857c948cb25434260c8f546629648f245ff09"
+    ]
+  }
+}

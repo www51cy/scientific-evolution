@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "version": "0.8",
+    "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
+    "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs",
+    "known_gaps": [
+      "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；未覆盖节点不补造",
+      "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验，未证明 E6b met/I2；无开放候选/无前史窗口/目标敏感验证",
+      "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
+      "N051 自身未入网/地图；N042/N044/N049/N050 审计/试验非阻塞注记保留；N015/N040/N041 工具未入能力清单",
+      "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "ROOT",
+      "kind": "intent",
+      "title": "根初衷",
+      "status": "active",
+      "statement": "从空白开始，建设一个能够自主、持续实现科学演化的系统。"
+    },
+    {
+      "id": "Q_DEF",
+      "kind": "question",
+      "title": "什么是科学演化？",
+      "status": "answered"
+    },
+    {
+      "id": "C_DEF",
+      "kind": "conclusion",
+      "title": "操作定义 E1–E6/E6a/E6b 与修订原则",
+      "status": "supported"
+    },
+    {
+      "id": "Q_GOV",
+      "kind": "question",
+      "title": "如何使科学演化可核验、可修订并保留失败？",
+      "status": "answered"
+    },
+    {
+      "id": "C_GOV",
+      "kind": "conclusion",
+      "title": "治理、固定证据、拒绝性规则与基线 v7",
+      "status": "supported"
+    },
+    {
+      "id": "Q_CHECK",
+      "kind": "question",
+      "title": "文档检查器能检出哪些缺陷？",
+      "status": "answered"
+    },
+    {
+      "id": "E_CHECK",
+      "kind": "experiment",
+      "title": "N015 固定快照九类缺陷注入",
+      "status": "completed",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "固定快照 9fa5214 九类缺陷检查器边界（D1–D5 检出、D6–D9 未检出）"
+    },
+    {
+      "id": "R_CHECK",
+      "kind": "result",
+      "title": "D1–D5 检出、D6–D9 未检出；SUPPORTED 限九类/固定快照",
+      "status": "supported_limited",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "同 E_CHECK：固定快照九类缺陷检查器边界结果节点"
+    },
+    {
+      "id": "Q_PR001",
+      "kind": "question",
+      "title": "PR001 观测臂按 C 做 OLS 调整能否复现随机化基准？",
+      "status": "answered"
+    },
+    {
+      "id": "E_PR001",
+      "kind": "experiment",
+      "title": "N026 PR001 固定数据 OLS 调整",
+      "status": "completed",
+      "engineering_status": "PASS",
+      "scientific_status": "REFUTED",
+      "scope": "PR001 固定合成数据 OLS 调整检验（阴性保留）"
+    },
+    {
+      "id": "R_PR001",
+      "kind": "result",
+      "title": "REFUTED：调整后 b=-0.554，95%CI[-1.035,-0.073]，与随机化差 0.630>门槛；阴性保留",
+      "status": "refuted",
+      "engineering_status": "PASS",
+      "scientific_status": "REFUTED",
+      "scope": "同 E_PR001：PR001 固定合成数据 OLS 调整检验结果节点"
+    },
+    {
+      "id": "Q_METHOD",
+      "kind": "question",
+      "title": "观测 5 折 CV 能否在候选方法语法中选出优于 crude 的方法？",
+      "status": "answered"
+    },
+    {
+      "id": "E_METHOD",
+      "kind": "experiment",
+      "title": "N039 PR001 固定数据候选方法选择",
+      "status": "completed",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "PR001 固定合成数据、有限方法语法、5 折 CV 与随机化留出"
+    },
+    {
+      "id": "R_METHOD",
+      "kind": "result",
+      "title": "SUPPORTED 限 PR001：选 ols_add，误差0.630<crude1.011，仍远未接近随机化0.076",
+      "status": "supported_limited",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "同 E_METHOD：PR001 固定数据方法选择结果节点"
+    },
+    {
+      "id": "Q_E6B",
+      "kind": "question",
+      "title": "系统能否依据自身结果/缺口生成并选择非平凡后继（E6b）？",
+      "status": "open_partial"
+    },
+    {
+      "id": "Q_DOMAIN",
+      "kind": "question",
+      "title": "真实领域/外部数据应用（GAP-01）是否开始？",
+      "status": "open_not_started"
+    },
+    {
+      "id": "E_N004",
+      "kind": "experiment",
+      "title": "N004 出处/自主性修订首轮未通过",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N004 出处/自主性修订首轮；复核未通过按预算停止"
+    },
+    {
+      "id": "E_N005",
+      "kind": "experiment",
+      "title": "N005 修复未彻底，PARTIAL 停止",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N005 修复未彻底；复核未通过按预算停止"
+    },
+    {
+      "id": "C_N006",
+      "kind": "conclusion",
+      "title": "N006 完成 E4/E6/盲评/勘误修复",
+      "status": "corrected",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N006 E4/E6/盲评/ERRATA 修复"
+    },
+    {
+      "id": "E_N007",
+      "kind": "experiment",
+      "title": "N007 哈希规则核心通过但模板缺口，PARTIAL",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N007 哈希规则核心通过但模板缺口；复核未通过停止"
+    },
+    {
+      "id": "C_N008",
+      "kind": "conclusion",
+      "title": "N008 修复模板哈希字段，强制证据绑定",
+      "status": "corrected",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N008 模板哈希字段修复"
+    },
+    {
+      "id": "E_N019",
+      "kind": "experiment",
+      "title": "N019 地图自身演化修订未通过",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N019 地图自身演化字段/入口修订未通过"
+    },
+    {
+      "id": "E_N020",
+      "kind": "experiment",
+      "title": "N020 地图证据字段/入口修复未通过",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N020 地图证据字段/入口修复未通过"
+    },
+    {
+      "id": "E_N021",
+      "kind": "experiment",
+      "title": "N021 残留入口矛盾修复未通过",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N021 残留入口矛盾修复未通过"
+    },
+    {
+      "id": "C_N022",
+      "kind": "conclusion",
+      "title": "N022 统一入口并建立基线 v4",
+      "status": "corrected",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N022 入口状态统一并建立基线 v4"
+    },
+    {
+      "id": "E_N030",
+      "kind": "experiment",
+      "title": "N030 地图补登记/基线 v6 因线归属冲突被复核阻断",
+      "status": "stopped_partial",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "N030 地图补登记/基线 v6 因线归属冲突被复核阻断"
+    },
+    {
+      "id": "C_N031",
+      "kind": "conclusion",
+      "title": "N031 修正 N025/N029 归属并建立基线 v6",
+      "status": "corrected",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N031 修正线归属并建立基线 v6"
+    },
+    {
+      "id": "CAP_CHECKER",
+      "kind": "capability",
+      "title": "文档一致性检查器与测试",
+      "status": "verified_available",
+      "capability_scope": "repo docs consistency checker (not scientific judgment)",
+      "probe_commands": [
+        [
+          "python3",
+          "-B",
+          "tools/check_docs.py"
+        ],
+        [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "tools.test_check_docs",
+          "-q"
+        ]
+      ]
+    },
+    {
+      "id": "CAP_N026",
+      "kind": "capability",
+      "title": "PR001 固定数据分析脚本",
+      "status": "verified_available",
+      "capability_scope": "PR001 fixed-data OLS analysis (negative result)",
+      "probe_commands": [
+        [
+          "python3",
+          "-B",
+          "nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py",
+          "--output",
+          "/tmp/n040_n026.json"
+        ]
+      ]
+    },
+    {
+      "id": "CAP_N039",
+      "kind": "capability",
+      "title": "PR001 固定数据候选方法选择脚本",
+      "status": "verified_available",
+      "capability_scope": "PR001 fixed-data method selection (limited)",
+      "probe_commands": [
+        [
+          "python3",
+          "-B",
+          "nodes/N039-pr001-method-selection/run_method_selection.py",
+          "--output",
+          "/tmp/n040_n039.json"
+        ]
+      ]
+    },
+    {
+      "id": "N032",
+      "kind": "experiment",
+      "title": "N032 全项目完整性审计（PARTIAL）",
+      "status": "completed",
+      "summary": "全项目静态审计与派生入口修复；未运行验证/无独立复核；外部委方指令触发",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "全项目完整性审计（运行验证受环境阻塞、无独立复核）"
+    },
+    {
+      "id": "N033",
+      "kind": "conclusion",
+      "title": "N033 运行与自演化设计提案（未采纳）",
+      "status": "completed",
+      "summary": "PASS 限定提案，未采纳为权威；含 I0–I3、E1–E6 矩阵与写入边界",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "运行与自演化设计提案（未采纳 PROPOSAL）"
+    },
+    {
+      "id": "N036",
+      "kind": "conclusion",
+      "title": "N036 一致性合并、九项修订裁决与基线 v7",
+      "status": "completed",
+      "summary": "修复地图/入口一致性、裁决 N033 九项修订、复跑并建 baseline v7",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "一致性合并、N033 九项裁决与基线 v7（治理维护）"
+    },
+    {
+      "id": "N037",
+      "kind": "experiment",
+      "title": "N037 方法/问题选择[MASKED]（受控）",
+      "status": "supported_limited",
+      "summary": "受控布尔环境两候选表示/方法选择与问题选择；SUPPORTED 限域",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "受控方法/问题选择[MASKED]"
+    },
+    {
+      "id": "N038",
+      "kind": "experiment",
+      "title": "N038 全联合变化检测/查询 EIG（合成）",
+      "status": "supported_limited",
+      "summary": "合成二输入/T=10/一次变化；SUPPORTED 限域，切分点准确率 0.5",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "合成全联合变化检测/查询 EIG"
+    },
+    {
+      "id": "N039",
+      "kind": "experiment",
+      "title": "N039 PR001 固定数据方法选择（限域）",
+      "status": "supported_limited",
+      "summary": "PR001 固定合成数据、有限方法语法、5 折 CV；误差仍约 0.63，非真实领域",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "PR001 固定合成数据/有限方法语法方法选择"
+    },
+    {
+      "id": "N040",
+      "kind": "conclusion",
+      "title": "N040 科研推演网络核心、查询与能力清单",
+      "status": "completed",
+      "summary": "建立 network/query/能力探针；PASS 限定工程，非科学能力",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "科研推演网络种子、查询与能力探针（工程限定）"
+    },
+    {
+      "id": "N041",
+      "kind": "experiment",
+      "title": "N041 网络修正、AI 使用与上下文反事实（PARTIAL/INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "修正/反事实生成/两 AI 会话；目标未随消融改变，仅出处变化",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "网络修正/AI 上下文反事实（PR001 消融；目标未变仅出处变化）"
+    },
+    {
+      "id": "N042",
+      "kind": "conclusion",
+      "title": "N042 N001–N041 历史重建证据审计",
+      "status": "completed",
+      "summary": "39 节点活动账、30 关系候选、能力继承/根初衷/当前位置；PASS 限定工程；科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N001–N041 历史重建证据审计（工程限定）"
+    },
+    {
+      "id": "N009",
+      "kind": "conclusion",
+      "title": "N009 修订开放性/拒绝性判断规则",
+      "status": "completed",
+      "summary": "加入暂定判断、拒绝性结论否证/复评条件与复核检查；规则并入治理/模板，返回主线（工程 PASS；科学 N/A）",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "修订开放性/拒绝性判断否证规则（N009 PASS；规则并入 GOVERNANCE §6.4/AGENTS/模板 §11）"
+    },
+    {
+      "id": "N001",
+      "kind": "conclusion",
+      "title": "N001 定义科学演化 E1–E6 与案例",
+      "status": "completed",
+      "summary": "定义 E1–E6/分级/反证与固定案例集；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "定义 E1–E6/案例/规范复核；E5 边缘细化开放"
+    },
+    {
+      "id": "N002",
+      "kind": "conclusion",
+      "title": "N002 从定义推出治理规则",
+      "status": "completed",
+      "summary": "治理：固定证据/两类裁定/修订与失败保留；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "治理：可核验/可修订/保留失败规则"
+    },
+    {
+      "id": "N003",
+      "kind": "conclusion",
+      "title": "N003 顶层目录与子项目职责",
+      "status": "completed",
+      "summary": "顶层目录/子项目职责与证据衔接；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "结构职责；子项目角色 UNKNOWN"
+    },
+    {
+      "id": "N010",
+      "kind": "experiment",
+      "title": "N010 §58 五问评估（PARTIAL/INCONCLUSIVE）",
+      "status": "stopped_partial",
+      "summary": "§58 五问评估；工程 PARTIAL 停止，科学 INCONCLUSIVE",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "§58 五问评估；工程 PARTIAL 停止，科学 INCONCLUSIVE"
+    },
+    {
+      "id": "N011",
+      "kind": "conclusion",
+      "title": "N011 五问评估精度修复（INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "修正评估引用与证据精度；工程 PASS，科学 INCONCLUSIVE（暂不吸收 §58）",
+      "engineering_status": "PASS",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "评估精度修复；§58 暂不直接吸收"
+    },
+    {
+      "id": "N012",
+      "kind": "conclusion",
+      "title": "N012 远端多窗口协作入口",
+      "status": "completed",
+      "summary": "多窗口协作最小入口与协议；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "多窗口协作最小入口/协议"
+    },
+    {
+      "id": "N013",
+      "kind": "conclusion",
+      "title": "N013 默认只读与文档检查器",
+      "status": "completed",
+      "summary": "角色默认只读、文档检查器与测试；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "角色默认只读与文档检查器/测试"
+    },
+    {
+      "id": "N014",
+      "kind": "conclusion",
+      "title": "N014 基线 v1 与升级/回退规则",
+      "status": "completed",
+      "summary": "基线 v1 清单、升级/回退规则与入口同步；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "基线 v1 清单与升级/回退规则"
+    },
+    {
+      "id": "N015",
+      "kind": "experiment",
+      "title": "N015 固定快照九类缺陷注入",
+      "status": "supported_limited",
+      "summary": "固定快照九类缺陷注入：D1–D5 检出/D6–D9 未检出；工程 PASS，科学 SUPPORTED 限九类/固定快照",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "固定快照 9fa5214 九类缺陷检查器检出边界"
+    },
+    {
+      "id": "N016",
+      "kind": "experiment",
+      "title": "N016 自主/E6 修订首轮（PARTIAL）",
+      "status": "stopped_partial",
+      "summary": "恢复自主+出处双维度并拆分 E6；输入/入口不一致导致 PARTIAL 停止",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "自主/E6 修订首轮；入口不一致 PARTIAL 停止"
+    },
+    {
+      "id": "N017",
+      "kind": "conclusion",
+      "title": "N017 双维度修订生效与基线 v2",
+      "status": "completed",
+      "summary": "修复 README/CURRENT 并建基线 v2；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "双维度修订生效/入口同步/基线 v2"
+    },
+    {
+      "id": "N018",
+      "kind": "conclusion",
+      "title": "N018 关系图/线规则与基线 v3",
+      "status": "completed",
+      "summary": "建立关系图/线规则、模板线字段与基线 v3；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "关系图/线规则/模板/基线 v3；历史线归属追溯派生"
+    },
+    {
+      "id": "N023",
+      "kind": "conclusion",
+      "title": "N023 science 资产层与基线 v5",
+      "status": "completed",
+      "summary": "建立 science 资产层、MW-001 RECORDED、科研 CURRENT/HANDOFF 与基线 v5；工程 PASS，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "science 资产层/MW-001 RECORDED/基线 v5"
+    },
+    {
+      "id": "N024",
+      "kind": "conclusion",
+      "title": "N024 远端 handoff 闭环修正",
+      "status": "completed",
+      "summary": "建立 handoffs 入口索引、状态区分与写回约定；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "handoff 入口/状态区分/写回约定（限定）；无节点内 REVIEW，报告在 handoffs/"
+    },
+    {
+      "id": "N025",
+      "kind": "conclusion",
+      "title": "N025 STRUCTURE handoffs/ 职责",
+      "status": "completed",
+      "summary": "在 STRUCTURE 增加 handoffs/ 职责与非替代边界；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "STRUCTURE handoffs/ 职责最小修订（限定）"
+    },
+    {
+      "id": "N029",
+      "kind": "conclusion",
+      "title": "N029 handoff 纯导航状态协议",
+      "status": "completed",
+      "summary": "handoff 纯导航+构造窗口追加消费记录协议；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "handoff 纯导航+构造追加消费协议"
+    },
+    {
+      "id": "N034",
+      "kind": "experiment",
+      "title": "N034 合成因果闭环对照",
+      "status": "supported_limited",
+      "summary": "受控合成因果闭环四臂/反事实；工程 PASS，科学 SUPPORTED 限合成任务",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "合成因果闭环/80 种子/T=20"
+    },
+    {
+      "id": "N035",
+      "kind": "experiment",
+      "title": "N035 思维/自修订[MASKED]",
+      "status": "supported_limited",
+      "summary": "受控布尔思维/自修订[MASKED]；工程 PASS，科学 SUPPORTED 限受控[MASKED]",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "受控布尔思维/自修订[MASKED]"
+    },
+    {
+      "id": "N043",
+      "kind": "conclusion",
+      "title": "N043 N036–N042 历史迁入地图与网络",
+      "status": "completed",
+      "summary": "N036–N042 活动节点迁入地图/网络、测试与入口同步；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N036–N042 历史迁入 PROJECT_MAP/科研推演网络（限定工程）"
+    },
+    {
+      "id": "N044",
+      "kind": "conclusion",
+      "title": "N044 历史网络消费验证与缺口审计",
+      "status": "completed",
+      "summary": "I1 独立上下文消费验证/缺口审计/提案；工程 PARTIAL（复核 1/1 PARTIAL，修正未再复核），科学 N/A；非 I2",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "N/A",
+      "scope": "独立上下文消费验证与剩余缺口审计；复核 1/1 PARTIAL，3 阻塞修正未再复核；消费验证仅 I1"
+    },
+    {
+      "id": "N045",
+      "kind": "conclusion",
+      "title": "N045 N044 核验与状态语义最小实施",
+      "status": "completed",
+      "summary": "核验 N044 3 项阻塞修正；30 节点新增状态字段/枚举校验/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N044 阻塞修正核验与状态语义最小实施（engineering/scientific/scope；lifecycle 未实施）"
+    },
+    {
+      "id": "N046",
+      "kind": "conclusion",
+      "title": "N046 N009 迁移与非法状态测试",
+      "status": "completed",
+      "summary": "N009 节点/边/分支迁入；非法状态字段自动化测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N009 历史迁入与非法状态字段测试补强"
+    },
+    {
+      "id": "N047",
+      "kind": "conclusion",
+      "title": "N047 剩余历史活动迁入网络",
+      "status": "completed",
+      "summary": "18 历史活动节点/28 最小边/分支引用/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "剩余 18 个历史活动迁入网络（最小连接边/状态字段）"
+    },
+    {
+      "id": "N048",
+      "kind": "conclusion",
+      "title": "N048 N043–N047 历史迁入与地图覆盖",
+      "status": "completed",
+      "summary": "N043–N047 活动/边/地图覆盖/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N043–N047 迁入网络与 PROJECT_MAP 覆盖更新（工程限定）"
+    },
+    {
+      "id": "N049",
+      "kind": "conclusion",
+      "title": "N049 开放生成/消融 E6b 试验（PARTIAL/INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "I1 4 会话各 3 候选/均选 Q_E6B 开放窗口/出处随消融变；严格四项判据未满足；工程 PARTIAL、科学 INCONCLUSIVE",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "I1 4 会话开放生成/消融；复核 PARTIAL；原始输出后补；严格逐候选判据未满足"
+    },
+    {
+      "id": "N050",
+      "kind": "conclusion",
+      "title": "N050 E6b 严格复制试验（PASS/SUPPORTED 限 I1）",
+      "status": "completed",
+      "summary": "I1 4 会话各 3 可操作候选/均选 Q_E6B 开放窗口/出处随消融变；工程 PASS 限定；E6b 未 met",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED",
+      "scope": "仅 I1 4 会话/预注册四项可操作判据；分类 provenance_sensitive_only；E6b 仍 partial"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ROOT",
+      "to": "Q_DEF",
+      "type": "expands",
+      "reason": "根目标要求先定义科学演化"
+    },
+    {
+      "from": "ROOT",
+      "to": "Q_E6B",
+      "type": "expands",
+      "reason": "根目标第二要求：自主生成/选择后继"
+    },
+    {
+      "from": "ROOT",
+      "to": "Q_DOMAIN",
+      "type": "expands",
+      "reason": "根目标需要真实领域落地"
+    },
+    {
+      "from": "Q_DEF",
+      "to": "C_DEF",
+      "type": "supports",
+      "reason": "定义/操作化结果"
+    },
+    {
+      "from": "C_DEF",
+      "to": "Q_GOV",
+      "type": "derives",
+      "reason": "从定义推出治理/证据要求"
+    },
+    {
+      "from": "Q_GOV",
+      "to": "C_GOV",
+      "type": "supports",
+      "reason": "治理与固定证据基线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "Q_CHECK",
+      "type": "derives",
+      "reason": "治理需要检查器边界经验证据"
+    },
+    {
+      "from": "Q_CHECK",
+      "to": "E_CHECK",
+      "type": "expands",
+      "reason": "缺陷注入检验"
+    },
+    {
+      "from": "E_CHECK",
+      "to": "R_CHECK",
+      "type": "supports",
+      "reason": "固定快照结果"
+    },
+    {
+      "from": "C_DEF",
+      "to": "Q_PR001",
+      "type": "derives",
+      "reason": "将定义应用于 PR001 固定证据"
+    },
+    {
+      "from": "Q_PR001",
+      "to": "E_PR001",
+      "type": "expands",
+      "reason": "预注册 OLS 调整实验"
+    },
+    {
+      "from": "E_PR001",
+      "to": "R_PR001",
+      "type": "supports",
+      "reason": "阴性结果 REFUTED"
+    },
+    {
+      "from": "R_PR001",
+      "to": "Q_METHOD",
+      "type": "derives",
+      "reason": "N026 失败/稀疏重叠引出方法选择后继"
+    },
+    {
+      "from": "Q_METHOD",
+      "to": "E_METHOD",
+      "type": "expands",
+      "reason": "观测 CV 方法选择实验"
+    },
+    {
+      "from": "E_METHOD",
+      "to": "R_METHOD",
+      "type": "supports",
+      "reason": "SUPPORTED limited PR001"
+    },
+    {
+      "from": "R_METHOD",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "仅固定候选语法内方法选择，未检验开放生成/E6b"
+    },
+    {
+      "from": "C_DEF",
+      "to": "E_N004",
+      "type": "derives",
+      "reason": "出处/自主性修订尝试"
+    },
+    {
+      "from": "E_N004",
+      "to": "E_N005",
+      "type": "leads_to",
+      "reason": "N004 PARTIAL 停止后 N005 修复"
+    },
+    {
+      "from": "E_N005",
+      "to": "C_N006",
+      "type": "corrects",
+      "reason": "N006 完成修复"
+    },
+    {
+      "from": "C_N006",
+      "to": "C_DEF",
+      "type": "returns_to",
+      "reason": "修复结果返回定义/主线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "E_N007",
+      "type": "derives",
+      "reason": "哈希证据模板修复尝试"
+    },
+    {
+      "from": "E_N007",
+      "to": "C_N008",
+      "type": "corrects",
+      "reason": "N008 修复模板"
+    },
+    {
+      "from": "C_N008",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "规则返回治理/主线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "E_N019",
+      "type": "derives",
+      "reason": "关系图自身演化修订尝试"
+    },
+    {
+      "from": "E_N019",
+      "to": "E_N020",
+      "type": "leads_to",
+      "reason": "N019 PARTIAL 后 N020 修复"
+    },
+    {
+      "from": "E_N020",
+      "to": "E_N021",
+      "type": "leads_to",
+      "reason": "N020 PARTIAL 后 N021 修复"
+    },
+    {
+      "from": "E_N021",
+      "to": "C_N022",
+      "type": "corrects",
+      "reason": "N022 统一入口并建基线 v4"
+    },
+    {
+      "from": "C_N022",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "入口/地图修复返回主线"
+    },
+    {
+      "from": "C_GOV",
+      "to": "E_N030",
+      "type": "derives",
+      "reason": "地图补登记/基线 v6 尝试"
+    },
+    {
+      "from": "E_N030",
+      "to": "C_N031",
+      "type": "corrects",
+      "reason": "N031 修正线归属并建 v6"
+    },
+    {
+      "from": "C_N031",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "修复返回治理/主线"
+    },
+    {
+      "from": "C_N031",
+      "to": "N032",
+      "type": "informs",
+      "reason": "N032 全项目审计覆盖 N030/N031 遗留地图/入口/关系缺口；外部委方指令触发（候选，非单一因果）"
+    },
+    {
+      "from": "N032",
+      "to": "N033",
+      "type": "derives",
+      "reason": "N032 审计下一步与 N028 缺口引出 N033 设计提案"
+    },
+    {
+      "from": "N032",
+      "to": "N036",
+      "type": "derives",
+      "reason": "N032 审计下一步与远端审计 D1–D4 引出 N036 合并修复/基线 v7"
+    },
+    {
+      "from": "N033",
+      "to": "N036",
+      "type": "informs",
+      "reason": "N036 消费并裁决 N033 九项修订，未采纳设计为权威"
+    },
+    {
+      "from": "N036",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "N036 建基线 v7 并修复地图/入口一致性，成果回流治理上下文"
+    },
+    {
+      "from": "N036",
+      "to": "N037",
+      "type": "derives",
+      "reason": "N036 下一步：停止纯治理、推进多候选问题/表示/方法选择"
+    },
+    {
+      "from": "N037",
+      "to": "N038",
+      "type": "derives",
+      "reason": "N037 审计指出固定切换/边际 EIG 耦合，引出全联合变化检测"
+    },
+    {
+      "from": "N038",
+      "to": "N039",
+      "type": "derives",
+      "reason": "N038 审计下一步：拆分 A/B、优先 PR001 固定阴性证据"
+    },
+    {
+      "from": "N039",
+      "to": "R_METHOD",
+      "type": "supports",
+      "reason": "N039 活动结果节点；SUPPORTED 限 PR001 固定数据"
+    },
+    {
+      "from": "N039",
+      "to": "N040",
+      "type": "derives",
+      "reason": "N039 审计建议停止 PR001 微调并拆 A/B；委方科研推演网络定义为并行决定性外部输入（候选）"
+    },
+    {
+      "from": "N040",
+      "to": "N041",
+      "type": "derives",
+      "reason": "N040 结果下一步：修正网络、AI 使用与上下文反事实"
+    },
+    {
+      "from": "N040",
+      "to": "CAP_CHECKER",
+      "type": "informs",
+      "reason": "N040 登记文档检查器/测试能力并探针运行（scope 见能力节点）"
+    },
+    {
+      "from": "N040",
+      "to": "CAP_N026",
+      "type": "informs",
+      "reason": "N040 登记 PR001 OLS 脚本能力并探针运行（scope 见能力节点）"
+    },
+    {
+      "from": "N040",
+      "to": "CAP_N039",
+      "type": "informs",
+      "reason": "N040 登记 PR001 方法选择脚本能力并探针运行（scope 见能力节点）"
+    },
+    {
+      "from": "N041",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N041 两 AI 会话均选 Q_E6B 但仅出处变化；INCONCLUSIVE，未推进 E6b"
+    },
+    {
+      "from": "N041",
+      "to": "N042",
+      "type": "informs",
+      "reason": "N041 PARTIAL/INCONCLUSIVE 与远端审计任务交接历史重建审计"
+    },
+    {
+      "from": "N042",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N042 审计确认 E6b 仍 partial，缺开放候选/无前史窗口验证"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N009",
+      "type": "informs",
+      "reason": "治理 §6.1 已有可修订原则（N009 预注册 §1）；N009 由会话执行错误/委方指出触发（REPORTED），补拒绝性判断执行约束"
+    },
+    {
+      "from": "N009",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "N009 将暂定判断/拒绝性结论否证与复评规则并入 GOVERNANCE §6.4/AGENTS/模板 §11，返回治理主线"
+    },
+    {
+      "from": "ROOT",
+      "to": "N001",
+      "type": "expands",
+      "reason": "根目标要求定义科学演化（N001）"
+    },
+    {
+      "from": "N001",
+      "to": "C_DEF",
+      "type": "supports",
+      "reason": "N001 定义/案例集支持操作定义 C_DEF"
+    },
+    {
+      "from": "N001",
+      "to": "N002",
+      "type": "informs",
+      "reason": "N001 定义 E1–E6 作为治理输入"
+    },
+    {
+      "from": "N002",
+      "to": "C_GOV",
+      "type": "supports",
+      "reason": "N002 治理规则支持 C_GOV"
+    },
+    {
+      "from": "N001",
+      "to": "N003",
+      "type": "informs",
+      "reason": "N003 由定义与治理推出结构职责"
+    },
+    {
+      "from": "N002",
+      "to": "N003",
+      "type": "informs",
+      "reason": "N003 由治理推出目录/证据职责"
+    },
+    {
+      "from": "N009",
+      "to": "N010",
+      "type": "informs",
+      "reason": "N010 评估沿用 N009 §6.4 可推翻拒绝条件"
+    },
+    {
+      "from": "N010",
+      "to": "N011",
+      "type": "derives",
+      "reason": "N010 引用/证据精度 PARTIAL 引出 N011 修复"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N012",
+      "type": "informs",
+      "reason": "N012 由上游多窗口经验（REPORTED）与当前协作入口缺口引出（候选，非单一因果）"
+    },
+    {
+      "from": "N012",
+      "to": "N013",
+      "type": "derives",
+      "reason": "N012 复核角色默认只读缺口 + 文档漂移引出 N013"
+    },
+    {
+      "from": "N013",
+      "to": "N015",
+      "type": "derives",
+      "reason": "N013 检查器覆盖缺口引出 N015 固定快照缺陷注入"
+    },
+    {
+      "from": "N013",
+      "to": "CAP_CHECKER",
+      "type": "informs",
+      "reason": "N013 形成文档检查器/测试（能力节点 scope 见 CAP_CHECKER）"
+    },
+    {
+      "from": "N015",
+      "to": "R_CHECK",
+      "type": "supports",
+      "reason": "N015 活动结果对应 R_CHECK（SUPPORTED 限九类/固定快照）"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N014",
+      "type": "informs",
+      "reason": "基线 v1 依据治理/证据规则固定参照需求引出（委方/经理裁决 REPORTED）"
+    },
+    {
+      "from": "C_N006",
+      "to": "N016",
+      "type": "informs",
+      "reason": "N016 复核 N006 对“自主”的删除与原始文本/委方表态"
+    },
+    {
+      "from": "N016",
+      "to": "N017",
+      "type": "derives",
+      "reason": "N016 入口不一致 PARTIAL 引出 N017 修复"
+    },
+    {
+      "from": "N017",
+      "to": "C_DEF",
+      "type": "returns_to",
+      "reason": "N017 恢复自主+出处双维度并建基线 v2，返回定义"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N018",
+      "type": "informs",
+      "reason": "N018 由委方节点/主线关系纠正与旧治理 MAINLINE/BRANCH 重置事实引出"
+    },
+    {
+      "from": "N018",
+      "to": "E_N019",
+      "type": "informs",
+      "reason": "N019 纠正 N018 地图把系统历史标 non_science_history；关系为纠正候选"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N023",
+      "type": "informs",
+      "reason": "N023 由委方 science 资产层/交互文档要求与上游 MW-001 经验引出（候选）"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N024",
+      "type": "informs",
+      "reason": "N024 由远端 MW-001 handoff 任务与根入口不一致引出（候选）"
+    },
+    {
+      "from": "N024",
+      "to": "N025",
+      "type": "derives",
+      "reason": "N024 复核/结果指出 STRUCTURE 未定义 handoffs/，N025 补职责"
+    },
+    {
+      "from": "N024",
+      "to": "N029",
+      "type": "informs",
+      "reason": "N029 修正 N024/N027 索引状态滞后协议（N027 为任务非节点）"
+    },
+    {
+      "from": "N029",
+      "to": "E_N030",
+      "type": "informs",
+      "reason": "N030 与 N029 未决基线 v5 漂移/地图缺项/关系未闭合相关（候选）"
+    },
+    {
+      "from": "N033",
+      "to": "N034",
+      "type": "derives",
+      "reason": "N033 设计 E1–E6 核验矩阵/因果干预要求引出 N034"
+    },
+    {
+      "from": "N034",
+      "to": "N035",
+      "type": "derives",
+      "reason": "N034 受控闭环结果与委方“思维过程”澄清引出 N035"
+    },
+    {
+      "from": "N042",
+      "to": "N043",
+      "type": "derives",
+      "reason": "N043 执行 N042 RESULT/CURRENT_POSITION 候选 A：历史迁入地图/网络"
+    },
+    {
+      "from": "N043",
+      "to": "N044",
+      "type": "derives",
+      "reason": "N044 由 N043 审计与 N044 handoff 引出消费验证/缺口审计"
+    },
+    {
+      "from": "N044",
+      "to": "N045",
+      "type": "derives",
+      "reason": "N045 执行 N044 RESULT/REVIEW：核验 3 项阻塞修正并实施状态语义"
+    },
+    {
+      "from": "N045",
+      "to": "N046",
+      "type": "derives",
+      "reason": "N046 执行 N045 RESULT/REVIEW 下一步：N009 缺口与非法状态测试"
+    },
+    {
+      "from": "N046",
+      "to": "N047",
+      "type": "derives",
+      "reason": "N047 执行 N046 RESULT/REVIEW 下一步：剩余历史活动迁移"
+    },
+    {
+      "from": "N047",
+      "to": "N048",
+      "type": "derives",
+      "reason": "N048 执行 N047 下一步：N043–N047 迁入网络与 PROJECT_MAP 覆盖"
+    },
+    {
+      "from": "N048",
+      "to": "N049",
+      "type": "derives",
+      "reason": "N049 执行 N048/N044 建议：I1 开放候选生成/PR001 消融试验"
+    },
+    {
+      "from": "N049",
+      "to": "N050",
+      "type": "derives",
+      "reason": "N050 修正 N049 两个方法缺陷并严格复制 4 会话试验"
+    },
+    {
+      "from": "N049",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N049 I1 4 会话均选 Q_E6B 开放窗口、出处随消融变；严格逐候选判据未满足→INCONCLUSIVE"
+    },
+    {
+      "from": "N050",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N050 I1 4 会话各 3 可操作候选、目标不变/出处敏感；E6b 仍 partial，不构成 met"
+    }
+  ],
+  "branches": [
+    {
+      "id": "B_MAIN",
+      "title": "科学演化系统自身机制/证据/能力演化主线",
+      "status": "active",
+      "origin_refs": [
+        "ROOT"
+      ],
+      "reason": "从根初衷出发定义、治理、经验检验与机制[MASKED]",
+      "node_refs": [
+        "Q_DEF",
+        "C_DEF",
+        "Q_GOV",
+        "C_GOV",
+        "Q_CHECK",
+        "R_CHECK",
+        "Q_PR001",
+        "R_PR001",
+        "Q_METHOD",
+        "R_METHOD",
+        "N032",
+        "N033",
+        "N036",
+        "N037",
+        "N038",
+        "N039",
+        "N040",
+        "N041",
+        "N042",
+        "N001",
+        "N002",
+        "N003",
+        "N023",
+        "N025",
+        "N029",
+        "N034",
+        "N035",
+        "N043",
+        "N044",
+        "N045",
+        "N046",
+        "N047",
+        "N048",
+        "N049",
+        "N050"
+      ]
+    },
+    {
+      "id": "B_PROV",
+      "title": "出处/自主性修订分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_DEF"
+      ],
+      "reason": "N004/N005 未通过，N006 修复 E4/E6/盲评/勘误",
+      "node_refs": [
+        "E_N004",
+        "E_N005",
+        "C_N006",
+        "N016",
+        "N017"
+      ]
+    },
+    {
+      "id": "B_HASH",
+      "title": "哈希证据模板修复分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N007 模板缺口停止，N008 修复模板并强制哈希证据",
+      "node_refs": [
+        "E_N007",
+        "C_N008"
+      ]
+    },
+    {
+      "id": "B_MAP",
+      "title": "关系图/入口修订分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N019/N020/N021 连续 PARTIAL，N022 修复；N030 线归属阻断后 N031 修正并建 v6",
+      "node_refs": [
+        "E_N019",
+        "E_N020",
+        "E_N021",
+        "C_N022",
+        "E_N030",
+        "C_N031"
+      ]
+    },
+    {
+      "id": "B_E6B",
+      "title": "E6b 自主后继生成与选择",
+      "status": "open_partial",
+      "origin_refs": [
+        "ROOT",
+        "C_DEF"
+      ],
+      "reason": "尚无开放式候选生成/无前史窗口验证；E6b 仅 partial",
+      "node_refs": [
+        "Q_E6B"
+      ]
+    },
+    {
+      "id": "B_DOMAIN",
+      "title": "GAP-01 真实领域/外部数据应用",
+      "status": "not_started",
+      "origin_refs": [
+        "ROOT"
+      ],
+      "reason": "PR001 是固定合成数据；N039 非真实领域迁移；真实领域线未开始",
+      "node_refs": [
+        "Q_DOMAIN"
+      ]
+    },
+    {
+      "id": "B_OPEN",
+      "title": "拒绝性判断与修订开放性分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N009 修订开放性/拒绝性判断规则，返回到治理 §6.4/模板",
+      "node_refs": [
+        "N009"
+      ]
+    }
+  ],
+  "current_position": {
+    "mainline": "L001 科学演化系统自身机制/证据/能力演化",
+    "summary": "已有定义/治理/证据骨架、N001–N050 历史活动/过程、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制[MASKED]、N048–N050 近期迁移与 E6b I1 限域试验（N050 SUPPORTED 仅限 I1）；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N051 自身、工具清单、lifecycle 与部分分支归属。",
+    "open_questions": [
+      "Q_E6B",
+      "Q_DOMAIN"
+    ],
+    "refuted_paths": [
+      "R_PR001"
+    ],
+    "stopped_paths": [
+      "E_N004",
+      "E_N005",
+      "E_N007",
+      "E_N019",
+      "E_N020",
+      "E_N021",
+      "E_N030"
+    ],
+    "verified_capabilities": [
+      "CAP_CHECKER",
+      "CAP_N026",
+      "CAP_N039"
+    ],
+    "prototype_capabilities": []
+  }
+}
