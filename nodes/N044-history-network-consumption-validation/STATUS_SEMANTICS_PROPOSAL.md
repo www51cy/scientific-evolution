@@ -26,7 +26,7 @@
 - **N032/N041 回填示例**（仅示例，未写入）：
   - N032：`lifecycle=completed`，`engineering_status=PARTIAL`，`scientific_status=N/A`。
   - N041：`lifecycle=completed`，`engineering_status=PARTIAL`，`scientific_status=INCONCLUSIVE`，`scope=两 AI 会话/PR001 消融，目标未变仅出处变化`。
-  - N026：`lifecycle=completed`，`engineering_status=PASS`，`scientific_status=REFUTED`，`scope=PR001 固定合成数据`。
+  - `R_PR001`（N026 结果节点；网络无独立 `N026` 活动节点）：`lifecycle=completed`，`engineering_status=PASS`，`scientific_status=REFUTED`，`scope=PR001 固定合成数据`。
   - N039：`lifecycle=completed`，`engineering_status=PASS`，`scientific_status=SUPPORTED_LIMITED`，`scope=PR001 固定合成数据/有限方法语法`。
 
 ## 3. 风险与反证
