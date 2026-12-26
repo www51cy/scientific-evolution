@@ -108,3 +108,14 @@ N060 将 N058/N059 暴露的检查器边界推进到第二轮可区分研究：R
 当前仍未证明：系统能从完整科研推演网络自主恢复科学位置、跨问题实际继承能力、独立生成并选择后继研究、依据结果持续执行多轮研究。E6b 仍 partial，I2 未执行，MW-001 未跨问题复用，GAP-01 未开始；机器网络还未消费 N060。
 
 **当前科学位置：C 线第二轮 N060 已执行并形成受控结果，作者报告为限域支持但待 I1 独立复核；D7 未解决，GAP-04 未关闭，N060 尚未进入机器网络。总体审计 PARTIAL；自主、持续科学演化仍未证明。**
+
+
+## 9. 构造窗口消费记录（N061）
+
+- 消费方：构造窗口（本地仓库 `/root/scientific-evolution`，main）。
+- 消费时间：2026-12-26。
+- 消费内容：
+  - §7.1 已先安排 N060 独立 I1 复核并记录 `REVIEW.md`/`REVISION.md`：复核对象 `e70229c86fc6460955a7f7312ddf01fdf2846a69`，结果 `PARTIAL`（无 BLOCKER/MAJOR；1 MAJOR 预注册 baseline 记录缺失以 post-review `baseline_supplement.json` 补记；2 MINOR/2 NOTE 修订/记录），复核预算 1/1 用尽，N060 维持 `PARTIAL`/科学 `SUPPORTED_LIMITED`（限固定 6 快照/11 注入/候选规则；D7 未解决；规则未采纳；GAP-04 未关闭）。
+  - §7.2 已另立并实施 N061 网络/地图回流：`N060` 节点、`Q_GAP04 --derives--> N060` 与 `N060 --informs--> Q_GAP04` 边、`B_MAIN` 追加、`meta.version 1.1`、`PROJECT_MAP`/README/CURRENT/测试同步（84 节点/113 边/8 分支/7 能力/8 探针；19 网络测试）；固定提交见 N061 预注册 `679386c95c23bd7520ed62062e56730d029c2af3`、产品 `dbb8ed166ad57ef9ffe27f03b4fd4b9820fb492f`、复核/修订 `9a2f7594f0bb441ce8d6f2a27c131012c5362d4f` 及收尾提交。
+  - §7.3 已修正 N060 RESULT 标题与 CURRENT 重复状态（见 N060 `REVISION.md`）；§7.4 C 线下一轮（D7/R9_CONTENT 误报/更大语料/跨仓库、规则采纳）与 B 线 N056 修订复核未在本记录中执行，另立节点。
+  - 状态：未升级 N060 为 PASS、未采纳规则、未关闭 GAP-04、未证明 E6b/I2/自主连续闭环。
