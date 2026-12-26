@@ -55,7 +55,7 @@ git branch --show-current
 
 ## 当前执行入口
 
-- **科学节点状态**：N001–N026、N029–N048 已裁定或按预算停止；当前无实施中节点；N048 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N047 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N046 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N045 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
+- **科学节点状态**：N001–N026、N029–N048 已裁定或按预算停止；N049 实施中；N048 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N047 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N046 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N045 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N044 工程/治理 `PARTIAL`（1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`）；N043 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N041 工程/治理 `PARTIAL`（复核 1/1 轮 PARTIAL，收尾已更正记录但未再复核）、科学/经验 `INCONCLUSIVE`；N042 工程/治理 `PASS`（限定范围，1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N033 设计仅提案未采纳。
 - **协作交接状态**：任务定义、固定结果路径与写回目标见 [`handoffs/README.md`](handoffs/README.md)（纯导航，不维护逐任务状态）及各任务文件；构造窗口消费后在任务文件末尾追加消费记录。读取同一仓库的窗口即可看到任务；不要求自动派发。任务可见不代表另一窗口已实际读取、执行或直接回写。
 - **下一步科学工作**：在有明确角色指派后，从真实问题/缺口（优先 `GAP-02`/未来领域问题）预注册候选线/经验节点；先按 `GOVERNANCE.md` §3 预注册，禁止无出处启动；未获角色指派前窗口默认只读恢复并确认。
 - **下一步协作工作**：按 `HANDOFF.md` 与 `handoffs/README.md` 完成已登记任务的读取、执行、结果提交和后继消费；分别记录每一环节的实际证据，不以文档存在代替实际接力。
@@ -112,3 +112,4 @@ git branch --show-current
 | N046 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N009 历史迁入与非法状态字段校验测试补强（见 [REVIEW](nodes/N046-n009-migration-and-invalid-status-tests/REVIEW.md)、[RESULT](nodes/N046-n009-migration-and-invalid-status-tests/RESULT.md)） |
 | N047 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；剩余历史活动迁入科研推演网络（见 [REVIEW](nodes/N047-remaining-history-network-migration/REVIEW.md)、[RESULT](nodes/N047-remaining-history-network-migration/RESULT.md)） |
 | N048 | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`）；N043–N047 近期历史迁入网络与 PROJECT_MAP 覆盖更新（见 [REVIEW](nodes/N048-recent-history-and-map-coverage/REVIEW.md)、[RESULT](nodes/N048-recent-history-and-map-coverage/RESULT.md)） |
+| N049 | `PENDING`；开放候选生成与关键证据消融的 E6b 上下文试验（I1）（见 [RESULT](nodes/N049-e6b-open-generation-ablation-test/RESULT.md)） |
