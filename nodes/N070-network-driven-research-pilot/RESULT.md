@@ -16,13 +16,13 @@
 
 - 判断：网络当前开放问题与 N062 限制可推导出可检验子问题 **C1（R9_STRONG 是否被伪造 64hex/无关链接绕过）**；若绕过成立，R9_STRONG 仅语法启发式，不能验证来源真实性；若网络位置/候选/回流不可读或第二轮未使用结果，则闭环试点失败。
 - 预注册固定：源快照/哈希、候选集合与排除规则（C3 Q_E6B 无 I2 环境排除；C4 Q_DOMAIN 无外部数据排除；C2 影响较小排除；选 C1）、4 个 README 上游段变体（CLEAN/D9_FAKE/BYPASS_FAKE64/BYPASS_LINK）、成功/失败标准、复核预算 1 轮（I1）、禁止事项。
-- 预注册先于实施；产品提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 预注册先于实施；产品提交：`1df00418784210217d9dd5c6c0e836e4454d7f2b`。
 
 ## 4. 实施与固定引用
 
-- 脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N070-network-driven-research-pilot/run_pilot.py#sha256:6bbd3a85202c07dae57e12b544c8ab58ad9db1402d45be9c785e580a79bcd72c`
-- 机器结果：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N070-network-driven-research-pilot/results.json#sha256:cf2c394c375e266d6dc808196ddaf223c6a411949672d77815f51b80b99bf373`
-- 报告：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N070-network-driven-research-pilot/EXPERIMENT.md#sha256:8f2b67b7fa3961d01ae05589c7df80f6ad6283b9f18e9eea24c5d263a7601f7c`
+- 脚本：`1df00418784210217d9dd5c6c0e836e4454d7f2b:nodes/N070-network-driven-research-pilot/run_pilot.py#sha256:6bbd3a85202c07dae57e12b544c8ab58ad9db1402d45be9c785e580a79bcd72c`
+- 机器结果：`1df00418784210217d9dd5c6c0e836e4454d7f2b:nodes/N070-network-driven-research-pilot/results.json#sha256:cf2c394c375e266d6dc808196ddaf223c6a411949672d77815f51b80b99bf373`
+- 报告：`1df00418784210217d9dd5c6c0e836e4454d7f2b:nodes/N070-network-driven-research-pilot/EXPERIMENT.md#sha256:8f2b67b7fa3961d01ae05589c7df80f6ad6283b9f18e9eea24c5d263a7601f7c`
 - 固定工具/证据：`5bb871bc090e86ddba5e5b444fff374c8992898f:science/network/query.py#sha256:2ffd5080d6699a5f4bdd017f80509106d4400b09b4af9472becacb71dcd148d9`；`5bb871bc090e86ddba5e5b444fff374c8992898f:science/network/network.json#sha256:7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8`；N062 规则脚本 `5bb871bc090e86ddba5e5b444fff374c8992898f:nodes/N062-q-gap04-boundaries-study/run_boundaries_study.py#sha256:60700e2bb564c02ea91ce9c80704243b03a42aab01a8480f9fc315f08078ef25`。
 
 ## 5. 实际结果与直接证据
