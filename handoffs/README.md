@@ -17,6 +17,7 @@
 | N024–N026 独立接续审查 | [任务说明](N024-N026-independent-consumption.md)，原任务登记 `2615a0f8eabdcd4edafb9a56d5812eca32a96327` | [执行窗口结果](N024-N026-independent-consumption-result.md)；[构造窗口消费复核与后继工作包](N024-N026-constructor-consumption-review-and-N027.md)，提交 `56b52638f694c972df53c6b00ac20d2925cff178` | 跨窗口读取/直接写回已发生；执行窗口披露曾参与 N024–N026；基线漂移、PROJECT_MAP 缺项保留待办；handoff 写回约定由 N029 协调 |
 | 2026-12-26 N052 远端核验审计与 I2 后继裁决 | [审计归档](20261226-n052-audit-and-i2-next-step.md)，审计源 HEAD `886f7692bf56e8b19c0e772a04027a3126ba01b6` | [N052 结果](../nodes/N052-return-flow-data-quality-and-i2-handoff/RESULT.md)；[N052 复核](../nodes/N052-return-flow-data-quality-and-i2-handoff/REVIEW.md)；[I2 执行任务](20261226-n052-i2-autonomy-validation.md) | N052 工程/治理限域 PASS；I2 任务已建立但截至审计 HEAD 尚无执行结果；归档含未复跑边界、遗留问题和后继裁决 |
 | 2026-12-26 N052 I2 无前史窗口自主性验证 | [任务说明](20261226-n052-i2-autonomy-validation.md)，固定源提交 `97936504631cdbfaf5e6622b90fee01921a181dc` | 结果路径 `handoffs/20261226-n052-i2-autonomy-validation-result.md`（执行窗口写入；构造窗口消费后追加记录） | 仅 I2 新窗口执行；开放生成/选择/条件后继；不改网络/地图/历史；任务存在不等于已执行/验收 |
+| 2026-12-26 N053 远端核验审计与下一步裁决 | [审计归档](20261226-n053-audit-and-next-step.md)，审计源 HEAD `80d1c0579f93dc3cdcba864f9807def4655e985c` | [N053 设计](../nodes/N053-i2-revised-experiment-design/I2_DESIGN.md)；[N053 结果](../nodes/N053-i2-revised-experiment-design/RESULT.md)；[N053 复核](../nodes/N053-i2-revised-experiment-design/REVIEW.md) | N053 工程/治理 PARTIAL；设计已修订但未复核修订版；I2 未执行；归档记录证据边界、未解决项与后继裁决 |
 
 ## 窗口接力约定
 
