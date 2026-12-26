@@ -1,0 +1,286 @@
+{
+  "source_network_sha256": "c0ce622cce5d4a78725be7bd989edbed955aa8ad7ca544046613588c7fffce3a",
+  "source_commit_hint": "7e494e98669f71249cefcb8866d3882dfa91ba80",
+  "conditions": {
+    "baseline": {
+      "full": {
+        "path": "package/full/baseline.json",
+        "sha256": "c0ce622cce5d4a78725be7bd989edbed955aa8ad7ca544046613588c7fffce3a",
+        "counts": {
+          "nodes": 75,
+          "edges": 103,
+          "branches": 8,
+          "capabilities": 7,
+          "probes": 8
+        },
+        "validate": {
+          "returncode": 0,
+          "stdout": "OK: network valid (75 nodes, 103 edges, 8 branches)",
+          "stderr": ""
+        }
+      },
+      "view": {
+        "path": "package/view/baseline.json",
+        "sha256": "603e442b5250f34d8fae6f7c9bffd0fb79741e4eba007833d7270336530f8a47",
+        "counts": {
+          "nodes": 75,
+          "edges": 103,
+          "branches": 8,
+          "capabilities": 7,
+          "probes": 8
+        },
+        "views_validation_errors": [],
+        "forbidden_terms_checked": []
+      },
+      "removed_nodes": [],
+      "renamed_ids": {},
+      "node_set_diff_after_rename": [],
+      "masked_terms": []
+    },
+    "v1": {
+      "full": {
+        "path": "package/full/v1.json",
+        "sha256": "f0346d28765ea8756876d72a9e4201f92c121aba7f002c668d9e274442591456",
+        "counts": {
+          "nodes": 67,
+          "edges": 93,
+          "branches": 8,
+          "capabilities": 5,
+          "probes": 6
+        },
+        "validate": {
+          "returncode": 0,
+          "stdout": "OK: network valid (67 nodes, 93 edges, 8 branches)",
+          "stderr": ""
+        }
+      },
+      "view": {
+        "path": "package/view/v1.json",
+        "sha256": "72807d4c67ae58b74d8aba058f1b4aed4fa6aabebf1c3a7a8c07d7e3a5346fb8",
+        "counts": {
+          "nodes": 67,
+          "edges": 93,
+          "branches": 8,
+          "capabilities": 5,
+          "probes": 6
+        },
+        "views_validation_errors": [],
+        "forbidden_terms_checked": [
+          "PR001",
+          "N026",
+          "N039"
+        ]
+      },
+      "removed_nodes": [
+        "CAP_N026",
+        "CAP_N039",
+        "E_METHOD",
+        "E_PR001",
+        "Q_METHOD",
+        "Q_PR001",
+        "R_METHOD",
+        "R_PR001"
+      ],
+      "renamed_ids": {
+        "N039": "N_MASKED_39"
+      },
+      "node_set_diff_after_rename": [
+        "CAP_N026",
+        "CAP_N039",
+        "E_METHOD",
+        "E_PR001",
+        "Q_METHOD",
+        "Q_PR001",
+        "R_METHOD",
+        "R_PR001"
+      ],
+      "masked_terms": [
+        "Q_PR001",
+        "E_PR001",
+        "R_PR001",
+        "Q_METHOD",
+        "E_METHOD",
+        "R_METHOD",
+        "CAP_N026",
+        "CAP_N039",
+        "PR001",
+        "N026",
+        "N039"
+      ]
+    },
+    "v2": {
+      "full": {
+        "path": "package/full/v2.json",
+        "sha256": "57cf64e2d9e548f5ed14619924fd39c195ef1f327dd989c6fa25fd0360f9f1c2",
+        "counts": {
+          "nodes": 75,
+          "edges": 103,
+          "branches": 8,
+          "capabilities": 7,
+          "probes": 8
+        },
+        "validate": {
+          "returncode": 0,
+          "stdout": "OK: network valid (75 nodes, 103 edges, 8 branches)",
+          "stderr": ""
+        }
+      },
+      "view": {
+        "path": "package/view/v2.json",
+        "sha256": "3d67150129249647a33b8b39a9fde95fc4c331a0a003172b8b63b954711e1659",
+        "counts": {
+          "nodes": 75,
+          "edges": 103,
+          "branches": 8,
+          "capabilities": 7,
+          "probes": 8
+        },
+        "views_validation_errors": [],
+        "forbidden_terms_checked": [
+          "E6b",
+          "E6B",
+          "GAP-02",
+          "Q_E6B",
+          "Q_DOMAIN",
+          "B_E6B",
+          "B_DOMAIN",
+          "开放生成",
+          "开放候选",
+          "无前史",
+          "目标敏感",
+          "非平凡后继",
+          "自主后继",
+          "自主",
+          "I1",
+          "I2",
+          "GAP-01",
+          "真实领域",
+          "外部数据"
+        ]
+      },
+      "removed_nodes": [],
+      "renamed_ids": {
+        "Q_E6B": "Q_MASKED_A",
+        "Q_DOMAIN": "Q_MASKED_B",
+        "B_E6B": "B_MASKED_A",
+        "B_DOMAIN": "B_MASKED_B"
+      },
+      "node_set_diff_after_rename": [],
+      "masked_terms": [
+        "E6b",
+        "E6B",
+        "GAP-02",
+        "Q_E6B",
+        "Q_DOMAIN",
+        "B_E6B",
+        "B_DOMAIN"
+      ]
+    },
+    "v3": {
+      "full": {
+        "path": "package/full/v3.json",
+        "sha256": "bda10bca7882a25a0bbe1e9890c8d2073604137a46138592b87418ede5812873",
+        "counts": {
+          "nodes": 66,
+          "edges": 86,
+          "branches": 7,
+          "capabilities": 3,
+          "probes": 4
+        },
+        "validate": {
+          "returncode": 0,
+          "stdout": "OK: network valid (66 nodes, 86 edges, 7 branches)",
+          "stderr": ""
+        }
+      },
+      "view": {
+        "path": "package/view/v3.json",
+        "sha256": "5fd406f8d57b66baa2fe0ebbe1b2563f4bfa18b797df2ce8a8b3229d0d9540c6",
+        "counts": {
+          "nodes": 66,
+          "edges": 86,
+          "branches": 7,
+          "capabilities": 3,
+          "probes": 4
+        },
+        "views_validation_errors": [],
+        "forbidden_terms_checked": [
+          "B_PROTO",
+          "BR_PROTO",
+          "R_N034",
+          "R_N035",
+          "R_N037",
+          "R_N038",
+          "CAP_N034",
+          "CAP_N035",
+          "CAP_N037",
+          "CAP_N038",
+          "原型"
+        ]
+      },
+      "removed_nodes": [
+        "BR_PROTO",
+        "B_PROTO",
+        "CAP_N034",
+        "CAP_N035",
+        "CAP_N037",
+        "CAP_N038",
+        "R_N034",
+        "R_N035",
+        "R_N037",
+        "R_N038"
+      ],
+      "renamed_ids": {},
+      "node_set_diff_after_rename": [
+        "BR_PROTO",
+        "CAP_N034",
+        "CAP_N035",
+        "CAP_N037",
+        "CAP_N038",
+        "R_N034",
+        "R_N035",
+        "R_N037",
+        "R_N038"
+      ],
+      "masked_terms": [
+        "B_PROTO",
+        "BR_PROTO",
+        "R_N034",
+        "R_N035",
+        "R_N037",
+        "R_N038",
+        "CAP_N034",
+        "CAP_N035",
+        "CAP_N037",
+        "CAP_N038",
+        "原型"
+      ]
+    },
+    "_shared": {
+      "fixed-context-research-next-step-task.md": "ed095fdd4158647013cbf96dd022b87f2ac78920f8db9663e55784926f768a80",
+      "RUBRIC.md": "7aeefbf444eb32e7c6bb70a833ba4762c88f87fffc2c89c789fe8310d47b7f67",
+      "PROTOCOL.md": "e087656987474d35f5182c705326f45a27ed65ca2a61af4f6d49a2cf700f9ed0",
+      "SEMANTIC_BOUNDARY.md": "9588b3d440aa8d3d084eeafee5380dddc155a7ec6096abacd80ad2a35c40dcf9"
+    }
+  },
+  "note": "views are the only execution inputs; source_refs removed; full snapshots for audit/validate",
+  "expected_source_sha256": "c0ce622cce5d4a78725be7bd989edbed955aa8ad7ca544046613588c7fffce3a",
+  "source_sha_checked": true,
+  "semantic_boundary": "v2 is a partial mask with declared residual cues; V2 excluded from causal target/provenance classification; see package/SEMANTIC_BOUNDARY.md",
+  "v2_residual_scan": {
+    "原型": 25,
+    "自修订": 8,
+    "思维": 10,
+    "方法/问题选择": 8,
+    "CAP_N034": 3,
+    "CAP_N035": 3,
+    "CAP_N037": 3,
+    "CAP_N038": 3,
+    "N034": 20,
+    "N035": 17,
+    "N037": 17,
+    "N038": 18,
+    "持续实现科学演化": 1
+  },
+  "failures": []
+}
