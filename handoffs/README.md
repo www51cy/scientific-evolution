@@ -39,3 +39,5 @@
 4. **构造窗口消费**：构造窗口 fetch 结果后核对固定 SHA，在**同一个消费提交**中向任务文件末尾追加 `## 消费记录（仅构造窗口追加）`，记录结果提交 SHA、实际读取/复算范围、验收裁定、证据、下一步；可在本页补结果链接。验收与消费记录只存在于该追加段或固定节点/结果中，不再有独立中央状态列。
 5. **事实区分**：“任务已写入/可读取”不等于“另一窗口已实际读取、执行或直接写回”；“结果文件已形成”不等于“构造窗口已验收”；“结果已读取/验收”不等于“已跨问题复用”。只有后继窗口实际消费并在不同问题中复用且有结果，才可将方法资产标为 `REUSED`。
 6. **触发边界**：仍由人工/委方或科研经理触发窗口；无自动 consumer/trigger。本页与 `HANDOFF.md` 的任务写回目标以具体任务文件为准，不再保留彼此冲突的全局默认分支约定。
+
+| 2026-12-26 N070 科研网络驱动闭环试点独立复核与下一步裁决 | [审计归档](20261226-n070-review-and-next-step.md)，审计源 HEAD `048ac73499f3b0e62dd158f02387e798f04f8388` | [N070 预注册](../nodes/N070-network-driven-research-pilot/PREREGISTRATION.md)；[N070 实验](../nodes/N070-network-driven-research-pilot/EXPERIMENT.md)；[N070 结果](../nodes/N070-network-driven-research-pilot/RESULT.md)；[N070 机器结果](../nodes/N070-network-driven-research-pilot/results.json)；[N070 独立复核](../nodes/N070-network-driven-research-pilot/REVIEW.md) | I1 复核 PARTIAL（1 MAJOR：第二轮仅为脚本自检/固定候选，未证明真实结果消费；若干 MINOR/NOTE）；未能独立重跑；暂缓正式网络回流；下一步另立 N071 验证第二轮真实消费与后继研究选择 |
