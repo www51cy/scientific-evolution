@@ -64,6 +64,7 @@
 | N042 N001–N041 科研历史重建第一轮证据审计 | [PREREGISTRATION](nodes/N042-history-reconstruction-audit/PREREGISTRATION.md) | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；见 [REVIEW](nodes/N042-history-reconstruction-audit/REVIEW.md)、[RESULT](nodes/N042-history-reconstruction-audit/RESULT.md)） |
 | N043 N036–N042 科研历史迁入地图与科研推演网络 | [PROJECT_MAP.md](PROJECT_MAP.md)、[network.json](science/network/network.json) | `PASS`（工程/治理，限定范围；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；见 [REVIEW](nodes/N043-history-network-map-migration/REVIEW.md)、[RESULT](nodes/N043-history-network-map-migration/RESULT.md)） |
 | N044 历史网络的无前史上下文消费验证与剩余缺口审计 | [PREREGISTRATION](nodes/N044-history-network-consumption-validation/PREREGISTRATION.md) | `PARTIAL`（工程/治理：1/1 轮复核 PARTIAL，3 项阻塞已在修正提交更正但未再复核；科学/经验 `N/A`；见 [REVIEW](nodes/N044-history-network-consumption-validation/REVIEW.md)、[RESULT](nodes/N044-history-network-consumption-validation/RESULT.md)） |
+| N045 N044 阻塞修正核验与网络状态语义最小实施 | [PREREGISTRATION](nodes/N045-status-semantics-implementation/PREREGISTRATION.md) | `PENDING`；实施中（[RESULT](nodes/N045-status-semantics-implementation/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -126,6 +127,7 @@ nodes/N041-network-use-counterfactual/    网络修正、AI 使用与上下文�
 nodes/N042-history-reconstruction-audit/  N001–N041 科研历史重建证据审计：预注册、活动账、关系/能力/位置草案、复核
 nodes/N043-history-network-map-migration/ N036–N042 历史迁入地图与科研推演网络：预注册、结果、复核
 nodes/N044-history-network-consumption-validation/ 历史网络独立上下文消费验证与剩余缺口审计：预注册、结果、复核
+nodes/N045-status-semantics-implementation/ N044 阻塞修正核验与网络状态语义最小实施：预注册、结果、复核
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
