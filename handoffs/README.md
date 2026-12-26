@@ -15,6 +15,7 @@
 | 2026-12-26 N043 历史重建交接 | [任务说明](20261226-network-history-reconstruction.md)，构造窗口于 N042 后建立历史重建任务 | [N042 审计与迁移结果](../nodes/N042-history-reconstruction-audit/RESULT.md)；[N043 迁移结果](../nodes/N043-history-network-map-migration/RESULT.md) | 后继窗口按任务文件执行；本轮 N043 迁移已完成，任务文件含构造窗口消费记录 |
 | 2026-12-26 N043 审计归档与 N044 后继裁决 | [审计归档与 N044 候选工作包](20261226-n043-audit-and-n044-next-step.md)，源 HEAD 为 9c004604076d8122af6b15f67f3adc3cf1ac5800 | [N043 结果](../nodes/N043-history-network-map-migration/RESULT.md)；[N043 复核](../nodes/N043-history-network-map-migration/REVIEW.md) | 记录构造窗口对 N043 的独立静态审计、未复跑边界、遗留问题及 N044 候选任务；不代表 N044 已预注册或执行 |
 | N024–N026 独立接续审查 | [任务说明](N024-N026-independent-consumption.md)，原任务登记 `2615a0f8eabdcd4edafb9a56d5812eca32a96327` | [执行窗口结果](N024-N026-independent-consumption-result.md)；[构造窗口消费复核与后继工作包](N024-N026-constructor-consumption-review-and-N027.md)，提交 `56b52638f694c972df53c6b00ac20d2925cff178` | 跨窗口读取/直接写回已发生；执行窗口披露曾参与 N024–N026；基线漂移、PROJECT_MAP 缺项保留待办；handoff 写回约定由 N029 协调 |
+| 2026-12-26 N052 I2 无前史窗口自主性验证 | [任务说明](20261226-n052-i2-autonomy-validation.md)，固定源提交 `97936504631cdbfaf5e6622b90fee01921a181dc` | 结果路径 `handoffs/20261226-n052-i2-autonomy-validation-result.md`（执行窗口写入；构造窗口消费后追加记录） | 仅 I2 新窗口执行；开放生成/选择/条件后继；不改网络/地图/历史；任务存在不等于已执行/验收 |
 
 ## 窗口接力约定
 
