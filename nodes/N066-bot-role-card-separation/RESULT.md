@@ -4,18 +4,20 @@
 
 ## 1. 预注册与固定版本
 
-- 预注册提交：`2d8651102c7792c645b521933d6f8126cbb73dc5`；预注册：`2d8651102c7792c645b521933d6f8126cbb73dc5:nodes/N066-bot-role-card-separation/PREREGISTRATION.md#sha256:c746465dda5ce47d35fc2e7d02caa5c8b7bd621d6b7887baa5c216cce09607f2`。
+- 预注册（叙述缩写修订版）：`3e2332cec493451a4e753d6c2191f76135465844:nodes/N066-bot-role-card-separation/PREREGISTRATION.md#sha256:6663fe961ee24b8247856c4b2dabd509d47e77d6c58ef4af18ec4984af020144`（原版 `2d86511...` sha `c746465d...` 保留于 git 历史）。
 - 固定源提交：`a92ecce34298e3945b7969b16019fb5208e58216`。
-- 产品/工程提交：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5`。
-- 阶段状态：`PENDING`（待 1 轮独立复核）。
+- 产品/工程提交：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5`；待复核结果提交：`fd4933bcd05c1141554776ae9e6ec49e92083eec`；复核后修订提交：`3e2332cec493451a4e753d6c2191f76135465844`。
+- 独立复核（1/1 轮，I1）：`3e2332cec493451a4e753d6c2191f76135465844:nodes/N066-bot-role-card-separation/REVIEW.md#sha256:dd0a52d092958ca56a797c1d203863b77414a6cacf9eb8ab569328f7c83ea2e9`（对象提交 `fd4933b...`）→ **`PARTIAL`**（2 MAJOR、4 MINOR、1 NOTE；角色职责主体完整、保护文件未变，仍有残留规范/术语及 STRUCTURE 矛盾）。
+- 修订记录：`3e2332cec493451a4e753d6c2191f76135465844:nodes/N066-bot-role-card-separation/REVISION.md#sha256:7572cb67f5c21301935c0602a2b59bc1883babd170ad09b0d1bf704af6a74f6c`。
+- 阶段状态：`PARTIAL`（1/1 复核 PARTIAL；2 MAJOR/4 MINOR 已修订、1 NOTE 记录，未再复核，不签发 PASS）。
 
-## 2. 实施摘要与固定引用（产品提交待固定）
+## 2. 实施摘要与固定引用
 
-- `bots/README.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/README.md#sha256:32bcedcf6637ada41f5d21edd94efd8c65a3dfe6de3c967797c00bb58bac4620`
-- `bots/research-manager.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/research-manager.md#sha256:ed75192adbe75dd4b6dc92ce99293c5f4bc779b94f6f80498f5fc69e58f18b8d`
-- `bots/reviewer.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/reviewer.md#sha256:ea1c29d07a10fe72ea8cfc5a677dda575c2764bf269c919a6a9191512cd469d1`
-- `bots/constructor.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/constructor.md#sha256:e8bdc6ee7e6f30bbb02016b8a8bc04474e75b2186119a1a85364bef65a390638`
-- `STRUCTURE.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:STRUCTURE.md#sha256:60b2d82066477c3f5107a2f68dd9dfc41367f87f6976093a947bd2f5f30d0ffb`
+- `bots/README.md`：`3e2332cec493451a4e753d6c2191f76135465844:bots/README.md#sha256:cabd30357f4a5a7d51ec8c14dddddb37cc2d8fc3ea27cc0a314fde6e4b185e8a`
+- `bots/research-manager.md`：`3e2332cec493451a4e753d6c2191f76135465844:bots/research-manager.md#sha256:ed75192adbe75dd4b6dc92ce99293c5f4bc779b94f6f80498f5fc69e58f18b8d`
+- `bots/reviewer.md`：`3e2332cec493451a4e753d6c2191f76135465844:bots/reviewer.md#sha256:dba96b87f23b06b567f174f1e2df1655e3370a41382e160b9384ab0de6d26959`
+- `bots/constructor.md`：`3e2332cec493451a4e753d6c2191f76135465844:bots/constructor.md#sha256:58927790c6a060df23562f1329c7d16879af87a72551dc70352d7d6e2eece1f0`
+- `STRUCTURE.md`：`3e2332cec493451a4e753d6c2191f76135465844:STRUCTURE.md#sha256:3e21b3d958f3518a76a15c468f29d89cc414865110af5ae24351f46f26502a76`
 
 修订要点：
 - 删除角色卡中复制的项目特有规范/术语/阈值（E6b、I2/I1 分级、A/B/C 三线、E1–E6、GAP-0x、MW-001、阴性/拒绝性具体规则、文档 MINOR 不阻断等）；改为“项目目标/定义/术语/判据/预算/裁定规则一律从 `CHARTER/DEFINITION/GOVERNANCE/AGENTS/HANDOFF`、模板与固定节点记录读取；角色卡不定义/不复制/不替代规范；冲突以规范为准”。
@@ -38,9 +40,9 @@
 
 ## 5. 结果裁定（待独立复核）
 
-- 工程/治理验收：`PENDING`（待 1 轮独立上下文 AI 复核）。
+- 工程/治理验收：`PARTIAL`（1/1 轮独立复核 `PARTIAL`：2 MAJOR/4 MINOR 已修订、1 NOTE 记录，按预算未再复核，不签发 PASS；后继新工作包须新预注册+新复核预算）。
 - 科学/经验裁定：`N/A`（结构/角色定义节点）。
-- 复核轮次与预算核对：0 / 1（待复核）。
+- 复核轮次与预算核对：1 / 1（已用尽）。
 - 内部一致与外部/经验有效性分开：文档/结构/检查一致为工程证据。
 
 ## 6. 认识变化与对现行规则影响
