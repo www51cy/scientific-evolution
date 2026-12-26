@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": "0.3",
+    "version": "0.4",
     "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity",
     "known_gaps": [
-      "种子网络，非完整历史迁移；N032/N033/N036–N042 活动已迁入，N001–N003/N009/N010–N018/N023–N025/N029/N034–N035 等仍缺完整活动节点，不补造",
+      "种子网络，非完整历史迁移；N032/N033/N036–N042 活动已迁入，N001–N003/N010–N018/N023–N025/N029/N034–N035 等仍缺完整活动节点，不补造",
       "E6b 仅 partial；无开放候选生成/无前史窗口验证",
       "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
       "N043 自身未入网/地图；N042 审计非阻塞注记保留；N015/N040 网络工具与 N041 反事实工具未入能力清单",
@@ -655,6 +655,21 @@
       "engineering_status": "PASS",
       "scientific_status": "N/A",
       "scope": "N001–N041 历史重建证据审计（工程限定）"
+    },
+    {
+      "id": "N009",
+      "kind": "conclusion",
+      "title": "N009 修订开放性/拒绝性判断规则",
+      "status": "completed",
+      "summary": "加入暂定判断、拒绝性结论否证/复评条件与复核检查；规则并入治理/模板，返回主线（工程 PASS；科学 N/A）",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "修订开放性/拒绝性判断否证规则（N009 PASS；规则并入 GOVERNANCE §6.4/AGENTS/模板 §11）",
+      "source_refs": [
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N009-revision-openness/PREREGISTRATION.md#sha256:cac6547ff2e773ec26d69b9f48416cab1aa4906066d241feb9eabc075f644966",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N009-revision-openness/RESULT.md#sha256:8903e146be74b1ec1bda526585ffef7043aa3d40b0afd420152a44981e29a3f2",
+        "f7a1fa19c76c64bcad88ea4b31b2928f18f647cb:nodes/N009-revision-openness/REVIEW.md#sha256:e65962720417445fe620ad131e9c7a5fb8495d051ac532b5c5f2e348b13daad8"
+      ]
     }
   ],
   "edges": [
@@ -1035,6 +1050,18 @@
       "to": "Q_E6B",
       "type": "informs",
       "reason": "N042 审计确认 E6b 仍 partial，缺开放候选/无前史窗口验证"
+    },
+    {
+      "from": "C_GOV",
+      "to": "N009",
+      "type": "informs",
+      "reason": "治理 §6.1 已有可修订原则（N009 预注册 §1）；N009 由会话执行错误/委方指出触发（REPORTED），补拒绝性判断执行约束"
+    },
+    {
+      "from": "N009",
+      "to": "C_GOV",
+      "type": "returns_to",
+      "reason": "N009 将暂定判断/拒绝性结论否证与复评规则并入 GOVERNANCE §6.4/AGENTS/模板 §11，返回治理主线"
     }
   ],
   "branches": [
@@ -1152,11 +1179,23 @@
       "node_refs": [
         "Q_DOMAIN"
       ]
+    },
+    {
+      "id": "B_OPEN",
+      "title": "拒绝性判断与修订开放性分支",
+      "status": "returned",
+      "origin_refs": [
+        "C_GOV"
+      ],
+      "reason": "N009 修订开放性/拒绝性判断规则，返回到治理 §6.4/模板",
+      "node_refs": [
+        "N009"
+      ]
     }
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型与 N036–N042 历史迁移活动；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N001–N003/N010–N018/N023–N025/N029/N034–N035 等缺失活动。",
+    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N009 修订开放性活动与 N036–N042 历史迁移活动；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N001–N003/N010–N018/N023–N025/N029/N034–N035 等缺失活动。",
     "open_questions": [
       "Q_E6B",
       "Q_DOMAIN"

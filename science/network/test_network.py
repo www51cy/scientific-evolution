@@ -1,3 +1,4 @@
+import json
 import subprocess
 import sys
 import tempfile
@@ -86,6 +87,37 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertIn('"engineering_status": "PARTIAL"', p.stdout)
         self.assertIn('"scientific_status": "N/A"', p.stdout)
+
+    def test_n009_migration_and_branch(self):
+        p = run("path", "--to", "N009")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("C_GOV --informs--> N009", p.stdout)
+        b = run("branches")
+        self.assertIn("B_OPEN [returned]", b.stdout)
+        node = run("node", "--id", "N009")
+        self.assertEqual(node.returncode, 0, node.stderr)
+        self.assertIn('"engineering_status": "PASS"', node.stdout)
+        self.assertIn('"scientific_status": "N/A"', node.stdout)
+        self.assertIn("N009 --returns_to--> C_GOV", node.stdout)
+
+    def test_invalid_status_fields_rejected(self):
+        base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
+        cases = [
+            ("engineering_status", "BOGUS", "bad engineering_status"),
+            ("scientific_status", "BOGUS", "bad scientific_status"),
+            ("scope", 123, "bad scope"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            for field, value, message in cases:
+                data = json.loads(json.dumps(base))
+                for node in data["nodes"]:
+                    if node["id"] == "N041":
+                        node[field] = value
+                path = Path(tmp) / f"bad_{field}.json"
+                path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+                p = run("--network", str(path), "validate")
+                self.assertNotEqual(p.returncode, 0)
+                self.assertIn(message, p.stderr)
 
     def test_unknown_capability_fails(self):
         p = run("verify-capabilities", "--id", "NO_SUCH_CAP")
