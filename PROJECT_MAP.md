@@ -74,13 +74,12 @@ N001–N018 为首次追溯节点；N019–N026、N029–N050 由 N030/N031/N036
 | N048 → N049 | D/I | N049 执行 N048/N044 建议：I1 开放候选生成/PR001 消融试验 | `N049 PREREGISTRATION.md` §1；`N048 RESULT.md` §8；`N044 CONSUMPTION_TEST.md` §4.2 |
 | N049 → N050 | D/I | N050 修正 N049 两个方法缺陷并严格复制 4 会话试验 | `N050 PREREGISTRATION.md` §1；`N049 RESULT.md` §8–9；`N049 REVIEW.md` |
 | N049/N050 → Q_E6B | I（限域试验） | N049/N050 I1 会话用于检验 E6b 开放生成/消融；E6b 仍 `partial`，不构成 met/I2 | `N049/N050 RESULT.md` §3/§6；`N050 REVIEW.md` |
-| N050 → N051 | D/I | N051 执行 N050 下一步：N048–N050 活动迁入网络与 PROJECT_MAP 覆盖 | `N051 PREREGISTRATION.md` §1；`N050 RESULT.md` §8；`science/network/network.json` |
+| N050 → N051 | D/I | N051 执行 N050 下一步：N048–N050 活动迁入网络与 PROJECT_MAP 覆盖 | `N051 PREREGISTRATION.md` §1；`N050 RESULT.md` §9；`science/network/network.json` |
 | N051 → N052 | D/I | N052 在 N051 后按远端审计下一步做 GAP-02 回流/数据质量清理与 I2 handoff 任务（未执行 I2） | `N052 PREREGISTRATION.md` §1；`N051 RESULT.md` §8；`N052 RESULT.md` §1–2 |
 | N052 → N053 | D/I | N053 在 N052 后按 I2 后继裁决修订无前史 I2 设计（设计不执行） | `N053 PREREGISTRATION.md` §1；`N052 RESULT.md` §8；`handoffs/20261226-n052-audit-and-i2-next-step.md` |
 | N053 → N054 | D/I | N054 独立验证 N053 修订版设计文档（不改 N053 PARTIAL） | `N054 PREREGISTRATION.md` §1；`N053 REVISION.md`；`handoffs/20261226-n053-audit-and-next-step.md` |
 | N054 → N055 | D/I | N055 执行 N054 审计 §7：I2 验证准备包实现（不执行 I2） | `N055 PREREGISTRATION.md` §1；`N054 RESULT.md`；`handoffs/20261226-n054-audit-and-next-step.md` |
 | N055 → N056 | D/I | N056 执行 N055 审计 §7：准备包 V2 语义边界、源 SHA fail-closed 与修订（不执行 I2） | `N056 PREREGISTRATION.md` §1；`N055 RESULT.md`；`handoffs/20261226-n055-audit-and-next-step.md` |
-| N051–N056 | I（能力继承/工具调用记录） | N057 能力继承审计：仅记录实际调用既有工具/固定输入；不产生科学能力/新能力节点，MW-001 仍 RECORDED | `nodes/N057-n051-n056-network-capability-migration/CAPABILITY_INHERITANCE_N051_N056.md`；`N057 PREREGISTRATION.md` |
 | N015/N026/N034/N035/N037/N038/N039 → N040 | I（能力/原型进入清单） | N040 将检查器/固定数据分析/原型脚本登记能力节点并实际探针运行；不等于科学能力 | `N040 PREREGISTRATION.md` §2；`N040 RESULT.md`；`science/network/network.json` |
 | 分支返回 L001 | I | L002–L007 通过/停止结果进入主线规则、判据、基线或复评条件 | 各节点 `RESULT.md`；`BASELINE.md` 升级记录 |
 

@@ -6,7 +6,7 @@
     "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs; N057 (2026-12-26 ruling) migrates N051-N056 activities and map coverage, adds capability-inheritance audit (tools used, not scientific capability); I2 not executed; E6b partial",
     "known_gaps": [
       "种子网络，非完整历史迁移；N001–N056 历史活动/过程已覆盖（部分以结果/过程节点表示）；未覆盖节点不补造",
-      "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验、N053/N055/N056 复核 PARTIAL 修订未再复核；I2 未执行、未证明 E6b met；无无前史窗口/目标敏感验证",
+      "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验、N053/N055/N056 复核 PARTIAL 修订未再复核；I2 未执行、未证明 E6b met；无前史窗口与目标敏感验证",
       "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据；2026-12-26 科研经理裁决 C 线（真实演化闭环）未执行",
       "N051–N056 已入网/地图（N057）；剩余缺口：N015/N040/N041 工具未入能力清单；lifecycle 未实施；部分分支归属未登记；能力继承仅审计工具调用，跨问题复用未证明；N042/N044/N049/N050 等非阻塞注记保留",
       "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
@@ -1962,7 +1962,7 @@
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N001–N056 历史活动/过程、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N056 迁移与 2026-12-26 三线裁决记录；E6b 仍 partial（I2 未执行，N053/N055/N056 复核 PARTIAL）、MW-001 RECORDED、GAP-01 未开始；剩余缺口：N015/N040/N041 工具未入能力清单、lifecycle、部分分支归属；能力继承审计仅记录工具调用，跨问题复用未证明。",
+    "summary": "已有定义/治理/证据骨架、N001–N056 历史活动/过程、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N056 迁移与 2026-12-26 三线裁决记录；N049 INCONCLUSIVE/N050 SUPPORTED 仅限 I1 既有记录，E6b 仍 partial（I2 未执行，N053/N055/N056 复核 PARTIAL）、MW-001 RECORDED、GAP-01 未开始；剩余缺口：N015/N040/N041 工具未入能力清单、lifecycle、部分分支归属；能力继承审计仅记录工具/探针调用，跨问题复用未证明。",
     "open_questions": [
       "Q_E6B",
       "Q_DOMAIN"
