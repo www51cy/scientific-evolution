@@ -1,14 +1,14 @@
 {
   "meta": {
-    "version": "0.6",
+    "version": "0.7",
     "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage",
     "known_gaps": [
-      "种子网络，非完整历史迁移；N001–N047 历史活动/过程已覆盖（部分以结果/过程节点表示）；N048 自身未入网/地图，不补造",
-      "E6b 仅 partial；无开放候选生成/无前史窗口验证",
+      "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；N051 自身未入网/地图，不补造",
+      "E6b 仅 partial；无开放候选生成/无前史窗口验证；N049/N050 为 I1 限域试验，未证明 E6b met/I2",
       "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
-      "N048 自身未入网/地图；N042/N044 审计非阻塞注记保留；N015/N040/N041 工具未入能力清单",
+      "N051 自身未入网/地图；N042/N044/N049/N050 审计/试验非阻塞注记保留；N015/N040/N041 工具未入能力清单",
       "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
     ]
   },
@@ -1014,6 +1014,51 @@
         "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/RESULT.md#sha256:b8d506cb8a9c8747fdbbb205f399e32635b9cd005efed1dc0bda80505534a52a",
         "e7ba12a822b0bf0fe539c991e2fd6288d00fd52c:nodes/N047-remaining-history-network-migration/REVIEW.md#sha256:d74fd3483f9e1593954d25abb899bb9fb76d9b77725396b1c96998291b44edcb"
       ]
+    },
+    {
+      "id": "N048",
+      "kind": "conclusion",
+      "title": "N048 N043–N047 历史迁入与地图覆盖",
+      "status": "completed",
+      "summary": "N043–N047 活动/边/地图覆盖/测试；工程 PASS 限定，科学 N/A",
+      "engineering_status": "PASS",
+      "scientific_status": "N/A",
+      "scope": "N043–N047 迁入网络与 PROJECT_MAP 覆盖更新（工程限定）",
+      "source_refs": [
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N048-recent-history-and-map-coverage/PREREGISTRATION.md#sha256:2b5fe55c15e099ce2592d82f2e9a4349cd95c9c7a5334673744b376140c398b5",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N048-recent-history-and-map-coverage/RESULT.md#sha256:89972de06e7535a9328de8c090b92df5dac72b79cc7111586b75822c317f7d1b",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N048-recent-history-and-map-coverage/REVIEW.md#sha256:07be2861e4f09db17944aef6788f48ecacbfc370dbf8d07fc416b9e6c5ff277d"
+      ]
+    },
+    {
+      "id": "N049",
+      "kind": "conclusion",
+      "title": "N049 开放生成/消融 E6b 试验（PARTIAL/INCONCLUSIVE）",
+      "status": "completed",
+      "summary": "I1 4 会话各 3 候选/均选 Q_E6B 开放窗口/出处随消融变；严格四项判据未满足；工程 PARTIAL、科学 INCONCLUSIVE",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "INCONCLUSIVE",
+      "scope": "I1 4 会话开放生成/消融；复核 PARTIAL；原始输出后补；严格逐候选判据未满足",
+      "source_refs": [
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N049-e6b-open-generation-ablation-test/PREREGISTRATION.md#sha256:c05ca3ec88a0d20a05e19342828b7e337988a217974cb0e8757efb3e90082d55",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N049-e6b-open-generation-ablation-test/RESULT.md#sha256:f9762a144b16b22bc61896cf17a556daee62ea1722ec7c0c05dda14295f2b9df",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N049-e6b-open-generation-ablation-test/REVIEW.md#sha256:9e5d2b00295cb9be91decdfc957b9563a0fc9ee5470ba22b0bf589352e66d2d0"
+      ]
+    },
+    {
+      "id": "N050",
+      "kind": "conclusion",
+      "title": "N050 E6b 严格复制试验（PASS/SUPPORTED 限 I1）",
+      "status": "completed",
+      "summary": "I1 4 会话各 3 可操作候选/均选 Q_E6B 开放窗口/出处随消融变；工程 PASS 限定；E6b 未 met",
+      "engineering_status": "PASS",
+      "scientific_status": "SUPPORTED",
+      "scope": "仅 I1 4 会话/预注册四项可操作判据；分类 provenance_sensitive_only；E6b 仍 partial",
+      "source_refs": [
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N050-e6b-strict-open-generation-replication/PREREGISTRATION.md#sha256:1c85a89e0412e433eb8baa304a8d88bf0458092c07e33ca4c5734f38336b2ee2",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N050-e6b-strict-open-generation-replication/RESULT.md#sha256:d1a01269decbd2ebbe123d8348fc8d7ed7e2885bffc30a5d9e67bb863323146c",
+        "7197361310c0c6e6574cab089c80633affedef70:nodes/N050-e6b-strict-open-generation-replication/REVIEW.md#sha256:d90e092cd66f93400d7d00e4209083ca7fb006a73fd40e2a2a35ac6e3cef32ff"
+      ]
     }
   ],
   "edges": [
@@ -1604,6 +1649,36 @@
       "to": "N047",
       "type": "derives",
       "reason": "N047 执行 N046 RESULT/REVIEW 下一步：剩余历史活动迁移"
+    },
+    {
+      "from": "N047",
+      "to": "N048",
+      "type": "derives",
+      "reason": "N048 执行 N047 下一步：N043–N047 迁入网络与 PROJECT_MAP 覆盖"
+    },
+    {
+      "from": "N048",
+      "to": "N049",
+      "type": "derives",
+      "reason": "N049 执行 N048/N044 建议：I1 开放候选生成/PR001 消融试验"
+    },
+    {
+      "from": "N049",
+      "to": "N050",
+      "type": "derives",
+      "reason": "N050 修正 N049 两个方法缺陷并严格复制 4 会话试验"
+    },
+    {
+      "from": "N049",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N049 I1 4 会话均选 Q_E6B 开放窗口、出处随消融变；严格逐候选判据未满足→INCONCLUSIVE"
+    },
+    {
+      "from": "N050",
+      "to": "Q_E6B",
+      "type": "informs",
+      "reason": "N050 I1 4 会话各 3 可操作候选、目标不变/出处敏感；E6b 仍 partial，不构成 met"
     }
   ],
   "branches": [
@@ -1647,7 +1722,10 @@
         "N044",
         "N045",
         "N046",
-        "N047"
+        "N047",
+        "N048",
+        "N049",
+        "N050"
       ]
     },
     {
@@ -1752,7 +1830,7 @@
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N001–N047 历史活动（含 N009/N043–N047 迁移）与状态语义/测试补强；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N048 自身、工具清单、lifecycle 与部分分支归属。",
+    "summary": "已有定义/治理/证据骨架、N001–N050 历史活动/过程、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N050 近期迁移与 E6b I1 限域试验（N050 SUPPORTED 仅限 I1）；E6b 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N051 自身、工具清单、lifecycle 与部分分支归属。",
     "open_questions": [
       "Q_E6B",
       "Q_DOMAIN"
