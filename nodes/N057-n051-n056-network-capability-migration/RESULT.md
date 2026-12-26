@@ -7,20 +7,20 @@
 - 预注册提交：`c693c43d8f4bb02e65cd2b6eab8667a690c4f98e`；预注册：`c693c43d8f4bb02e65cd2b6eab8667a690c4f98e:nodes/N057-n051-n056-network-capability-migration/PREREGISTRATION.md#sha256:1741cd9eb6fb771b54b8ef99769facb22a3b003b88992655addd3962d28ae327`。
 - 外部输入归档（科研经理裁决）：`c693c43d8f4bb02e65cd2b6eab8667a690c4f98e:nodes/N057-n051-n056-network-capability-migration/INPUT_RULING_20261226.md#sha256:35e3b65acc059f68ec50cb918620b76de833fe6bb9f4bc368094587d18b16999`。
 - 固定源提交：`76096c1b08003c6023470e047267de593b94e7ef`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`795c38f336a2336a869a4dedaee7cdb19895b8b8`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实施摘要与固定引用（产品提交待固定）
 
-- 网络：`PRODUCT_COMMIT_PLACEHOLDER:science/network/network.json#sha256:2809e3d3a1629dc7a62e9008093d3ba7a1a8c512c305b1d5256b84a71200b3bf`
+- 网络：`795c38f336a2336a869a4dedaee7cdb19895b8b8:science/network/network.json#sha256:2809e3d3a1629dc7a62e9008093d3ba7a1a8c512c305b1d5256b84a71200b3bf`
   - 节点 75→81：新增 N051（PASS/N/A，N048–N050 迁移）、N052（PASS/N/A，GAP-02 回流/数据质量/I2 handoff 任务）、N053（PARTIAL/N/A，I2 设计修订，复核 PARTIAL 修订未再复核）、N054（PASS/N/A，设计文档层面验证限域）、N055（PARTIAL/N/A，I2 准备包，复核 PARTIAL 修订未再复核）、N056（PARTIAL/N/A，V2 语义边界/源 SHA fail-closed，复核 PARTIAL 修订未再复核）；旧 `status=completed` 保留；`source_refs` 为 `76096c1...` 的 PREREG/RESULT/REVIEW。
   - 边 103→109：`N050→N051→N052→N053→N054→N055→N056`（6 条 `derives`）；未增其他边；不把 N053–N056 写成 E6b met/I2。
   - 分支：`B_MAIN.node_refs` 追加 N051–N056；其余 7 分支/能力 7 节点/8 探针不变；旧 75 节点/103 边/旧 status 不变；`meta.version` 0.8→0.9；`meta.note` 记录 N057；`meta.known_gaps` 更新为 N001–N056 覆盖、剩余缺口（N015/N040/N041 工具/lifecycle/部分分支/跨问题能力继承）与 E6b partial/I2 未执行；`current_position.summary` 更新；`current_position.source_refs` 20 条（追加 N051–N056 RESULT/REVIEW）。
-- 地图：`PRODUCT_COMMIT_PLACEHOLDER:PROJECT_MAP.md#sha256:3dc7ff866035626e8fcabd4c678712c1b195db87b0f1e053233b5a241f1fd051`（节点表 +N051–N056；L001 refs/current_state/transition_ref；关系表 +6 链边 +1 能力继承审计行；覆盖 N001–N056；§3.2 网络行/能力继承审计行；GAP-07 更新；旧 N001–N050 记录未改）。
-- 能力继承审计：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N057-n051-n056-network-capability-migration/CAPABILITY_INHERITANCE_N051_N056.md#sha256:a14340bae1c549724fd6346b523a95be3a5415b25441f2bda750b3bab9c264ec`
+- 地图：`795c38f336a2336a869a4dedaee7cdb19895b8b8:PROJECT_MAP.md#sha256:3dc7ff866035626e8fcabd4c678712c1b195db87b0f1e053233b5a241f1fd051`（节点表 +N051–N056；L001 refs/current_state/transition_ref；关系表 +6 链边 +1 能力继承审计行；覆盖 N001–N056；§3.2 网络行/能力继承审计行；GAP-07 更新；旧 N001–N050 记录未改）。
+- 能力继承审计：`795c38f336a2336a869a4dedaee7cdb19895b8b8:nodes/N057-n051-n056-network-capability-migration/CAPABILITY_INHERITANCE_N051_N056.md#sha256:a14340bae1c549724fd6346b523a95be3a5415b25441f2bda750b3bab9c264ec`
   - N051–N056 实际调用 `CAP_CHECKER`（check_docs/test_check_docs 5 tests）与未登记网络工具（query.py validate/test_network；N055/N056 build_package.py subprocess validate）；N055/N056 读取固定网络源（N056 加源 SHA fail-closed）；未调用 CAP_N026/N039/N034/N035/N037/N038 或模型；无新增能力/探针；无跨问题复用；`MW-001` 仍 `RECORDED`。
-- 测试：`PRODUCT_COMMIT_PLACEHOLDER:science/network/test_network.py#sha256:710a7b68ca7f1e14883d1430e5c3f1c827f66ea499e48dc891daef1ee39cea23` 新增 `test_n051_n056_migration`，同步既有摘要/缺口断言；共 17 tests。
-- 说明：`PRODUCT_COMMIT_PLACEHOLDER:science/network/README.md#sha256:e662e7d842e4ee5034b79b1bbac3cf102c55fb739d97f0895383dff5f3305ad7`、`PRODUCT_COMMIT_PLACEHOLDER:science/README.md#sha256:8cd4f83df8f51a9f08928f1a823f70bc48eb502931c356c11126fe055ce406b9`、`README.md`、`CURRENT.md` 同步 81 节点/109 边/8 分支、地图覆盖 N001–N056、N057 状态与三线裁决后续。
+- 测试：`795c38f336a2336a869a4dedaee7cdb19895b8b8:science/network/test_network.py#sha256:710a7b68ca7f1e14883d1430e5c3f1c827f66ea499e48dc891daef1ee39cea23` 新增 `test_n051_n056_migration`，同步既有摘要/缺口断言；共 17 tests。
+- 说明：`795c38f336a2336a869a4dedaee7cdb19895b8b8:science/network/README.md#sha256:e662e7d842e4ee5034b79b1bbac3cf102c55fb739d97f0895383dff5f3305ad7`、`795c38f336a2336a869a4dedaee7cdb19895b8b8:science/README.md#sha256:8cd4f83df8f51a9f08928f1a823f70bc48eb502931c356c11126fe055ce406b9`、`README.md`、`CURRENT.md` 同步 81 节点/109 边/8 分支、地图覆盖 N001–N056、N057 状态与三线裁决后续。
 
 ## 3. 验证
 
