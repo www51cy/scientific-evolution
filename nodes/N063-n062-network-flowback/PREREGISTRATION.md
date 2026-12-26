@@ -13,7 +13,7 @@
 
 ## 2. 操作范围（不改旧记录/固定产物）
 
-1. **N062 节点迁入 network**：新增 `N062`（`kind=experiment`、旧 `status=completed`、`engineering_status=PARTIAL`、`scientific_status=SUPPORTED_LIMITED`、`scope`「给定条件下固定 8 快照/16 注入受控研究；H1–H6 按预注册限域支持；R7 仅窄全 PASS 声明矛盾；R9_CONTENT 漏检 D9_FAKE、R9_STRONG 检出但不验证真实性；R6_PARSE 与子模块跳过边界；D7 一般语义未解决；复核 PARTIAL 修订未再复核；非真实领域/不证明 E6b/I2/自主闭环」；`summary` 记候选规则未采纳、不改 checker/基线、GAP-04 未关闭；`source_refs` 为 `edc7f5a...` 的 PREREG/RESULT/REVIEW/EXPERIMENT/REVISION/`results.json`）。
+1. **N062 节点迁入 network**：新增 `N062`（`kind=experiment`、旧 `status=completed`、`engineering_status=PARTIAL`、`scientific_status=SUPPORTED_LIMITED`、`scope`「给定条件下固定 8 快照/16 注入受控研究；H1–H6 按预注册限域支持；R7 仅窄全 PASS 声明矛盾；R9_CONTENT 漏检 D9_FAKE、R9_STRONG 检出但不验证真实性；R6_PARSE 与子模块跳过边界；D7 一般语义未解决；复核 PARTIAL 修订未再复核；非真实领域/不证明 E6b/I2/自主闭环」；`summary` 记候选规则未采纳、不改 checker/基线、GAP-04 未关闭；`source_refs` 为 `edc7f5a0c2c8f85c9945e621199b270090e2ec4e` 的 PREREG/RESULT/REVIEW/EXPERIMENT/REVISION/`results.json`）。
 2. **新增 2 条有据边**：
    - `Q_GAP04 --derives--> N062`（N062 按 Q_GAP04 与 N061 审计 §6.2 执行第三轮边界研究；不表示 Q_GAP04 已解决）；
    - `N062 --informs--> Q_GAP04`（N062 限域结果部分回应 Q_GAP04：R6_PARSE/R7_CLAIM/R8/R9_STRONG/子模块边界在固定快照可区分；D7 一般语义未解决、GAP-04 未关闭；Q_GAP04 保持 open_partial）。
