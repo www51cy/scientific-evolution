@@ -21,6 +21,7 @@
 ## 数据模型
 
 - **节点**：`intent`（初衷）、`question`、`experiment`、`result`、`conclusion`、`branch`、`capability`；含 `id/title/status/source_refs`（能力节点另含 `capability_scope/probe_commands`）。
+- **状态语义（N045 最小实施，meta.version=0.3）**：保留旧 `status` 兼容；有固定工程/科学裁定的节点另含可选字段 `engineering_status`（`PASS|PARTIAL|FAIL|PENDING|N/A`）、`scientific_status`（`SUPPORTED|SUPPORTED_LIMITED|REFUTED|INCONCLUSIVE|BLOCKED|N/A`）、`scope`（限域/适用范围）。`status=completed` 不再表示成功或科学裁定；`lifecycle` 字段未实施；未回填节点保持字段缺失。
 - **状态**：`active`、`answered`、`completed`、`supported`、`supported_limited`、`refuted`、`stopped_partial`、`corrected`、`returned_limited`、`open_partial`、`open_not_started`、`verified_available`、`verified_prototype`。
 - **边**：`expands`（问题展开）、`derives`（结果/缺口驱动）、`supports`（证据支持）、`corrects`（修正）、`leads_to`（失败后承接）、`returns_to`（成果回流）、`informs`（有限信息、不构成证明）。
 - **分支**：`id/title/status/origin_refs/reason/node_refs`，用于记录主线、失败修正支线、原型支线与开放问题。
@@ -30,7 +31,8 @@
 - **AI 做科学推演和下一步选择**；网络只提供科学上下文、证据、失败路径、能力状态与查询，不自动选择问题。
 - 新节点/边必须回链固定证据；无证据写 `UNKNOWN/GAP`，不补造关系。
 - 失败/阴性/反例保留；能力必须区分 `verified_available`、`verified_prototype` 与失效/仅文档。
-- 当前网络是种子，不是完整历史迁移；N032/N033/N036–N042 活动已由 N043 迁入，但 N001–N003、N010–N018、N023–N025、N029、N034–N035 等仍缺完整活动节点；未覆盖节点/关系保持缺失而非虚构。
+- 当前网络是种子，不是完整历史迁移；N032/N033/N036–N042 活动已由 N043 迁入，但 N001–N003、N009、N010–N018、N023–N025、N029、N034–N035 等仍缺完整活动节点；未覆盖节点/关系保持缺失而非虚构。
+- N045 未实施 `lifecycle`、未改变节点/边/能力拓扑、未升级任何科学裁定或 E6b。
 
 ## 边界
 

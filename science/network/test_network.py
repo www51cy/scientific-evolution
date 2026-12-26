@@ -66,10 +66,26 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn("N041 --informs--> N042", p.stdout)
         n = run("node", "--id", "N036")
         self.assertEqual(n.returncode, 0, n.stderr)
-        self.assertIn("N036", n.stdout)
+        self.assertIn("N032 --derives--> N036", n.stdout)
+        self.assertIn("N036 --derives--> N037", n.stdout)
         pos = run("position")
         self.assertIn("N036–N042", pos.stdout)
         self.assertIn("N043 自身未入网", pos.stdout)
+
+    def test_status_semantics_fields(self):
+        p = run("node", "--id", "N041")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn('"engineering_status": "PARTIAL"', p.stdout)
+        self.assertIn('"scientific_status": "INCONCLUSIVE"', p.stdout)
+        self.assertIn('"status": "completed"', p.stdout)
+        p = run("node", "--id", "R_PR001")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn('"engineering_status": "PASS"', p.stdout)
+        self.assertIn('"scientific_status": "REFUTED"', p.stdout)
+        p = run("node", "--id", "N032")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn('"engineering_status": "PARTIAL"', p.stdout)
+        self.assertIn('"scientific_status": "N/A"', p.stdout)
 
     def test_unknown_capability_fails(self):
         p = run("verify-capabilities", "--id", "NO_SUCH_CAP")

@@ -14,6 +14,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DATA = Path(__file__).resolve().parent / "network.json"
 REF_RE = re.compile(r"^([0-9a-f]{40}):([^#]+)#sha256:([0-9a-f]{64})$")
+ENGINEERING_STATUSES = {"PASS", "PARTIAL", "FAIL", "PENDING", "N/A"}
+SCIENTIFIC_STATUSES = {
+    "SUPPORTED",
+    "SUPPORTED_LIMITED",
+    "REFUTED",
+    "INCONCLUSIVE",
+    "BLOCKED",
+    "N/A",
+}
 
 
 def load(path=None):
@@ -184,6 +193,14 @@ def validate(net, check_hashes=True):
                 err = verify_ref(ref, {})
                 if err:
                     errors.append(f"{n['id']}: {err}")
+        eng = n.get("engineering_status")
+        if eng is not None and eng not in ENGINEERING_STATUSES:
+            errors.append(f"bad engineering_status {n['id']}: {eng}")
+        sci = n.get("scientific_status")
+        if sci is not None and sci not in SCIENTIFIC_STATUSES:
+            errors.append(f"bad scientific_status {n['id']}: {sci}")
+        if "scope" in n and not isinstance(n["scope"], str):
+            errors.append(f"bad scope {n['id']}: {n['scope']!r}")
     for ref in net.get("current_position", {}).get("source_refs", []):
         if check_hashes:
             err = verify_ref(ref, {})
