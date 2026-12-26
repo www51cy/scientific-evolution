@@ -7,7 +7,8 @@
 - 预注册：`2fb90adac1029c70c3f3cb4ca87b45ad8ac59053:nodes/N054-n053-revised-design-verification/PREREGISTRATION.md#sha256:12691da093df206c50de078116bac426c67fe7dfb9a53c32f38e83b7a53251e4`。
 - 源提交：`ea083ac3bdabeb42fb645bb9f39dea1add2a202f`。
 - 验证报告提交：`58b52713ff5799f132cff83a2980865d60a67b00`。
-- 阶段状态：`PENDING`（待 1 轮独立复核）。
+- 复核对象结果版本：`f86a8efd7acd301b5c51720ad00e09c1a8d35197:nodes/N054-n053-revised-design-verification/RESULT.md#sha256:61602d8d40959a85be63833f150c309b314d8dd2959b45628c64dbbfc685409c`。
+- 复核：1/1 轮独立上下文 AI 复核 **工程/治理 PASS**（无阻塞，8 条非阻塞注记）；科学/经验 `N/A`；详见 [REVIEW.md](REVIEW.md)。
 
 ## 2. 验证结果摘要
 
@@ -33,14 +34,15 @@
 
 - 本节点仅验证设计文档层面，不执行 I2/V1–V3/不创建任务、不测试真实隔离环境或模型；残留风险需后继实现节点处理。
 - 不改变 N053 历史 `PARTIAL`、I2 `NOT EXECUTED/NOT SATISFIED`、E6b `partial`、N041 `INCONCLUSIVE`、N044/N049 `PARTIAL`、N050 限 I1 `SUPPORTED`、GAP-01 未开始、MW-001 `RECORDED`。
-- 独立复核尚未进行。
+- 独立复核：1/1 轮 I1 复核 **工程/治理 PASS**（无阻塞，8 条非阻塞注记，见 [REVIEW.md](REVIEW.md)）；科学/经验 `N/A`；验证 PASS 仅设计文档层面，不改变 N053 `PARTIAL`/I2 未执行/E6b `partial`。
 
-## 5. 结果裁定（待独立复核）
+## 5. 结果裁定
 
-- 工程/治理验收：`PENDING`（待 1 轮独立上下文 AI 复核）。
-- 科学/经验裁定：`N/A`（验证节点，不产生新经验主张）。
-- 复核轮次与预算核对：0 / 1（待复核）。
-- 复核是否覆盖前提、继承假设与出处链：待复核。
+- 工程/治理验收：`PASS`（限定范围：N053 修订版设计文档层面的独立验证报告；1 轮独立上下文 AI 复核 PASS；非 I2/外部人类）。
+- 科学/经验裁定：`N/A`（验证节点，不产生新经验主张；不改变 N053 `PARTIAL`、I2 `NOT EXECUTED/NOT SATISFIED`、E6b `partial`、N041 `INCONCLUSIVE`、N044/N049 `PARTIAL`、N050 限 I1 `SUPPORTED`、GAP-01 未开始、MW-001 `RECORDED`）。
+- 复核轮次与预算核对：1 / 1。
+- 复核是否覆盖前提、继承假设与出处链：是；复核核验 N053 修订哈希、五项验证覆盖、阈值/提示/分类/变体/边界、保护文件未改与状态保持。
+- 非阻塞注记（保留，见 REVIEW §5）：固定输入文档方向性（最高优先级）；分类边缘/other 通道；提示弱暗示；环境指纹预注册；VERIFICATION 个别措辞/缩写哈希；模板字段分散；预复核入口措辞（closure 更新）；独立性仅 I1 声明。
 - 内部一致与外部/经验有效性分开：设计文档/验证报告/引用/检查器一致；I2 可行性/独立性未建立。
 
 ## 6. 认识变化与对现行规则影响
