@@ -84,7 +84,7 @@
 
 承担：
 
-- 定义科研经理（`bots/research-manager.md`）、独立复核者（`bots/reviewer.md`）、构造窗口（`bots/constructor.md`）三个角色各自做什么、输入/输出与一般行为约束；
+- 定义科研经理（`bots/research-manager.md`）、独立复核者（`bots/reviewer.md`）、构造窗口（`bots/constructor.md`）三个单角色以及复合组合角色卡（`bots/scientific-advisory-panel.md` 长期独立科学顾问组合）各自做什么、输入/输出与一般行为约束；
 - 指向项目权威文档（`CHARTER/DEFINITION/GOVERNANCE/AGENTS/HANDOFF`）供其读取项目目标、术语、判据、预算与裁定规则；角色卡本身不复制这些规范。
 
 不承担：
