@@ -7,14 +7,16 @@
 - 预注册：`c2d19ae6bed26f176697208a64149dafbdf1163c:nodes/N044-history-network-consumption-validation/PREREGISTRATION.md#sha256:f22e42e08fc5ea3b5b6c6de23947a5dda447e85ee4347e32b59212b58b927e3c`。
 - 源提交/消费测试固定版本：`8232dd602f909080fdc1d786d5cd3f8e2226c88f`。
 - 审计草案提交：`1ed43a62b0e2fed4d2d4ef0d9f1ff99ecde49fd9`。
-- 阶段状态：`PENDING`（待 1 轮独立复核）。
+- 复核对象结果版本：`3747c695f9988dc80ab7b7ee95f605379c01d13d:nodes/N044-history-network-consumption-validation/RESULT.md#sha256:a31ae0ca8c4a12f92596f7db3bf08d9f54747e5f79e7e32bdda09c6431a5b3e5`。
+- 复核后修正提交：`72ee348fd6e5767f9427612b87c74b855882ba72`（修正 GAP_AUDIT/STATUS/CONSUMPTION 3 项阻塞与 1 项措辞，未追加第二轮复核）。
+- 阶段状态：`PARTIAL`（工程/治理复核 PARTIAL；修正已记录但预算 1/1 未再复核）。
 
 ## 2. 交付物与固定引用
 
-- 剩余历史缺口审计：`1ed43a62b0e2fed4d2d4ef0d9f1ff99ecde49fd9:nodes/N044-history-network-consumption-validation/GAP_AUDIT.md#sha256:1a84c5d40d44fa0cde22422501362c333bf2520b48b21c611f908ab10cbb9abf`。
-- 状态语义提案：`1ed43a62b0e2fed4d2d4ef0d9f1ff99ecde49fd9:nodes/N044-history-network-consumption-validation/STATUS_SEMANTICS_PROPOSAL.md#sha256:89b017cec716e24d5b1a13cddc9cf392741abce2f5dd145a89cdd2848dc1c8c4`。
-- 数据质量修订提案：`1ed43a62b0e2fed4d2d4ef0d9f1ff99ecde49fd9:nodes/N044-history-network-consumption-validation/DATA_QUALITY_PROPOSAL.md#sha256:ef78d9be2afaf46f6b3d358ec47b7b49f5f6f9a2bc426a371a9e72b84856f94b`。
-- 独立上下文消费记录：`1ed43a62b0e2fed4d2d4ef0d9f1ff99ecde49fd9:nodes/N044-history-network-consumption-validation/CONSUMPTION_TEST.md#sha256:c183bb74bdec8508dc945fc8c232a808fcb6bd1a43989b054029797d7bea2b87`。
+- 剩余历史缺口审计（修正版）：`72ee348fd6e5767f9427612b87c74b855882ba72:nodes/N044-history-network-consumption-validation/GAP_AUDIT.md#sha256:e2d7eedf6530472cf19c7d16ce1316f41dde1c5b4eeda71449e0a46cbe6a375e`（复核版本 `1ed43a6...` 保留历史）。
+- 状态语义提案（修正版）：`72ee348fd6e5767f9427612b87c74b855882ba72:nodes/N044-history-network-consumption-validation/STATUS_SEMANTICS_PROPOSAL.md#sha256:3b1e9322c974ca1502fb85784e24a9020991948780fcaa4e1a1f9e7b25be6cd9`。
+- 数据质量修订提案：`72ee348fd6e5767f9427612b87c74b855882ba72:nodes/N044-history-network-consumption-validation/DATA_QUALITY_PROPOSAL.md#sha256:ef78d9be2afaf46f6b3d358ec47b7b49f5f6f9a2bc426a371a9e72b84856f94b`。
+- 独立上下文消费记录（修正版）：`72ee348fd6e5767f9427612b87c74b855882ba72:nodes/N044-history-network-consumption-validation/CONSUMPTION_TEST.md#sha256:bfbec9efebe9fbc875f448742213f412fa1685ed7bc71b76597577c67a0a0fd9`。
 
 ## 3. 实施摘要
 
@@ -45,14 +47,15 @@
 - 缺口审计与提案不改变地图/网络/历史；网络仍非完整历史（GAP-07）；能力清单/状态语义/数据质量均待后续独立预注册修订。
 - 未新增科学实验/真实领域数据；未改变 N026 `REFUTED`、N041 `INCONCLUSIVE`、E6b `partial`、MW-001 `RECORDED`、GAP-01 未开始。
 - 下一初衷与构造推荐分歧：N042 候选 A（先迁移剩余历史）与本消费窗口选择（E6b 开放生成/消融检验）均基于固定记录；后续由 AI/科研经理/委方选择并另行预注册，不自动执行。
-- 独立复核尚未进行。
+- 独立复核：1/1 轮 I1 只读复核 **工程/治理 PARTIAL**（3 项阻塞：C_CHECK 不存在、遗漏 N009、状态示例 N026 不存在；另列非阻塞注记）；修正版提交 `72ee348...` 已处理 3 项阻塞，按 1/1 预算未再复核；科学/经验 `N/A`；详见 [REVIEW.md](REVIEW.md)。
 
-## 6. 结果裁定（待独立复核）
+## 6. 结果裁定
 
-- 工程/治理验收：`PENDING`（待 1 轮独立上下文 AI 复核）。
+- 工程/治理验收：`PARTIAL`（复核 1/1 轮 PARTIAL：核心消费/缺口/提案成立，但 GAP_AUDIT 引用不存在的 `C_CHECK`、遗漏 N009、状态提案示例使用不存在的 `N026`；修正版 `72ee348...` 已更正 3 项阻塞，按 1/1 预算未再复核，故不签发 PASS）。
 - 科学/经验裁定：`N/A`（验证/审计节点；消费验证结论 `SUPPORTED` 限 I1，不作为新科学经验主张）。
-- 复核轮次与预算核对：0 / 1（待复核）。
-- 复核是否覆盖前提、继承假设与出处链：待复核。
+- 复核轮次与预算核对：1 / 1（PARTIAL 停止，不追加第二轮）。
+- 复核是否覆盖前提、继承假设与出处链：是；复核核验固定提交链、25 处引用、保护文件未改、命令复跑、缺口/提案/消费记录与状态 PENDING。
+- 非阻塞注记：N034/N035 为结果/能力节点非仅结果（修正版已改）；CONSUMPTION_TEST 仅摘要无原始全文/日志（保留说明）；叙述短写/截断 SHA-256；README/CURRENT 预复核措辞（closure 更新）；预注册缺显式核心判断小节；GAP_AUDIT L001 描述已补全。
 - 内部一致与外部/经验有效性分开：文档/固定引用/测试/命令一致为工程证据；消费验证受 I1/自述限制；不证明历史完整/真实领域/E6b。
 
 ## 7. 认识变化与对现行规则影响
