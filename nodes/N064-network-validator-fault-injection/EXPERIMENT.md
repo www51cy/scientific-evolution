@@ -11,7 +11,7 @@
 
 ## 2. 方法与结果
 
-在 `/tmp` 对固定 `network.json` 生成 21 个单变量损坏副本，逐个运行 `query.py --network <copy> validate`（全局参数位于子命令前），记录 rc/stderr。
+在 `/tmp` 对固定 `network.json` 生成 21 个单变量损坏副本（每例只施加一个数据变异；V1–V3 的变异可触发多个级联校验错误），逐个运行 `query.py --network <copy> validate`（全局参数位于子命令前；脚本对 `query.py` SHA-256 `bca1a33e71bbbcb51de728a40903fb482904c9510000d4a3ffd872cd6ea7405a` fail-closed 断言），记录 rc/stderr。
 
 | 假设 | 预测 | 实测 | 裁定 |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 
 **核心发现（本节点新认识）**：
 - 当前 `query.py validate` 的检出范围是：节点 ID 唯一性、ROOT、root_intent 匹配、边端点存在、分支引用存在、非能力节点可达性、节点 source_refs 非空/格式/哈希可解析、节点工程/科学状态枚举、scope 字符串类型、current_position.source_refs 哈希。
-- 当前 `validate` **不检查**：`current_position` 的 `open_questions`/`refuted_paths`/`stopped_paths`/`verified_capabilities`/`prototype_capabilities` 引用是否存在、边 `type`/`reason`、分支 `status`（及标题等）、节点 `kind` 枚举/必填 `title`、重复边、`meta.version` 类型/值。因此包含悬空开放问题/失败路径引用、非法边类型/分支状态/节点类型、重复边或坏 meta.version 的网络仍会返回 `OK: network valid`——网络“可核验”声明的范围需限定为上述结构子集，不能覆盖全部语义/引用完整性。
+- 当前 `validate` **不检查**（其中 V13/V14/V15–V21 为 21 例注入实测；`current_position` 的 `stopped_paths`/`verified_capabilities`/`prototype_capabilities` 引用以及 `current_position.source_refs` 的校验行为来自源码阅读推断，未逐一注入）：`current_position` 的 `open_questions`/`refuted_paths`/`stopped_paths`/`verified_capabilities`/`prototype_capabilities` 引用是否存在、边 `type`/`reason`、分支 `status`（及标题等）、节点 `kind` 枚举/必填 `title`、重复边、`meta.version` 类型/值。因此包含悬空开放问题/失败路径引用、非法边类型/分支状态/节点类型、重复边或坏 meta.version 的网络仍会返回 `OK: network valid`——网络“可核验”声明的范围需限定为上述结构子集，不能覆盖全部语义/引用完整性。
 - N015 方法可迁移到网络 JSON 校验器测试：单变量、逐例隔离、预注册预测结构在新对象上可直接判定；这是 I1 给定条件下方法复用证据，不等于 `MW-001 REUSED`、能力清单扩展、一般验证器安全性或科学演化能力。
 
 ## 3. 下一轮判断与建议（结果回流）

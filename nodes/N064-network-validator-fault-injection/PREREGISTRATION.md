@@ -15,7 +15,7 @@
 
 ## 2. 研究问题、方法迁移与预测
 
-**研究问题**：在固定网络快照（`504fefa...` `network.json`）上，对网络数据施加 21 类单一损坏后，当前 `query.py validate` 能检出哪些、漏检哪些？N015 的“单一缺陷注入 + 逐例独立副本 + 预注册预测”方法迁移到新对象后是否仍可用？
+**研究问题**：在固定网络快照（`504fefa42da4cf475f697a85061a17b52761998e` `network.json`）上，对网络数据施加 21 类单一损坏后，当前 `query.py validate` 能检出哪些、漏检哪些？N015 的“单一缺陷注入 + 逐例独立副本 + 预注册预测”方法迁移到新对象后是否仍可用？
 
 **方法迁移（跨问题复用）**：沿用 N015 的单一变异/逐例隔离/预注册预测结构，但对象从“文档检查器 `check_docs.py` + 快照 worktree”换为“网络校验器 `query.py validate` + 单个 `network.json` 临时副本（`/tmp`）”。属方法复用证据（I1，给定条件），不宣称 `MW-001 REUSED`、不自动登记能力节点。
 
@@ -54,7 +54,7 @@
 
 ## 3. 可执行干预与程序
 
-- 脚本 `nodes/N064-network-validator-fault-injection/run_network_fault_injection.py`：读取固定提交 `504fefa...` 的 `network.json`（用 `git show` 到临时目录，不修改工作树），对每 ID 生成独立临时副本并施加单一变异；运行 `python3 -B science/network/query.py --network <copy> validate`（**注意全局 `--network` 须放在子命令前**）；记录 rc、stdout/stderr 摘要、是否检出、是否符合预测。
+- 脚本 `nodes/N064-network-validator-fault-injection/run_network_fault_injection.py`：读取固定提交 `504fefa42da4cf475f697a85061a17b52761998e` 的 `network.json`（用 `git show` 到临时目录，不修改工作树），对每 ID 生成独立临时副本并施加单一变异；运行 `python3 -B science/network/query.py --network <copy> validate`（**注意全局 `--network` 须放在子命令前**）；记录 rc、stdout/stderr 摘要、是否检出、是否符合预测。
 - 结果写入 `results.json`（节点目录），固定输入/快照哈希与逐例结果；失败/阴性全部保留；不改 `query.py`/正式 `network.json`。
 
 ## 4. 判据、预算与边界

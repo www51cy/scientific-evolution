@@ -3,6 +3,7 @@
   "source_commit": "504fefa42da4cf475f697a85061a17b52761998e",
   "source_network_sha256": "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8",
   "validator": "504fefa42da4cf475f697a85061a17b52761998e:science/network/query.py",
+  "validator_sha256": "bca1a33e71bbbcb51de728a40903fb482904c9510000d4a3ffd872cd6ea7405a",
   "cases": [
     {
       "id": "V1",

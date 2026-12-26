@@ -18,6 +18,7 @@ OUT = Path(__file__).resolve().parent / "results.json"
 SRC_COMMIT = "504fefa42da4cf475f697a85061a17b52761998e"
 SRC_NETWORK_SHA = "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8"
 QUERY = REPO / "science" / "network" / "query.py"
+EXPECTED_QUERY_SHA = "bca1a33e71bbbcb51de728a40903fb482904c9510000d4a3ffd872cd6ea7405a"
 
 CASES = [
     ("V1", "duplicate node id (N016 id -> N015)", True),
@@ -75,7 +76,6 @@ def mutate(net, cid):
         ref = node_by_id(n, "N015")["source_refs"][0]
         assert "#sha256:" in ref
         prefix, h = ref.rsplit("#sha256:", 1)
-        h2 = ("0" if h[-1] != "0" else "1") + h[-1]  # placeholder, replaced below
         flipped = h[:-1] + ("0" if h[-1] != "0" else "1")
         node_by_id(n, "N015")["source_refs"][0] = prefix + "#sha256:" + flipped
     elif cid == "V8":
@@ -134,6 +134,10 @@ def main() -> int:
     import hashlib
     src_sha = hashlib.sha256(raw).hexdigest()
     assert src_sha == SRC_NETWORK_SHA, (src_sha, SRC_NETWORK_SHA)
+    query_sha = hashlib.sha256(QUERY.read_bytes()).hexdigest()
+    if query_sha != EXPECTED_QUERY_SHA:
+        print(f"FAIL-CLOSED: query.py sha256 {query_sha} != expected {EXPECTED_QUERY_SHA}", file=sys.stderr)
+        return 2
     base = json.loads(raw.decode("utf-8"))
     results = []
     with tempfile.TemporaryDirectory(prefix="n064-") as tmp:
@@ -167,6 +171,7 @@ def main() -> int:
         "source_commit": SRC_COMMIT,
         "source_network_sha256": src_sha,
         "validator": f"{SRC_COMMIT}:science/network/query.py",
+        "validator_sha256": query_sha,
         "cases": results,
         "summary": summary,
     }
