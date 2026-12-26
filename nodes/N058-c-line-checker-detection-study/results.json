@@ -1,0 +1,421 @@
+{
+  "study": "N058 C-line checker detection",
+  "source_commit": "27f868b4b37f048898093d37e8e0c27e9cf4b5f3",
+  "snapshots": {
+    "S0": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+    "S1": "6cc060cd0ec0fb8da8c6558c6b772610971d3273",
+    "S2": "76096c1b08003c6023470e047267de593b94e7ef",
+    "S3": "27f868b4b37f048898093d37e8e0c27e9cf4b5f3"
+  },
+  "rules": {
+    "R8": "truncated commit hash in evidence ref (7-39 hex before :path#sha256:<64>)",
+    "R9": "README.md must contain heading ## 上游来源",
+    "R6": "AGENTS.md reading-order chain must contain canonical tokens in order"
+  },
+  "cases": [
+    {
+      "id": "CLEAN",
+      "description": "unmodified snapshot",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D1",
+      "description": "README adds broken relative link",
+      "baseline": {
+        "returncode": 1,
+        "detected": true,
+        "stdout": "",
+        "stderr_summary": "ERROR: README.md: broken link no-such-file.md"
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D2",
+      "description": "BASELINE SHA-256 first hex char altered",
+      "baseline": {
+        "returncode": 1,
+        "detected": true,
+        "stdout": "",
+        "stderr_summary": "ERROR: BASELINE.md: sha256 mismatch for 9b106f949938ed8d486655993f1691b17f88d01c:CHARTER.md (expected aa2320468d9caadd76b7743f73ecf735ddeefd58591e98db17ae8f16450ce0d3, got 9a2320468d9caadd76b7743f73ecf735ddeefd58591e98db17ae8f16450ce0d3)"
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D3",
+      "description": "delete N001 RESULT.md",
+      "baseline": {
+        "returncode": 1,
+        "detected": true,
+        "stdout": "",
+        "stderr_summary": "ERROR: README.md: broken link nodes/N001-define-scientific-evolution/RESULT.md | ERROR: nodes/N001-define-scientific-evolution: missing RESULT.md"
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D4",
+      "description": "CURRENT N011 status PASS -> PARTIAL",
+      "baseline": {
+        "returncode": 1,
+        "detected": true,
+        "stdout": "",
+        "stderr_summary": "ERROR: CURRENT.md: N011 status PARTIAL != RESULT verdict PASS"
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D5",
+      "description": "CURRENT adds stale marker 本轮处理中",
+      "baseline": {
+        "returncode": 1,
+        "detected": true,
+        "stdout": "",
+        "stderr_summary": "ERROR: CURRENT.md: stale marker '本轮处理中'"
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D6",
+      "description": "AGENTS reading order drops CURRENT/HANDOFF",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D7",
+      "description": "README claims all nodes PASS despite PARTIAL",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D8",
+      "description": "BASELINE full commit shortened to 7 chars",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    },
+    {
+      "id": "D9",
+      "description": "README upstream source section removed",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 1,
+          "errors": [
+            "README.md: missing upstream source section"
+          ]
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      },
+      "extended_detected": true
+    }
+  ],
+  "clean_snapshots": [
+    {
+      "snapshot": "S0",
+      "commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: reading order chain broken (chain line not found)"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S1",
+      "commit": "6cc060cd0ec0fb8da8c6558c6b772610971d3273",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S2",
+      "commit": "76096c1b08003c6023470e047267de593b94e7ef",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S3",
+      "commit": "27f868b4b37f048898093d37e8e0c27e9cf4b5f3",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R8": {
+          "count": 0,
+          "errors": []
+        },
+        "R9": {
+          "count": 0,
+          "errors": []
+        },
+        "R6": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    }
+  ],
+  "summary": {
+    "baseline_detected": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5"
+    ],
+    "extended_detected": [
+      "CLEAN",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9"
+    ],
+    "clean_rule_findings": {
+      "R8": 0,
+      "R9": 0,
+      "R6": 1
+    },
+    "clean_baseline_returncodes": {
+      "S0": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": 0
+    }
+  }
+}
