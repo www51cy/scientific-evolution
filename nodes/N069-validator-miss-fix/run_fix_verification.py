@@ -14,10 +14,12 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 QUERY = REPO / "science" / "network" / "query.py"
 SRC_COMMIT = "2f193fe6c8e5d47482bfec77dbe4e3a68bd3f3e0"
+EXPECTED_SRC_NETWORK_SHA = "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8"
+EXPECTED_QUERY_SHA = "2ffd5080d6699a5f4bdd017f80509106d4400b09b4af9472becacb71dcd148d9"
 HISTORICAL = [
     ("N051_src_0.6", "7197361310c0c6e6574cab089c80633affedef70"),
     ("N052_src_0.7", "6a6f78b8f5abf770d21c037559e78069f4c59926"),
-    ("N056_src_0.9", "76096c1b08003c6023470e047267de593b94e7ef"),
+    ("N056_src_0.8", "76096c1b08003c6023470e047267de593b94e7ef"),
     ("N062_src_1.1", "edc7f5a0c2c8f85c9945e621199b270090e2ec4e"),
 ]
 
@@ -41,8 +43,15 @@ def validate_copy(path: Path) -> dict:
 def main() -> int:
     n064 = load_n064()
     raw = subprocess.check_output(["git", "-C", str(REPO), "show", f"{SRC_COMMIT}:science/network/network.json"])
-    base = json.loads(raw.decode("utf-8"))
+    src_sha = hashlib.sha256(raw).hexdigest()
+    if src_sha != EXPECTED_SRC_NETWORK_SHA:
+        print(f"FAIL-CLOSED: source network sha {src_sha} != {EXPECTED_SRC_NETWORK_SHA}", file=sys.stderr)
+        return 2
     query_sha = hashlib.sha256(QUERY.read_bytes()).hexdigest()
+    if query_sha != EXPECTED_QUERY_SHA:
+        print(f"FAIL-CLOSED: query.py sha {query_sha} != {EXPECTED_QUERY_SHA}", file=sys.stderr)
+        return 2
+    base = json.loads(raw.decode("utf-8"))
     results = []
     with tempfile.TemporaryDirectory(prefix="n069-") as tmp:
         tmp = Path(tmp)

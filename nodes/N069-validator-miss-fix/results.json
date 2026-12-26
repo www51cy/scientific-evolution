@@ -1,7 +1,7 @@
 {
   "study": "N069 validator 9-miss fix verification",
   "source_commit": "2f193fe6c8e5d47482bfec77dbe4e3a68bd3f3e0",
-  "query_sha256_after_fix": "dc4dc11f96205c8f2d841a7783e2f62e18e731d30e5a0ae67309d73a77b842ae",
+  "query_sha256_after_fix": "2ffd5080d6699a5f4bdd017f80509106d4400b09b4af9472becacb71dcd148d9",
   "clean": {
     "returncode": 0,
     "detected": false,
@@ -196,7 +196,7 @@
       "stderr_summary": ""
     },
     {
-      "name": "N056_src_0.9",
+      "name": "N056_src_0.8",
       "commit": "76096c1b08003c6023470e047267de593b94e7ef",
       "returncode": 0,
       "detected": false,

@@ -242,6 +242,8 @@ class ResearchNetworkTests(unittest.TestCase):
         cases = []
         d = json.loads(json.dumps(base)); d["current_position"]["open_questions"].append("Q_NOSUCH")
         cases.append((d, "current_position.open_questions unknown node"))
+        d = json.loads(json.dumps(base)); d["current_position"]["refuted_paths"].append("R_NOSUCH")
+        cases.append((d, "current_position.refuted_paths unknown node"))
         d = json.loads(json.dumps(base)); d["edges"][0]["type"] = "bogus_type"
         cases.append((d, "bad edge type"))
         d = json.loads(json.dumps(base)); d["edges"][0].pop("reason")
