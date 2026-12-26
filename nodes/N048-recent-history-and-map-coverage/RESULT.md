@@ -7,7 +7,8 @@
 - 预注册：`883b1dcc3d7d97685f2c08687847885a8c5f1b87:nodes/N048-recent-history-and-map-coverage/PREREGISTRATION.md#sha256:2b5fe55c15e099ce2592d82f2e9a4349cd95c9c7a5334673744b376140c398b5`。
 - 源提交：`e7ba12a822b0bf0fe539c991e2fd6288d00fd52c`。
 - 产品/工程提交：`5fe760a4e95cb36fbb008a44743a5d16b01428e6`。
-- 阶段状态：`PENDING`（待 1 轮独立复核）。
+- 复核对象结果版本：`6c7090c435f30f8f61356127aa86d4e455114969:nodes/N048-recent-history-and-map-coverage/RESULT.md#sha256:09123b965f4850621e145738c8ea2b233439b1f02dcf282f9daa83a1ebaa05f3`。
+- 复核：1/1 轮独立上下文 AI 复核 **工程/治理 PASS**（无阻塞，6 条非阻塞注记）；科学/经验 `N/A`；详见 [REVIEW.md](REVIEW.md)。
 
 ## 2. 实施摘要与固定引用
 
@@ -35,14 +36,15 @@
 - 网络仍非完整历史：N048 自身未入网/地图；部分历史节点以结果/过程节点表示（无独立 Nxxx 活动节点）；N015/N040/N041 工具未入能力清单；`lifecycle` 未实施；部分分支归属未登记。
 - 未改 CHARTER/DEFINITION/GOVERNANCE/BASELINE、历史节点、N043–N047 产物、子项目；未改能力/科学裁定；未新增/删除能力。
 - 未改变 E6b `partial`、GAP-01 未开始、N041 `INCONCLUSIVE`、N044 `PARTIAL`、MW-001 `RECORDED`；未把迁移/节点数/测试通过当科学能力。
-- 独立复核尚未进行。
+- 独立复核：1/1 轮 I1 只读复核 **工程/治理 PASS**（无阻塞，6 条非阻塞注记，见 [REVIEW.md](REVIEW.md)）；科学/经验 `N/A`。
 
-## 5. 结果裁定（待独立复核）
+## 5. 结果裁定
 
-- 工程/治理验收：`PENDING`（待 1 轮独立上下文 AI 复核）。
-- 科学/经验裁定：`N/A`（历史/地图迁移节点，不产生新经验主张）。
-- 复核轮次与预算核对：0 / 1（待复核）。
-- 复核是否覆盖前提、继承假设与出处链：待复核。
+- 工程/治理验收：`PASS`（限定范围：N043–N047 活动节点/5 边/地图 5 行/5 关系/测试/文档；1 轮独立上下文 AI 复核 PASS；非外部人类/I2）。
+- 科学/经验裁定：`N/A`（历史/地图迁移节点，不产生新经验主张；E6b `partial`、GAP-01 未开始、N041 `INCONCLUSIVE`、N044 `PARTIAL`、MW-001 `RECORDED` 未升级）。
+- 复核轮次与预算核对：1 / 1。
+- 复核是否覆盖前提、继承假设与出处链：是；复核核验 149 条 source_refs、5 新边、旧节点/边/分支/能力不变、地图覆盖、14 tests 与保护文件未改。
+- 非阻塞注记（保留，见 REVIEW §4）：叙述短写 `e7ba12a...`；部分网络边 reason 未提并列来源；PREREG 缺显式核心判断/复评触发完整表述；预复核入口“实施中”（closure 更新）；network README 标题/版本文字仍为旧（未改已复核产物）；覆盖表述 N001–N047 含 N027/N028 任务非节点（PROJECT_MAP/CURRENT 已说明）、`current_position.source_refs` 未随摘要更新；中间三条链边仅间接测试。
 - 内部一致与外部/经验有效性分开：网络/地图/测试/文档一致为工程证据；不证明历史完整、真实科学或 E6b。
 
 ## 6. 认识变化与对现行规则影响
