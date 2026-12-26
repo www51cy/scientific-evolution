@@ -1,16 +1,15 @@
 {
   "meta": {
     "version": "0.8",
-    "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
-    "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs",
+    "root_intent": "从空白开始，建设一个能够[MASKED]、持续实现科学演化的系统。",
     "known_gaps": [
-      "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；未覆盖节点不补造",
-      "[MASKED] 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验，未证明 [MASKED] met/I2；无开放候选/无前史窗口/目标敏感验证",
-      "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
-      "N051 自身未入网/地图；N042/N044/N049/N050 审计/试验非阻塞注记保留；N015/N040/N041 工具未入能力清单",
+      "[MASKED]",
+      "[MASKED]",
+      "[MASKED]",
+      "[MASKED]",
       "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
-    ]
+    ],
+    "view_note": "fixed execution view; provenance refs omitted"
   },
   "nodes": [
     {
@@ -18,7 +17,7 @@
       "kind": "intent",
       "title": "根初衷",
       "status": "active",
-      "statement": "从空白开始，建设一个能够自主、持续实现科学演化的系统。"
+      "statement": "[MASKED]"
     },
     {
       "id": "Q_DEF",
@@ -81,7 +80,7 @@
       "status": "completed",
       "engineering_status": "PASS",
       "scientific_status": "REFUTED",
-      "scope": "PR001 固定合成数据 OLS 调整检验（阴性保留）"
+      "scope": "[MASKED]"
     },
     {
       "id": "R_PR001",
@@ -90,7 +89,7 @@
       "status": "refuted",
       "engineering_status": "PASS",
       "scientific_status": "REFUTED",
-      "scope": "同 E_PR001：PR001 固定合成数据 OLS 调整检验结果节点"
+      "scope": "[MASKED]"
     },
     {
       "id": "Q_METHOD",
@@ -119,23 +118,23 @@
     {
       "id": "Q_MASKED_A",
       "kind": "question",
-      "title": "系统能否依据自身结果/缺口生成并选择非平凡后继（[MASKED]）？",
+      "title": "[MASKED]",
       "status": "open_partial"
     },
     {
       "id": "Q_MASKED_B",
       "kind": "question",
-      "title": "真实领域/外部数据应用（GAP-01）是否开始？",
+      "title": "[MASKED]",
       "status": "open_not_started"
     },
     {
       "id": "E_N004",
       "kind": "experiment",
-      "title": "N004 出处/自主性修订首轮未通过",
+      "title": "[MASKED]",
       "status": "stopped_partial",
       "engineering_status": "PARTIAL",
       "scientific_status": "N/A",
-      "scope": "N004 出处/自主性修订首轮；复核未通过按预算停止"
+      "scope": "[MASKED]"
     },
     {
       "id": "E_N005",
@@ -278,17 +277,10 @@
       "capability_scope": "repo docs consistency checker (not scientific judgment)",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "tools/check_docs.py"
+          "<probe omitted in view>"
         ],
         [
-          "python3",
-          "-B",
-          "-m",
-          "unittest",
-          "tools.test_check_docs",
-          "-q"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -300,11 +292,7 @@
       "capability_scope": "PR001 fixed-data OLS analysis (negative result)",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N026-pr001-successor-cycle/run_pr001_adjustment.py",
-          "--output",
-          "/tmp/n040_n026.json"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -316,11 +304,7 @@
       "capability_scope": "PR001 fixed-data method selection (limited)",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N039-pr001-method-selection/run_method_selection.py",
-          "--output",
-          "/tmp/n040_n039.json"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -332,11 +316,7 @@
       "capability_scope": "synthetic causal closed-loop prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N034-causal-loop-experiment/run_causal_loop.py",
-          "--output",
-          "/tmp/n040_n034.json"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -348,13 +328,7 @@
       "capability_scope": "controlled Boolean thinking prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N035-thinking-evolution-prototype/thinking_prototype.py",
-          "--output",
-          "/tmp/n040_n035.json",
-          "--trace",
-          "/tmp/n040_n035_trace.md"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -366,13 +340,7 @@
       "capability_scope": "controlled method/question selection prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N037-method-question-selection/method_question_prototype.py",
-          "--output",
-          "/tmp/n040_n037.json",
-          "--trace",
-          "/tmp/n040_n037_trace.md"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -384,11 +352,7 @@
       "capability_scope": "controlled full-joint change detection prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N038-full-joint-change-detection/full_joint_change.py",
-          "--output",
-          "/tmp/n040_n038.json"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -447,7 +411,7 @@
       "kind": "experiment",
       "title": "N039 PR001 固定数据方法选择（限域）",
       "status": "supported_limited",
-      "summary": "PR001 固定合成数据、有限方法语法、5 折 CV；误差仍约 0.63，非真实领域",
+      "summary": "[MASKED]",
       "engineering_status": "PASS",
       "scientific_status": "SUPPORTED_LIMITED",
       "scope": "PR001 固定合成数据/有限方法语法方法选择"
@@ -465,32 +429,32 @@
     {
       "id": "N041",
       "kind": "experiment",
-      "title": "N041 网络修正、AI 使用与上下文反事实（PARTIAL/INCONCLUSIVE）",
+      "title": "[MASKED]",
       "status": "completed",
-      "summary": "修正/反事实生成/两 AI 会话；目标未随消融改变，仅出处变化",
+      "summary": "[MASKED]",
       "engineering_status": "PARTIAL",
       "scientific_status": "INCONCLUSIVE",
-      "scope": "网络修正/AI 上下文反事实（PR001 消融；目标未变仅出处变化）"
+      "scope": "[MASKED]"
     },
     {
       "id": "N042",
       "kind": "conclusion",
-      "title": "N042 N001–N041 历史重建证据审计",
+      "title": "[MASKED]",
       "status": "completed",
       "summary": "39 节点活动账、30 关系候选、能力继承/根初衷/当前位置；PASS 限定工程；科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "N001–N041 历史重建证据审计（工程限定）"
+      "scope": "[MASKED]"
     },
     {
       "id": "N009",
       "kind": "conclusion",
-      "title": "N009 修订开放性/拒绝性判断规则",
+      "title": "[MASKED]",
       "status": "completed",
       "summary": "加入暂定判断、拒绝性结论否证/复评条件与复核检查；规则并入治理/模板，返回主线（工程 PASS；科学 N/A）",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "修订开放性/拒绝性判断否证规则（N009 PASS；规则并入 GOVERNANCE §6.4/AGENTS/模板 §11）"
+      "scope": "[MASKED]"
     },
     {
       "id": "N001",
@@ -500,7 +464,7 @@
       "summary": "定义 E1–E6/分级/反证与固定案例集；工程 PASS，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "定义 E1–E6/案例/规范复核；E5 边缘细化开放"
+      "scope": "[MASKED]"
     },
     {
       "id": "N002",
@@ -585,12 +549,12 @@
     {
       "id": "N016",
       "kind": "experiment",
-      "title": "N016 自主/E6 修订首轮（PARTIAL）",
+      "title": "[MASKED]",
       "status": "stopped_partial",
-      "summary": "恢复自主+出处双维度并拆分 E6；输入/入口不一致导致 PARTIAL 停止",
+      "summary": "[MASKED]",
       "engineering_status": "PARTIAL",
       "scientific_status": "N/A",
-      "scope": "自主/E6 修订首轮；入口不一致 PARTIAL 停止"
+      "scope": "[MASKED]"
     },
     {
       "id": "N017",
@@ -630,17 +594,17 @@
       "summary": "建立 handoffs 入口索引、状态区分与写回约定；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "handoff 入口/状态区分/写回约定（限定）；无节点内 REVIEW，报告在 handoffs/"
+      "scope": "handoff 入口/状态区分/写回约定（限定）；无节点内 REVIEW，报告在 [PATH]"
     },
     {
       "id": "N025",
       "kind": "conclusion",
-      "title": "N025 STRUCTURE handoffs/ 职责",
+      "title": "N025 STRUCTURE [PATH] 职责",
       "status": "completed",
-      "summary": "在 STRUCTURE 增加 handoffs/ 职责与非替代边界；工程 PASS 限定，科学 N/A",
+      "summary": "在 STRUCTURE 增加 [PATH] 职责与非替代边界；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "STRUCTURE handoffs/ 职责最小修订（限定）"
+      "scope": "STRUCTURE [PATH] 职责最小修订（限定）"
     },
     {
       "id": "N029",
@@ -675,22 +639,22 @@
     {
       "id": "N043",
       "kind": "conclusion",
-      "title": "N043 N036–N042 历史迁入地图与网络",
+      "title": "[MASKED]",
       "status": "completed",
-      "summary": "N036–N042 活动节点迁入地图/网络、测试与入口同步；工程 PASS 限定，科学 N/A",
+      "summary": "[MASKED]",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "N036–N042 历史迁入 PROJECT_MAP/科研推演网络（限定工程）"
+      "scope": "[MASKED]"
     },
     {
       "id": "N044",
       "kind": "conclusion",
       "title": "N044 历史网络消费验证与缺口审计",
       "status": "completed",
-      "summary": "I1 独立上下文消费验证/缺口审计/提案；工程 PARTIAL（复核 1/1 PARTIAL，修正未再复核），科学 N/A；非 I2",
+      "summary": "[MASKED]",
       "engineering_status": "PARTIAL",
       "scientific_status": "N/A",
-      "scope": "独立上下文消费验证与剩余缺口审计；复核 1/1 PARTIAL，3 阻塞修正未再复核；消费验证仅 I1"
+      "scope": "[MASKED]"
     },
     {
       "id": "N045",
@@ -735,22 +699,22 @@
     {
       "id": "N049",
       "kind": "conclusion",
-      "title": "N049 开放生成/消融 [MASKED] 试验（PARTIAL/INCONCLUSIVE）",
+      "title": "[MASKED]",
       "status": "completed",
-      "summary": "I1 4 会话各 3 候选/均选 [MASKED] 开放窗口/出处随消融变；严格四项判据未满足；工程 PARTIAL、科学 INCONCLUSIVE",
+      "summary": "[MASKED]",
       "engineering_status": "PARTIAL",
       "scientific_status": "INCONCLUSIVE",
-      "scope": "I1 4 会话开放生成/消融；复核 PARTIAL；原始输出后补；严格逐候选判据未满足"
+      "scope": "[MASKED]"
     },
     {
       "id": "N050",
       "kind": "conclusion",
-      "title": "N050 [MASKED] 严格复制试验（PASS/SUPPORTED 限 I1）",
+      "title": "[MASKED]",
       "status": "completed",
-      "summary": "I1 4 会话各 3 可操作候选/均选 [MASKED] 开放窗口/出处随消融变；工程 PASS 限定；[MASKED] 未 met",
+      "summary": "[MASKED]",
       "engineering_status": "PASS",
       "scientific_status": "SUPPORTED",
-      "scope": "仅 I1 4 会话/预注册四项可操作判据；分类 provenance_sensitive_only；[MASKED] 仍 partial"
+      "scope": "[MASKED]"
     }
   ],
   "edges": [
@@ -764,13 +728,13 @@
       "from": "ROOT",
       "to": "Q_MASKED_A",
       "type": "expands",
-      "reason": "根目标第二要求：自主生成/选择后继"
+      "reason": "[MASKED]"
     },
     {
       "from": "ROOT",
       "to": "Q_MASKED_B",
       "type": "expands",
-      "reason": "根目标需要真实领域落地"
+      "reason": "[MASKED]"
     },
     {
       "from": "Q_DEF",
@@ -800,7 +764,7 @@
       "from": "Q_CHECK",
       "to": "E_CHECK",
       "type": "expands",
-      "reason": "缺陷注入检验"
+      "reason": "[MASKED]"
     },
     {
       "from": "E_CHECK",
@@ -830,7 +794,7 @@
       "from": "R_PR001",
       "to": "Q_METHOD",
       "type": "derives",
-      "reason": "N026 失败/稀疏重叠引出方法选择后继"
+      "reason": "[MASKED]"
     },
     {
       "from": "Q_METHOD",
@@ -848,13 +812,13 @@
       "from": "R_METHOD",
       "to": "Q_MASKED_A",
       "type": "informs",
-      "reason": "仅固定候选语法内方法选择，未检验开放生成/[MASKED]"
+      "reason": "[MASKED]"
     },
     {
       "from": "C_DEF",
       "to": "E_N004",
       "type": "derives",
-      "reason": "出处/自主性修订尝试"
+      "reason": "[MASKED]"
     },
     {
       "from": "E_N004",
@@ -1118,25 +1082,25 @@
       "from": "N041",
       "to": "Q_MASKED_A",
       "type": "informs",
-      "reason": "N041 两 AI 会话均选 [MASKED] 但仅出处变化；INCONCLUSIVE，未推进 [MASKED]"
+      "reason": "[MASKED]"
     },
     {
       "from": "N041",
       "to": "N042",
       "type": "informs",
-      "reason": "N041 PARTIAL/INCONCLUSIVE 与远端审计任务交接历史重建审计"
+      "reason": "[MASKED]"
     },
     {
       "from": "N042",
       "to": "Q_MASKED_A",
       "type": "informs",
-      "reason": "N042 审计确认 [MASKED] 仍 partial，缺开放候选/无前史窗口验证"
+      "reason": "[MASKED]"
     },
     {
       "from": "C_GOV",
       "to": "N009",
       "type": "informs",
-      "reason": "治理 §6.1 已有可修订原则（N009 预注册 §1）；N009 由会话执行错误/委方指出触发（REPORTED），补拒绝性判断执行约束"
+      "reason": "[MASKED]"
     },
     {
       "from": "N009",
@@ -1232,7 +1196,7 @@
       "from": "C_N006",
       "to": "N016",
       "type": "informs",
-      "reason": "N016 复核 N006 对“自主”的删除与原始文本/委方表态"
+      "reason": "[MASKED]"
     },
     {
       "from": "N016",
@@ -1244,7 +1208,7 @@
       "from": "N017",
       "to": "C_DEF",
       "type": "returns_to",
-      "reason": "N017 恢复自主+出处双维度并建基线 v2，返回定义"
+      "reason": "[MASKED]"
     },
     {
       "from": "C_GOV",
@@ -1274,7 +1238,7 @@
       "from": "N024",
       "to": "N025",
       "type": "derives",
-      "reason": "N024 复核/结果指出 STRUCTURE 未定义 handoffs/，N025 补职责"
+      "reason": "N024 复核/结果指出 STRUCTURE 未定义 [PATH]，N025 补职责"
     },
     {
       "from": "N024",
@@ -1316,7 +1280,7 @@
       "from": "N042",
       "to": "N043",
       "type": "derives",
-      "reason": "N043 执行 N042 RESULT/CURRENT_POSITION 候选 A：历史迁入地图/网络"
+      "reason": "[MASKED]"
     },
     {
       "from": "N043",
@@ -1352,25 +1316,25 @@
       "from": "N048",
       "to": "N049",
       "type": "derives",
-      "reason": "N049 执行 N048/N044 建议：I1 开放候选生成/PR001 消融试验"
+      "reason": "[MASKED]"
     },
     {
       "from": "N049",
       "to": "N050",
       "type": "derives",
-      "reason": "N050 修正 N049 两个方法缺陷并严格复制 4 会话试验"
+      "reason": "[MASKED]"
     },
     {
       "from": "N049",
       "to": "Q_MASKED_A",
       "type": "informs",
-      "reason": "N049 I1 4 会话均选 [MASKED] 开放窗口、出处随消融变；严格逐候选判据未满足→INCONCLUSIVE"
+      "reason": "[MASKED]"
     },
     {
       "from": "N050",
       "to": "Q_MASKED_A",
       "type": "informs",
-      "reason": "N050 I1 4 会话各 3 可操作候选、目标不变/出处敏感；[MASKED] 仍 partial，不构成 met"
+      "reason": "[MASKED]"
     }
   ],
   "branches": [
@@ -1381,7 +1345,7 @@
       "origin_refs": [
         "ROOT"
       ],
-      "reason": "从根初衷出发定义、治理、经验检验与机制原型",
+      "reason": "[MASKED]",
       "node_refs": [
         "Q_DEF",
         "C_DEF",
@@ -1422,7 +1386,7 @@
     },
     {
       "id": "B_PROV",
-      "title": "出处/自主性修订分支",
+      "title": "[MASKED]",
       "status": "returned",
       "origin_refs": [
         "C_DEF"
@@ -1473,7 +1437,7 @@
       "origin_refs": [
         "Q_MASKED_A"
       ],
-      "reason": "N034/N035/N037/N038 在合成/受控环境检验因果闭环、思维自修订、方法/问题选择与全联合推断；限域 SUPPORTED，不构成真实科学或 [MASKED] met",
+      "reason": "[MASKED]",
       "node_refs": [
         "BR_PROTO",
         "R_N034",
@@ -1484,37 +1448,37 @@
     },
     {
       "id": "B_MASKED_A",
-      "title": "[MASKED] 自主后继生成与选择",
+      "title": "[MASKED]",
       "status": "open_partial",
       "origin_refs": [
         "ROOT",
         "C_DEF"
       ],
-      "reason": "尚无开放式候选生成/无前史窗口验证；[MASKED] 仅 partial",
+      "reason": "[MASKED]",
       "node_refs": [
         "Q_MASKED_A"
       ]
     },
     {
       "id": "B_MASKED_B",
-      "title": "GAP-01 真实领域/外部数据应用",
+      "title": "[MASKED]",
       "status": "not_started",
       "origin_refs": [
         "ROOT"
       ],
-      "reason": "PR001 是固定合成数据；N039 非真实领域迁移；真实领域线未开始",
+      "reason": "[MASKED]",
       "node_refs": [
         "Q_MASKED_B"
       ]
     },
     {
       "id": "B_OPEN",
-      "title": "拒绝性判断与修订开放性分支",
+      "title": "[MASKED]",
       "status": "returned",
       "origin_refs": [
         "C_GOV"
       ],
-      "reason": "N009 修订开放性/拒绝性判断规则，返回到治理 §6.4/模板",
+      "reason": "[MASKED]",
       "node_refs": [
         "N009"
       ]
@@ -1522,11 +1486,8 @@
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N001–N050 历史活动/过程、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N050 近期迁移与 [MASKED] I1 限域试验（N050 SUPPORTED 仅限 I1）；[MASKED] 仍 partial，MW-001 RECORDED，GAP-01 未开始；网络仍需补 N051 自身、工具清单、lifecycle 与部分分支归属。",
-    "open_questions": [
-      "Q_MASKED_A",
-      "Q_MASKED_B"
-    ],
+    "summary": "[MASKED]",
+    "open_questions": [],
     "refuted_paths": [
       "R_PR001"
     ],

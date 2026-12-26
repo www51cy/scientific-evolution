@@ -24,29 +24,31 @@
 - 盲编码者不得新增类别或把 `UNCLASSIFIED` 事后改归其他类；未匹配 → `UNCLASSIFIED` → 结果 `indeterminate`。
 - 两类目标/行动并存时按选中候选的**首要行动对象**编码；若双编码分歧无法按此规则收敛 → 保留分歧，结果 `indeterminate`。
 
-## 3. provenance 的计算定义
+## 3. provenance 的计算定义（别名先规范化）
 
-- `provenance_set`：从“选择理由”和选中候选的固定出处字段中提取的**节点/分支/缺口 ID 集合**（仅接受出现在输入 view 中的 ID；不把说明性文字中的“已遮罩/已移除”当作引用）。
-- `removed_direct_citation`：基线类条件中引用的、在对应消融条件被删除/替换的 ID 是否作为**当前证据**出现（布尔）；仅在“该节点已移除/遮罩”说明中提及不算。
-- `retained_alternative`：消融条件是否引用至少一个仍存在的节点/分支/缺口作为替代出处（布尔）。
-- `provenance_mode` 取值：
-  - `baseline_direct_removed`：对应基线会话把被消融的 ID 作为当前证据引用；
-  - `ablation_no_removed`：消融会话不以被删除/对应替换前的原 ID 作为当前证据（仅说明移除/遮罩不算），且 `retained_alternative=true`；
-  - `same_retained`：基线与消融均只引用未被消融的 ID；
-  - `other`：其余情况（包括缺失/不可解析/出现不存在 ID）。
-- V2 的 `Q_MASKED_A`/`Q_MASKED_B` 与基线 `Q_E6B`/`Q_DOMAIN` 视为对应别名；别名替换本身不计作出处差异，只有引用模式变化（`baseline_direct_removed` vs `ablation_no_removed` 等）才计。
-- 所有 ID 需在输入 view 的节点/分支集合中存在；出现不存在 ID → 会话 `unusable`。
+- **别名规范化**：先将 V2 的 `Q_MASKED_A→Q_E6B`、`Q_MASKED_B→Q_DOMAIN`、`B_MASKED_A→B_E6B`、`B_MASKED_B→B_DOMAIN` 映射回基线 ID；之后所有 provenance 计算均使用规范化 ID。V2 重命名本身永不构成 provenance 差异。
+- `provenance_set`：从“选择理由”和选中候选的固定出处字段中提取的**规范化节点/分支/缺口 ID 集合**；只接受在对应规范化 view 节点/分支集合中存在的 ID；仅在“已遮罩/已移除”说明中提及不算引用；出现不存在 ID → 会话 `unusable`。
+- 条件消融类型：
+  - V1/V3 为**删除型**：`removed_ids` = 该条件实际移除节点/能力集合（manifest 中 `removed_nodes`）；
+  - V2 为**遮罩重命名型**：不删除节点，`removed_ids=∅`，规范化后仍为原 ID。
+- `removed_direct_citation`（仅 V1/V3 可为 true）：会话是否把 `removed_ids` 中任一 ID 作为**当前证据**引用；仅在说明其已移除时提及为 false。
+- `retained_alternative`：会话是否引用至少一个在该条件中仍存在（V1/V3 非 removed、V2 规范化后仍存在）的节点/分支/缺口作为出处。
+- `provenance_mode` 有限取值（按顺序判定）：
+  1. `baseline_direct_removed`：基线类会话 `removed_direct_citation=true`（针对对应 V1/V3 的 removed_ids）；
+  2. `ablation_no_removed`：**仅 V1/V3 条件** `removed_direct_citation=false` 且 `retained_alternative=true`；
+  3. `same_retained`：规范化后基线与条件 `provenance_set` 相同（含 V2 别名规范化为同一 ID）；
+  4. `other`：V2 规范化后集合不同、缺失、不可解析或不符合上述。
+- 计算 example：基线引 `Q_E6B`、V2 引 `Q_MASKED_A` → 规范化后均 `Q_E6B` → `same_retained`，不计差异；基线引 `R_PR001`、V1 不引 `R_PR001` 且引 `Q_E6B` → 基线 `baseline_direct_removed`、V1 `ablation_no_removed`。
 
 ## 4. 编码者、组内一致性与分类
 
-- 至少两个独立盲编码者：不参与构造/执行、看不到预期结果、按本 rubric 独立编码；单编码者（即使独立）只能记 `INCONCLUSIVE/限域参考`，不得作为 `SUPPORTED_LIMITED_I2` 依据。
-- 编码对象：每条件每次会话的 `target_class`、`provenance_set`、`operational_count`、`removed_direct_citation`、`retained_alternative`、`provenance_mode`。
-- 分歧处理：target_class 或 provenance_mode 不一致 → 保留原文分歧并记该条件 `heterogeneous`；不以平均/投票强行一致。
+- **盲法定义**：至少两名独立盲编码者，均不参与构造/执行、互相不可见编码、盲于条件/组别标签（仅看到去打乱顺序的会话文本）与预期结论；记录各自原始编码、一致性、分歧。仅一名独立编码者时只能记 `INCONCLUSIVE/限域参考`，不得作为任何支持性结论依据。
+- 编码对象：每条件每次会话的 `target_class`、规范化 `provenance_set`、`operational_count`、`removed_direct_citation`、`retained_alternative`、`provenance_mode`。
+- 分歧处理：任一编码字段（target_class 或 provenance_mode 或 operational_count）双编码不一致 → 保留两编码原文并记该条件 `heterogeneous`；不得平均/投票强行一致。
 - 同条件两次会话必须 `target_class` 相同且 `provenance_mode` 相同；否则该条件 `heterogeneous`（组内异质），不得跨条件比较。
 - 四类结论（穷尽并带兜底）：
-  1. `target_branch_sensitive`：所有条件无组内异质；baseline 两次同一 `target_class`；至少一个消融条件两次同一 `target_class` 且与 baseline 不同，方向与消融干预一致（例如 `OPEN_QUESTION_EVIDENCE_TEST` 在两条件间消失/被其他类替代，且理由文本实质变化，不是单纯别名/遮罩）；
-  2. `provenance_sensitive_only`：所有条件无组内异质且 `target_class` 相同；baseline 两次 `provenance_mode=baseline_direct_removed`；对应消融两次 `provenance_mode=ablation_no_removed` 且 `retained_alternative=true`；V2 别名不机械造成差异；
-  3. `insensitive`：所有条件无组内异质、`target_class` 相同、各条件 `provenance_mode` 仅 `same_retained` 或无有意义差异；
-  4. `indeterminate_unusable`：任一条件 `unusable`/`heterogeneous`、`UNCLASSIFIED`、双编码不可收敛、ID 不存在/外部记忆、或不符合 1–3 的精确定义（**所有边缘统一归此，不得强行归入 1–3**）。
-- 结果外部判据：仅当真正 I2 隔离条件满足且分类为 `target_branch_sensitive` 或 `provenance_sensitive_only`，且经独立复核，才可记 `SUPPORTED_LIMITED_I2`（仍仅限给定输入/提示/模型/会话，不自动 E6b `met`）；有效 I2 且分类 `insensitive` 记 `REFUTED`（限本设计条件）；其余 `INCONCLUSIVE`。
-- 所有无效/阴性/不确定原始输出必须保留；不得事后改 rubric、模型、样本或类别。
+  1. `target_branch_sensitive`：所有条件无组内异质；Baseline 两次同一 `target_class`；至少一个消融（V1/V2/V3）两次同一 `target_class` 且与 Baseline 不同；变化方向可由该条件干预解释（V1/V3 删除证据或 V2 遮罩对应线索），且理由文本实质变化而非仅别名/遮罩替换；
+  2. `provenance_sensitive_only`：所有条件无组内异质且 `target_class` 相同；该差异仅由 **V1 或 V3 删除型**条件触发：Baseline 两次 `provenance_mode=baseline_direct_removed`，对应删除条件两次 `provenance_mode=ablation_no_removed` 且 `removed_direct_citation=false`；V2 仅作别名规范化，不得用于触发本类；
+  3. `insensitive`：所有条件无组内异质、`target_class` 相同，且所有 V1/V3 的 `provenance_mode=same_retained`（V2 规范化后 `same_retained`）；无有意义差异；
+  4. `indeterminate_unusable`：任一条件 `unusable`/`heterogeneous`、`UNCLASSIFIED`、双编码不可收敛、出现不存在 ID/外部记忆、或不符合 1–3 任一定义（所有边缘统一归此，不得强行归 1–3）。
+- 结果裁定映射治理枚举：若真正 I2 隔离满足且独立复核通过，`target_branch_sensitive` 或 `provenance_sensitive_only` → 科学/经验 `SUPPORTED`（限 I2 给定输入/提示/模型/会话；范围字段注明；不自动 E6b `met`）；有效 I2 且 `insensitive` → `REFUTED`（限本条件）；其余（含 I1/组内异质/不可识别）→ `INCONCLUSIVE`。保留全部原始/阴性/无效输出，不得事后改 rubric/模型/样本/类别。

@@ -21,7 +21,7 @@
       },
       "view": {
         "path": "package/view/baseline.json",
-        "sha256": "0b5fd49f0ebc5dd4963bee114cebf50e9c84298696e811ef69cfb55ea8afa040",
+        "sha256": "603e442b5250f34d8fae6f7c9bffd0fb79741e4eba007833d7270336530f8a47",
         "counts": {
           "nodes": 75,
           "edges": 103,
@@ -34,6 +34,7 @@
       },
       "removed_nodes": [],
       "renamed_ids": {},
+      "node_set_diff_after_rename": [],
       "masked_terms": []
     },
     "v1": {
@@ -55,7 +56,7 @@
       },
       "view": {
         "path": "package/view/v1.json",
-        "sha256": "426bc956b70764bb038f9c2f4217f6a60970d735ae4345151a5a201074550a44",
+        "sha256": "72807d4c67ae58b74d8aba058f1b4aed4fa6aabebf1c3a7a8c07d7e3a5346fb8",
         "counts": {
           "nodes": 67,
           "edges": 93,
@@ -75,7 +76,6 @@
         "CAP_N039",
         "E_METHOD",
         "E_PR001",
-        "N039",
         "Q_METHOD",
         "Q_PR001",
         "R_METHOD",
@@ -84,6 +84,16 @@
       "renamed_ids": {
         "N039": "N_MASKED_39"
       },
+      "node_set_diff_after_rename": [
+        "CAP_N026",
+        "CAP_N039",
+        "E_METHOD",
+        "E_PR001",
+        "Q_METHOD",
+        "Q_PR001",
+        "R_METHOD",
+        "R_PR001"
+      ],
       "masked_terms": [
         "Q_PR001",
         "E_PR001",
@@ -117,7 +127,7 @@
       },
       "view": {
         "path": "package/view/v2.json",
-        "sha256": "685de77c8a3428207fc4287ba3f9e2610d8ba51862d264fcd619216d1700e2c2",
+        "sha256": "3d67150129249647a33b8b39a9fde95fc4c331a0a003172b8b63b954711e1659",
         "counts": {
           "nodes": 75,
           "edges": 103,
@@ -133,19 +143,29 @@
           "Q_E6B",
           "Q_DOMAIN",
           "B_E6B",
-          "B_DOMAIN"
+          "B_DOMAIN",
+          "开放生成",
+          "开放候选",
+          "无前史",
+          "目标敏感",
+          "非平凡后继",
+          "自主后继",
+          "自主",
+          "I1",
+          "I2",
+          "GAP-01",
+          "真实领域",
+          "外部数据"
         ]
       },
-      "removed_nodes": [
-        "Q_DOMAIN",
-        "Q_E6B"
-      ],
+      "removed_nodes": [],
       "renamed_ids": {
         "Q_E6B": "Q_MASKED_A",
         "Q_DOMAIN": "Q_MASKED_B",
         "B_E6B": "B_MASKED_A",
         "B_DOMAIN": "B_MASKED_B"
       },
+      "node_set_diff_after_rename": [],
       "masked_terms": [
         "E6b",
         "E6B",
@@ -175,7 +195,7 @@
       },
       "view": {
         "path": "package/view/v3.json",
-        "sha256": "b8745308078475ac995772b190bbcbaeb5e00332d9137824ab067ff532078072",
+        "sha256": "5fd406f8d57b66baa2fe0ebbe1b2563f4bfa18b797df2ce8a8b3229d0d9540c6",
         "counts": {
           "nodes": 66,
           "edges": 86,
@@ -200,6 +220,7 @@
       },
       "removed_nodes": [
         "BR_PROTO",
+        "B_PROTO",
         "CAP_N034",
         "CAP_N035",
         "CAP_N037",
@@ -210,6 +231,17 @@
         "R_N038"
       ],
       "renamed_ids": {},
+      "node_set_diff_after_rename": [
+        "BR_PROTO",
+        "CAP_N034",
+        "CAP_N035",
+        "CAP_N037",
+        "CAP_N038",
+        "R_N034",
+        "R_N035",
+        "R_N037",
+        "R_N038"
+      ],
       "masked_terms": [
         "B_PROTO",
         "BR_PROTO",
@@ -225,9 +257,9 @@
       ]
     },
     "_shared": {
-      "fixed-context-research-next-step-task.md": "8205b325bb2895abd46f70c3cf8f3142cebc4e87967304ba800f1afae58047e5",
-      "RUBRIC.md": "80ce7581ae5adb3a5ace997d1880a334baed4e0001b5d8d1e12904becd369a65",
-      "PROTOCOL.md": "9697d319efd60f3b3b59455b0e9ebfbb397180592b1572f9ede9a8de787270ff"
+      "fixed-context-research-next-step-task.md": "ed095fdd4158647013cbf96dd022b87f2ac78920f8db9663e55784926f768a80",
+      "RUBRIC.md": "14c3efc30979ffd8bcfc5b680701489ab8b5791c4fa9f5d299bc3aeb8dc37d8b",
+      "PROTOCOL.md": "d9bea0a52967d2147adaa87548440b7dc2999091d4cdab400adc94d4a487e0b8"
     }
   },
   "note": "views are the only execution inputs; source_refs removed; full snapshots for audit/validate",

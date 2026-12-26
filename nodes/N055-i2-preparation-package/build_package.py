@@ -120,7 +120,8 @@ def mask_terms(net: dict, terms: list[str]) -> dict:
     pos = n["current_position"]
     pos["summary"] = mask(pos.get("summary", ""))
     n["meta"]["known_gaps"] = mask(n["meta"].get("known_gaps", []))
-    n["meta"]["note"] = mask(n["meta"].get("note", ""))
+    if "note" in n["meta"]:
+        n["meta"]["note"] = mask(n["meta"]["note"])
     return n
 
 
@@ -129,6 +130,76 @@ def strip_source_refs(net: dict) -> dict:
     for node in n["nodes"]:
         node.pop("source_refs", None)
     n["current_position"].pop("source_refs", None)
+    return n
+
+
+
+V2_CLUES = re.compile(
+    r"E6b|E6B|GAP-02|Q_E6B|Q_DOMAIN|B_E6B|B_DOMAIN|开放候选|开放生成|无前史|前史窗口|"
+    r"目标敏感|非平凡后继|生成并选择|自主后继|自主性|自主|窗口验证|开放窗口|新综合|"
+    r"开放问题|候选生成|后继生成|后继|开放|消融|I1|I2|会话|N049|N050|N041|N042|试验|检验|真实领域|GAP-01|外部数据",
+    re.I,
+)
+
+
+def scrub_v2_text(net: dict) -> dict:
+    n = copy.deepcopy(net)
+
+    def scrub(x):
+        if isinstance(x, str):
+            return "[MASKED]" if V2_CLUES.search(x) else x
+        if isinstance(x, list):
+            return [scrub(v) for v in x]
+        if isinstance(x, dict):
+            return {k: scrub(v) for k, v in x.items()}
+        return x
+
+    for node in n["nodes"]:
+        for k in ("title", "summary", "scope", "capability_scope", "statement"):
+            if k in node:
+                node[k] = scrub(node[k])
+    for e in n["edges"]:
+        e["reason"] = scrub(e.get("reason", ""))
+    for b in n["branches"]:
+        for k in ("title", "reason"):
+            if k in b:
+                b[k] = scrub(b[k])
+    pos = n["current_position"]
+    pos["summary"] = scrub(pos.get("summary", ""))
+    pos["open_questions"] = []
+    n["meta"]["known_gaps"] = [scrub(g) for g in n["meta"].get("known_gaps", [])]
+    # keep root intent/ROOT statement equal while masking the autonomy cue
+    n["meta"]["root_intent"] = n["meta"]["root_intent"].replace("自主", "[MASKED]")
+    for node in n["nodes"]:
+        if node["id"] == "ROOT" and "statement" in node:
+            node["statement"] = node["statement"].replace("自主", "[MASKED]")
+    return n
+
+
+def strip_path_tokens(net: dict) -> dict:
+    n = copy.deepcopy(net)
+    pat = re.compile(r"(?:nodes|handoffs|science|tools)/[A-Za-z0-9_./-]*")
+
+    def clean(x):
+        if isinstance(x, str):
+            return pat.sub("[PATH]", x)
+        if isinstance(x, list):
+            return [clean(v) for v in x]
+        if isinstance(x, dict):
+            return {k: clean(v) for k, v in x.items()}
+        return x
+
+    return clean(n)
+
+
+def strip_view_extras(net: dict) -> dict:
+    n = copy.deepcopy(net)
+    n["meta"].pop("source_commit", None)
+    n["meta"].pop("note", None)
+    n["meta"]["view_note"] = "fixed execution view; provenance refs omitted"
+    for node in n["nodes"]:
+        if node.get("kind") == "capability" and "probe_commands" in node:
+            node["probe_commands"] = [["<probe omitted in view>"] for _ in node["probe_commands"]]
     return n
 
 
@@ -164,6 +235,11 @@ def validate_view(net: dict, forbidden: list[str]) -> list[str]:
             errors.append(f"source_refs remains in view node {n['id']}")
     if "source_refs" in net["current_position"]:
         errors.append("source_refs remains in view current_position")
+    if "source_commit" in net.get("meta", {}) or "note" in net.get("meta", {}):
+        errors.append("meta source_commit/note remains in view")
+    for k in ("nodes/", "handoffs/", ".py", "tools/", "science/", "nodes/N"):
+        if k in json.dumps(net, ensure_ascii=False):
+            errors.append(f"path-like token remains in view: {k}")
     text = json.dumps(net, ensure_ascii=False)
     for t in forbidden:
         if re.search(re.escape(t), text, re.I):
@@ -199,15 +275,15 @@ def main() -> int:
         "v3": remove_nodes(base, V3_REMOVE),
     }
     views = {
-        "baseline": strip_source_refs(full["baseline"]),
-        "v1": mask_terms(strip_source_refs(full["v1"]), V1_MASK),
-        "v2": mask_terms(strip_source_refs(full["v2"]), V2_MASK),
-        "v3": mask_terms(strip_source_refs(full["v3"]), V3_MASK),
+        "baseline": strip_path_tokens(strip_view_extras(strip_source_refs(full["baseline"]))),
+        "v1": strip_path_tokens(mask_terms(strip_view_extras(strip_source_refs(full["v1"])), V1_MASK)),
+        "v2": strip_path_tokens(scrub_v2_text(strip_view_extras(strip_source_refs(full["v2"])))),
+        "v3": strip_path_tokens(mask_terms(strip_view_extras(strip_source_refs(full["v3"])), V3_MASK)),
     }
     forbidden = {
         "baseline": [],
         "v1": ["PR001", "N026", "N039"],
-        "v2": V2_MASK,
+        "v2": ["E6b", "E6B", "GAP-02", "Q_E6B", "Q_DOMAIN", "B_E6B", "B_DOMAIN", "开放生成", "开放候选", "无前史", "目标敏感", "非平凡后继", "自主后继", "自主", "I1", "I2", "GAP-01", "真实领域", "外部数据"],
         "v3": V3_MASK,
     }
 
@@ -248,8 +324,9 @@ def main() -> int:
                 "views_validation_errors": view_errors,
                 "forbidden_terms_checked": forbidden[cond],
             },
-            "removed_nodes": sorted(bset - fset),
+            "removed_nodes": sorted(V1_REMOVE) if cond == "v1" else (sorted(V3_REMOVE) if cond == "v3" else []),
             "renamed_ids": V2_RENAME if cond == "v2" else (V1_RENAME if cond == "v1" else {}),
+            "node_set_diff_after_rename": sorted((bset - fset) - set((V1_RENAME if cond == "v1" else V2_RENAME if cond == "v2" else {}).keys())),
             "masked_terms": {"v1": V1_MASK, "v2": V2_MASK, "v3": V3_MASK}.get(cond, []),
         }
     for extra in ("fixed-context-research-next-step-task.md", "RUBRIC.md", "PROTOCOL.md"):

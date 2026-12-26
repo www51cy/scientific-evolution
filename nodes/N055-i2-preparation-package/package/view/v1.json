@@ -1,16 +1,15 @@
 {
   "meta": {
     "version": "0.8",
-    "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs",
     "known_gaps": [
       "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；未覆盖节点不补造",
       "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验，未证明 E6b met/I2；无开放候选/无前史窗口/目标敏感验证",
       "GAP-01 真实领域/外部数据应用未开始；[MASKED] 为固定合成数据",
       "N051 自身未入网/地图；N042/N044/N049/N050 审计/试验非阻塞注记保留；N015/N040/N041 工具未入能力清单",
       "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
-    ]
+    ],
+    "view_note": "fixed execution view; provenance refs omitted"
   },
   "nodes": [
     {
@@ -230,17 +229,10 @@
       "capability_scope": "repo docs consistency checker (not scientific judgment)",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "tools/check_docs.py"
+          "<probe omitted in view>"
         ],
         [
-          "python3",
-          "-B",
-          "-m",
-          "unittest",
-          "tools.test_check_docs",
-          "-q"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -252,11 +244,7 @@
       "capability_scope": "synthetic causal closed-loop prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N034-causal-loop-experiment/run_causal_loop.py",
-          "--output",
-          "/tmp/n040_n034.json"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -268,13 +256,7 @@
       "capability_scope": "controlled Boolean thinking prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N035-thinking-evolution-prototype/thinking_prototype.py",
-          "--output",
-          "/tmp/n040_n035.json",
-          "--trace",
-          "/tmp/n040_n035_trace.md"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -286,13 +268,7 @@
       "capability_scope": "controlled method/question selection prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N037-method-question-selection/method_question_prototype.py",
-          "--output",
-          "/tmp/n040_n037.json",
-          "--trace",
-          "/tmp/n040_n037_trace.md"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -304,11 +280,7 @@
       "capability_scope": "controlled full-joint change detection prototype only",
       "probe_commands": [
         [
-          "python3",
-          "-B",
-          "nodes/N038-full-joint-change-detection/full_joint_change.py",
-          "--output",
-          "/tmp/n040_n038.json"
+          "<probe omitted in view>"
         ]
       ]
     },
@@ -550,17 +522,17 @@
       "summary": "建立 handoffs 入口索引、状态区分与写回约定；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "handoff 入口/状态区分/写回约定（限定）；无节点内 REVIEW，报告在 handoffs/"
+      "scope": "handoff 入口/状态区分/写回约定（限定）；无节点内 REVIEW，报告在 [PATH]"
     },
     {
       "id": "N025",
       "kind": "conclusion",
-      "title": "N025 STRUCTURE handoffs/ 职责",
+      "title": "N025 STRUCTURE [PATH] 职责",
       "status": "completed",
-      "summary": "在 STRUCTURE 增加 handoffs/ 职责与非替代边界；工程 PASS 限定，科学 N/A",
+      "summary": "在 STRUCTURE 增加 [PATH] 职责与非替代边界；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "STRUCTURE handoffs/ 职责最小修订（限定）"
+      "scope": "STRUCTURE [PATH] 职责最小修订（限定）"
     },
     {
       "id": "N029",
@@ -1134,7 +1106,7 @@
       "from": "N024",
       "to": "N025",
       "type": "derives",
-      "reason": "N024 复核/结果指出 STRUCTURE 未定义 handoffs/，N025 补职责"
+      "reason": "N024 复核/结果指出 STRUCTURE 未定义 [PATH]，N025 补职责"
     },
     {
       "from": "N024",
