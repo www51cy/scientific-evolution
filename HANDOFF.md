@@ -7,7 +7,7 @@
 - **远端/核对**：`git fetch origin`；核对完整 HEAD 与实际分支；当前基线以 `BASELINE.md` 为准（历史版本保留）。
 - **当前科学坐标**：主动主线 `L001`（科学演化系统自身机制/规则/证据/基线演化，active）；分支 `L002–L007`（返回或停止，见 `PROJECT_MAP.md`）；科学演化系统自身历史与节点状态以 `CURRENT.md`/`README.md` 与节点结果为准；真实领域/子项目应用线尚未开始（GAP-01）。
 - **当前关键事实**：定义 E1–E6/E6a/E6b 与 X1–X4 盲评；自主+出处双维度目标；强制 commit+SHA-256；N015 检器检出边界（D1–D5 检出、D6–D9 未检出；`SUPPORTED` 仅限九类/固定快照）；基线版本与状态见 `BASELINE.md`；GAP-02 自主 E6b 未真实验证；§58 `INCONCLUSIVE`（GAP-03）。
-- **最近复核交接（N071）**：N071 双臂反事实复核为工程 `PARTIAL`/科学 `INCONCLUSIVE`（路径/目录名+session gitStatus 泄露实验身份；单对无重复/盲化使 H3 严格归因不成立）；N070 `PARTIAL`；**N070/N071 正式网络/PROJECT_MAP 回流暂缓**；重做需中性命名/洁净环境/多组重复随机化并新预注册+复核；E6b `partial`、I2 未执行、MW-001 `RECORDED`、GAP-01 未开始。
+- **最近复核交接（N071/中性执行环境）**：N071 双臂反事实复核为工程 `PARTIAL`/科学 `INCONCLUSIVE`（路径/目录名+session gitStatus 泄露实验身份；单对无重复/盲化使 H3 严格归因不成立），复核后残留文字已由 `575f47b164328cf108b014a7b87acfdb23a9b29b` 显式勘误（不改裁定、不构成新复核）；N070 `PARTIAL`；**N070/N071 正式网络/PROJECT_MAP 回流暂缓**；重做需中性命名/洁净环境/多组重复随机化并新预注册+复核；中性隔离实验环境已建于 `8974016f0ba7dfb34013c278111a717caef497ac`（`tools/neutral_experiment_env/`），**待独立审计**（任务 `handoffs/20261226-neutral-experiment-env-audit.md`），通过前不启动 N072；E6b `partial`、I2 未执行、MW-001 `RECORDED`、GAP-01 未开始。
 - **方法资产**：`MW-001` [多窗口科研协作](science/MULTI_WINDOW_COLLABORATION.md) 状态 `RECORDED`（未在本仓库 `REUSED`）；开工前按 `GOVERNANCE.md` §2.2 读取适用方法/反证，节点记录继承方法、消费证据/代码、改变决定；无适用写 `N/A`。
 - **当前协作任务**：先读 [`handoffs/README.md`](handoffs/README.md)（仅任务/结果导航，不含逐任务当前状态）。任务定义、固定结果路径与写回目标见各任务文件；构造窗口消费后在同一提交向任务文件末尾追加 `## 消费记录（仅构造窗口追加）`。验收/状态以追加消费记录与节点/结果固定证据为准。任务写入远端后，读取同一仓库的窗口即可看到任务，不要求自动 consumer/trigger。任务存在/可见不等于后继窗口已实际消费并改变决定。
 - **科学节点状态**：节点与协作任务的当前状态以 `CURRENT.md`/`README.md` 状态表、任务文件消费记录和固定节点结果为准；旧记录保留。
