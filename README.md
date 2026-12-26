@@ -75,6 +75,7 @@
 | N053 修订真正 I2 无前史窗口自主性验证设计（仅设计） | [I2_DESIGN.md](nodes/N053-i2-revised-experiment-design/I2_DESIGN.md) | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，1 项阻塞已在修订提交更正但未再复核；科学/经验 `N/A`；见 [REVIEW](nodes/N053-i2-revised-experiment-design/REVIEW.md)、[RESULT](nodes/N053-i2-revised-experiment-design/RESULT.md)） |
 | N054 N053 修订版 I2 设计的独立复核验证 | [VERIFICATION.md](nodes/N054-n053-revised-design-verification/VERIFICATION.md) | `PASS`（工程/治理，限定范围：设计文档层面；1 轮独立上下文 AI 复核 PASS；科学/经验 `N/A`；不改变 N053 `PARTIAL`/I2 未执行/E6b `partial`；见 [REVIEW](nodes/N054-n053-revised-design-verification/REVIEW.md)、[RESULT](nodes/N054-n053-revised-design-verification/RESULT.md)） |
 | N055 真正 I2 验证的准备包实现（固定变体/遮罩输入/中性任务/评分与执行协议） | [package/manifest.json](nodes/N055-i2-preparation-package/package/manifest.json) | `PARTIAL`（工程/治理：复核 1/1 轮 PARTIAL，3 项阻塞已在修订提交更正但未再复核；科学/经验 `N/A`；不得据此启动 I2；见 [REVIEW](nodes/N055-i2-preparation-package/REVIEW.md)、[RESULT](nodes/N055-i2-preparation-package/RESULT.md)） |
+| N056 N055 I2 准备包的后继修订与语义边界/源漂移修复 | [PREREGISTRATION](nodes/N056-i2-package-revision/PREREGISTRATION.md) | `PENDING`；实施中（[RESULT](nodes/N056-i2-package-revision/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -148,6 +149,7 @@ nodes/N052-return-flow-data-quality-and-i2-handoff/ 成果回流修正、网络�
 nodes/N053-i2-revised-experiment-design/ 修订真正 I2 无前史窗口自主性验证设计（仅设计）：预注册、结果、复核
 nodes/N054-n053-revised-design-verification/ N053 修订版 I2 设计的独立复核验证：预注册、报告、复核
 nodes/N055-i2-preparation-package/      真正 I2 验证准备包（固定变体/遮罩输入/中性任务/评分与执行协议）：预注册、包、结果、复核
+nodes/N056-i2-package-revision/         N055 I2 准备包后继修订与语义边界/源漂移修复：预注册、包、结果、复核
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
