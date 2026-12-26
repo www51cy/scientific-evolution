@@ -4,7 +4,8 @@
 
 ## 1. 预注册与固定版本
 
-- 预注册提交：`5e6a6597e4a4134ec33f63342706efde4bb24e2f`；预注册：`5e6a6597e4a4134ec33f63342706efde4bb24e2f:nodes/N058-c-line-checker-detection-study/PREREGISTRATION.md#sha256:9e5ddd459be59feaf173eb9b0cab8ec13083f90839bd70498be8eddc369be9f1`。
+- 预注册（原提交，旧版保留）：`5e6a6597e4a4134ec33f63342706efde4bb24e2f:nodes/N058-c-line-checker-detection-study/PREREGISTRATION.md#sha256:9e5ddd459be59feaf173eb9b0cab8ec13083f90839bd70498be8eddc369be9f1`。
+- 预注册证据引用格式修订（内容不变）：`088fb567a34d6337d98bbb56a633b7a56dcf836f:nodes/N058-c-line-checker-detection-study/PREREGISTRATION.md#sha256:56e206fb13c53bec0c7cb391d4b703262da714da575b210cba8ba77bf0fe9350`；修订记录：`088fb567a34d6337d98bbb56a633b7a56dcf836f:nodes/N058-c-line-checker-detection-study/PREREGISTRATION_REVISION.md#sha256:282db39adec2520edc6304af38035fc7050405b073e2446b0fca3fdb62e331bf`。
 - 固定源提交：`27f868b4b37f048898093d37e8e0c27e9cf4b5f3`。
 - 产品/工程提交：`872ba893900ef3d7c108f37b22601e03eb1dbf7c`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
