@@ -6,10 +6,12 @@
 
 - 预注册提交：`f4f60ee7fbcee7c07d23c4b39c02399dc3825e06`；预注册：`f4f60ee7fbcee7c07d23c4b39c02399dc3825e06:nodes/N065-bot-role-definitions/PREREGISTRATION.md#sha256:6dec30c9cfdac324f1ad88ffc07bbb247e474c9fd5306349cf628e7511a63823`。
 - 固定源提交：`5512caead2fdbd7d60a2296c23b7974db0532434`。
-- 产品/工程提交：`e5d6ff23eae08884b6f5002c7b2efc8931cf3f2d`。
-- 阶段状态：`PENDING`（待 1 轮独立复核）。
+- 产品/工程提交：`e5d6ff23eae08884b6f5002c7b2efc8931cf3f2d`；待复核结果提交：`105d63a49d88ff4def66da47d20b23092d5d516b`；复核后修订提交：`9835fd2890d4b8305d3e60754ba0f2afa941abc1`。
+- 独立复核（1/1 轮，I1）：`9835fd2890d4b8305d3e60754ba0f2afa941abc1:nodes/N065-bot-role-definitions/REVIEW.md#sha256:827097ec2400f0299becaf5e404a56f286cb041c025d8bea48ae27e0ac8a7aeb`（对象提交 `105d63a49d88ff4def66da47d20b23092d5d516b`）→ **`PARTIAL`**（无 BLOCKER/MAJOR；3 MINOR、1 NOTE；核心内容/证据/保护文件/测试通过）。
+- 修订记录：`9835fd2890d4b8305d3e60754ba0f2afa941abc1:nodes/N065-bot-role-definitions/REVISION.md#sha256:ae6fac41846c476a452e86d819898d5467daaf81dad469fa0c798c9af22f6c37`。
+- 阶段状态：`PARTIAL`（1/1 复核 PARTIAL；3 MINOR 文档/入口发现已修订但未再复核，不签发 PASS）。
 
-## 2. 实施摘要与固定引用（产品提交待固定）
+## 2. 实施摘要与固定引用
 
 新增 `bots/` 角色操作职责卡（非权威、可修订；角色由委方/科研经理指派）：
 - 目录说明：`e5d6ff23eae08884b6f5002c7b2efc8931cf3f2d:bots/README.md#sha256:cf2491f4091fee59f60d194aa168929469c78edd7785d64aad6e401dcec361e8`
@@ -37,16 +39,17 @@
 
 ## 5. 结果裁定（待独立复核）
 
-- 工程/治理验收：`PENDING`（待 1 轮独立上下文 AI 复核）。
-- 科学/经验裁定：`N/A`（结构/协作工件节点，不产生新经验主张）。
-- 复核轮次与预算核对：0 / 1（待复核）。
+- 工程/治理验收：`PARTIAL`（1/1 轮独立复核 `PARTIAL`：角色卡/STRUCTURE/证据/保护文件/测试通过；3 MINOR 文档/入口发现已修订、1 NOTE 处理，按预算未再复核，不签发 PASS；后继新工作包须新预注册+新复核预算）。
+- 科学/经验裁定：`N/A`（结构/协作工件节点，不产生新经验主张；不改变任何既有科学裁定）。
+- 复核轮次与预算核对：1 / 1（已用尽）。
+- 复核是否覆盖前提、继承假设与出处链：是；复核核验提交链/哈希/保护文件/角色卡内容/测试；修订后版本未再覆盖。
 - 内部一致与外部/经验有效性分开：文档/结构/检查一致为工程证据；角色卡实际效果未验证。
 
 ## 6. 认识变化与对现行规则影响
 
 - 认识变化：明确补上科研经理/复核/构造三个角色的操作职责卡；把“科学优先审计、纯格式 MINOR 不循环阻断、候选≥3+决策 trace、位置自选需保存原始输出与选择记录”固定为可修订操作工件。
 - 对现行规则影响：`维持暂定`；不修改正式规范/治理/预算/权限；角色卡本身可被后续证据修订。
-- 修订记录：无（预注册/旧记录未改）。
+- 修订记录：无内容/结构修订；复核后文档/入口修订见 `9835fd2890d4b8305d3e60754ba0f2afa941abc1:nodes/N065-bot-role-definitions/REVISION.md#sha256:ae6fac41846c476a452e86d819898d5467daaf81dad469fa0c798c9af22f6c37`。
 
 ## 7. 方法与线继承
 

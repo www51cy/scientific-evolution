@@ -84,7 +84,7 @@
 | N062 Q_GAP04 第三轮 C 线受控研究：R7 一致性、R9 强内容、R6 token 解析与子模块边界（给定条件下） | [EXPERIMENT.md](nodes/N062-q-gap04-boundaries-study/EXPERIMENT.md) | `PARTIAL`（工程/治理：1/1 轮独立上下文 AI 复核 PARTIAL，3 MINOR 文档/入口发现已在 `129b427a6f8e20f060d309279e1d5ee591d9f2bf` 修订、2 NOTE 限制记录未再复核，不签发 PASS；科学/经验 `SUPPORTED_LIMITED` 限定固定 8 快照/16 注入/候选规则；R7 仅窄矛盾、R9_STRONG 仍启发式、D7 一般语义未解决；规则未采纳、GAP-04 未关闭；见 [REVIEW](nodes/N062-q-gap04-boundaries-study/REVIEW.md)、[REVISION](nodes/N062-q-gap04-boundaries-study/REVISION.md)、[RESULT](nodes/N062-q-gap04-boundaries-study/RESULT.md)） |
 | N063 N062 结果回流科研推演网络/地图（含 Q_GAP04 关系） | [network.json](science/network/network.json) | `PARTIAL`（工程/治理：1/1 轮独立上下文 AI 复核 PARTIAL，无 BLOCKER/MAJOR；3 MINOR 文档/入口发现已在 `c86d83f4dabacf554443a20e22b7239a5c8e0986` 修订但未再复核，不签发 PASS；科学/经验 `N/A`；见 [REVIEW](nodes/N063-n062-network-flowback/REVIEW.md)、[REVISION](nodes/N063-n062-network-flowback/REVISION.md)、[RESULT](nodes/N063-n062-network-flowback/RESULT.md)） |
 | N064 AI 位置自选研究：N015 故障注入方法跨问题复用——网络校验器损坏检出边界（给定条件下） | [EXPERIMENT.md](nodes/N064-network-validator-fault-injection/EXPERIMENT.md) | `PARTIAL`（工程/治理：1/1 轮独立上下文 AI 复核 PARTIAL，4 MINOR 已修订、3 NOTE 记录未再复核，不签发 PASS；科学/经验 `SUPPORTED_LIMITED` 限定固定网络快照/21 类损坏/当前 validate；方法迁移为 I1 给定条件复用证据；非真实领域；见 [REVIEW](nodes/N064-network-validator-fault-injection/REVIEW.md)、[REVISION](nodes/N064-network-validator-fault-injection/REVISION.md)、[RESULT](nodes/N064-network-validator-fault-injection/RESULT.md)） |
-| N065 `bots/` 角色职责卡（科研经理/独立复核/构造窗口） | [bots/README.md](bots/README.md) | `PENDING`（实施完成待独立复核；见 [PREREGISTRATION](nodes/N065-bot-role-definitions/PREREGISTRATION.md)、[RESULT](nodes/N065-bot-role-definitions/RESULT.md)） |
+| N065 `bots/` 角色职责卡（科研经理/独立复核/构造窗口） | [bots/README.md](bots/README.md) | `PARTIAL`（工程/治理：1/1 轮独立上下文 AI 复核 PARTIAL，3 MINOR 文档/入口发现已在 `9835fd2890d4b8305d3e60754ba0f2afa941abc1` 修订但未再复核，不签发 PASS；科学/经验 `N/A`；见 [REVIEW](nodes/N065-bot-role-definitions/REVIEW.md)、[REVISION](nodes/N065-bot-role-definitions/REVISION.md)、[RESULT](nodes/N065-bot-role-definitions/RESULT.md)） |
 
 节点状态以本表与各节点 `RESULT.md` 为准；当前节点实施/复核状态以本表最新行为准。现行元目标要求“自主、持续实现科学演化”，并同时要求每个新开始有可核验出处（`CHARTER.md`；N016/N017 修订）；证据引用必须绑定完整 40 位 commit + 路径 + 64 位小写 SHA-256（`GOVERNANCE.md` §4.1.1）；任何拒绝/不改变判断须给出否证与复评条件（`GOVERNANCE.md` §6.4、`AGENTS.md`）；远端多窗口恢复见 [HANDOFF.md](HANDOFF.md)。N004/N005/N007/N010 未通过记录保留；§58 五问评估结论为 `INCONCLUSIVE`：当前暂不直接吸收，复评条件见 N011 RESULT。项目尚未被证明具备科学演化能力；下一步应按 [GOVERNANCE.md](GOVERNANCE.md) §3 选择首个由真实问题或缺口驱动的节点，先预注册再实施。
 
@@ -100,6 +100,7 @@ AGENTS.md          执行入口：暂定判断、拒绝条件、出处与证据�
 CURRENT.md         派生当前状态入口（非权威；见 HANDOFF）
 HANDOFF.md         远端多窗口恢复与交接入口
 handoffs/README.md 远端任务/结果导航目录（不维护逐任务状态；任务文件与构造消费记录为准）
+bots/README.md     角色操作职责卡（科研经理/独立复核/构造窗口；非权威、可修订；见 STRUCTURE §2.5）
 BASELINE.md        周期参照基线版本与升级/回退规则
 templates/NODE.md  九问节点骨架（含第 11 节对现行规则的影响）
 nodes/N001-define-scientific-evolution/  定义节点：预注册、案例集、复核、结果
