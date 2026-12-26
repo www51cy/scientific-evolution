@@ -27,6 +27,8 @@
 
 | 2026-12-26 N060 远端核验审计与下一步裁决 | [审计归档](20261226-n060-audit-and-next-step.md)，审计源 HEAD `e70229c86fc6460955a7f7312ddf01fdf2846a69` | [N060 预注册](../nodes/N060-q-gap04-checker-rules-study/PREREGISTRATION.md)；[N060 实验](../nodes/N060-q-gap04-checker-rules-study/EXPERIMENT.md)；[N060 结果](../nodes/N060-q-gap04-checker-rules-study/RESULT.md)；[机器结果](../nodes/N060-q-gap04-checker-rules-study/results.json) | N060 静态核对数据与预注册一致但工程/治理仍 PENDING、待 1 轮 I1 复核；D7 未解决；CURRENT/PROJECT_MAP 已文字回流但机器网络未登记 N060；本轮未本地复跑，审计归档含证据边界、缺口、下一步裁决与距总目标判断 |
 
+| 2026-12-26 N061 远端核验审计与下一步裁决 | [审计归档](20261226-n061-audit-and-next-step.md)，审计源 HEAD `0f94fac0a861dffa2b39045ac05a4bf8fdf18b7f` | [N060 复核](../nodes/N060-q-gap04-checker-rules-study/REVIEW.md)；[N060 修订](../nodes/N060-q-gap04-checker-rules-study/REVISION.md)；[N061 预注册](../nodes/N061-n060-network-flowback/PREREGISTRATION.md)；[N061 复核](../nodes/N061-n060-network-flowback/REVIEW.md)；[N061 修订](../nodes/N061-n060-network-flowback/REVISION.md)；[N061 结果](../nodes/N061-n060-network-flowback/RESULT.md) | N060 I1 复核 PARTIAL、post-review baseline 补充未再复核；N061 完成 N060 网络回流（84/113/8）但 I1 复核 PARTIAL、修订未再复核；GAP-04 仍开放；归档含证据边界、残余问题、下一步裁决与距总目标判断 |
+
 ## 窗口接力约定
 
 1. **任务创建**：构造窗口把任务说明、固定背景提交、角色、边界、结果路径、写回目标（直接 `main` 或任务明确指定的分支/PR）和验收标准提交到 `handoffs/<task>.md`，并在本页任务目录登记链接。本页不写任务状态、验收结论或“结果待写入”断言。
