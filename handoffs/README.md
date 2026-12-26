@@ -18,6 +18,7 @@
 | 2026-12-26 N052 远端核验审计与 I2 后继裁决 | [审计归档](20261226-n052-audit-and-i2-next-step.md)，审计源 HEAD `886f7692bf56e8b19c0e772a04027a3126ba01b6` | [N052 结果](../nodes/N052-return-flow-data-quality-and-i2-handoff/RESULT.md)；[N052 复核](../nodes/N052-return-flow-data-quality-and-i2-handoff/REVIEW.md)；[I2 执行任务](20261226-n052-i2-autonomy-validation.md) | N052 工程/治理限域 PASS；I2 任务已建立但截至审计 HEAD 尚无执行结果；归档含未复跑边界、遗留问题和后继裁决 |
 | 2026-12-26 N052 I2 无前史窗口自主性验证 | [任务说明](20261226-n052-i2-autonomy-validation.md)，固定源提交 `97936504631cdbfaf5e6622b90fee01921a181dc` | 结果路径 `handoffs/20261226-n052-i2-autonomy-validation-result.md`（执行窗口写入；构造窗口消费后追加记录） | 仅 I2 新窗口执行；开放生成/选择/条件后继；不改网络/地图/历史；任务存在不等于已执行/验收 |
 | 2026-12-26 N053 远端核验审计与下一步裁决 | [审计归档](20261226-n053-audit-and-next-step.md)，审计源 HEAD `80d1c0579f93dc3cdcba864f9807def4655e985c` | [N053 设计](../nodes/N053-i2-revised-experiment-design/I2_DESIGN.md)；[N053 结果](../nodes/N053-i2-revised-experiment-design/RESULT.md)；[N053 复核](../nodes/N053-i2-revised-experiment-design/REVIEW.md) | N053 工程/治理 PARTIAL；设计已修订但未复核修订版；I2 未执行；归档记录证据边界、未解决项与后继裁决 |
+| 2026-12-26 N054 远端核验审计与下一步裁决 | [审计归档](20261226-n054-audit-and-next-step.md)，审计源 HEAD `e7c7f4d9020e1067f91a9bef4bc3dcdf6da9d486` | [N054 预注册](../nodes/N054-n053-revised-design-verification/PREREGISTRATION.md)；[N054 验证](../nodes/N054-n053-revised-design-verification/VERIFICATION.md)；[N054 结果](../nodes/N054-n053-revised-design-verification/RESULT.md)；[N054 复核](../nodes/N054-n053-revised-design-verification/REVIEW.md) | N054 工程/治理限域 PASS；N053 仍 PARTIAL，I2 未执行；归档记录输入方向性混杂、I2 前置阻塞与下一步实现工作包 |
 
 ## 窗口接力约定
 
