@@ -138,6 +138,14 @@ class ResearchNetworkTests(unittest.TestCase):
         node = run("node", "--id", "N050")
         self.assertIn('"scientific_status": "SUPPORTED"', node.stdout)
 
+    def test_n052_data_quality(self):
+        raw = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
+        gaps = raw["meta"]["known_gaps"]
+        self.assertEqual(sum("N051 自身" in g for g in gaps), 1)
+        refs = raw["current_position"]["source_refs"]
+        self.assertTrue(any("nodes/N050-e6b-strict-open-generation-replication/RESULT.md" in r for r in refs))
+        self.assertTrue(any("nodes/N051-recent-n048-n050-network-map-migration/RESULT.md" in r for r in refs))
+
     def test_invalid_status_fields_rejected(self):
         base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
         cases = [

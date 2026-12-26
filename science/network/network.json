@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "0.7",
+    "version": "0.8",
     "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs",
     "known_gaps": [
-      "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；N051 自身未入网/地图，不补造",
-      "E6b 仅 partial；无开放候选生成/无前史窗口验证；N049/N050 为 I1 限域试验，未证明 E6b met/I2",
+      "种子网络，非完整历史迁移；N001–N050 历史活动/过程已覆盖（部分以结果/过程节点表示）；未覆盖节点不补造",
+      "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验，未证明 E6b met/I2；无开放候选/无前史窗口/目标敏感验证",
       "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据",
       "N051 自身未入网/地图；N042/N044/N049/N050 审计/试验非阻塞注记保留；N015/N040/N041 工具未入能力清单",
       "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
@@ -1862,7 +1862,11 @@
       "3f375c076480e4b80e4eb600028c309f7ba2918a:CURRENT.md#sha256:748950d3ef2fd6a4dc1558512127fdde14a6b6142b9f5846452c63e2ec74aea2",
       "3f375c076480e4b80e4eb600028c309f7ba2918a:PROJECT_MAP.md#sha256:bc6fa1996d0171980eb86634c736485e1911e0656177ffe4db189cbdbbeb404c",
       "3f375c076480e4b80e4eb600028c309f7ba2918a:BASELINE.md#sha256:c75ddc6b5954354959fbf92024577bb2a23175e48f76446b4e5484d9ec66f616",
-      "bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/RESULT.md#sha256:5f5f50dfdb9c25c46c0973359992f399677c747f427f8067e0084c97acf50fdf"
+      "bbf296d43c16bf94b13caeed877ad90a34264f8b:nodes/N042-history-reconstruction-audit/RESULT.md#sha256:5f5f50dfdb9c25c46c0973359992f399677c747f427f8067e0084c97acf50fdf",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N050-e6b-strict-open-generation-replication/RESULT.md#sha256:d1a01269decbd2ebbe123d8348fc8d7ed7e2885bffc30a5d9e67bb863323146c",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N050-e6b-strict-open-generation-replication/REVIEW.md#sha256:d90e092cd66f93400d7d00e4209083ca7fb006a73fd40e2a2a35ac6e3cef32ff",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N051-recent-n048-n050-network-map-migration/RESULT.md#sha256:2d8475df1a4d2cd0029b3fda1f1e179c696275b7373fe2b81a972f6ccabe8036",
+      "6a6f78b8f5abf770d21c037559e78069f4c59926:nodes/N051-recent-n048-n050-network-map-migration/REVIEW.md#sha256:e1bb0a6aa1a8c6acd81799a3e4c857c948cb25434260c8f546629648f245ff09"
     ]
   }
 }

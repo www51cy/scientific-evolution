@@ -37,7 +37,7 @@ git branch --show-current
 ## 当前未解问题 / GAP
 
 - `GAP-01` 首个真实领域/子项目应用科学主线尚未开始；当前科学演化对象是根系统自身机制。
-- `GAP-02` E6b（系统自主生成并选择至少部分后继）尚无真实经验周期检验。
+- `GAP-02` E6b 尚无真实无前史/多轮自主经验周期检验：N041 `INCONCLUSIVE`；N049 工程 `PARTIAL`/科学 `INCONCLUSIVE`（严格逐候选判据未满足）；N050 `SUPPORTED` 仅限 I1 预注册四项操作性判据（4/4 各 3 可操作候选、均选 `Q_E6B` 开放窗口、`provenance_sensitive_only`；目标/分支未变）；仍缺 I2 无前史窗口、目标敏感性、多轮自主选择与 `met`。
 - `GAP-03` §58 五问吸收 `INCONCLUSIVE`；暂不直接吸收，复评触发见 [N011 EVALUATION-FIXED](nodes/N011-five-question-evaluation-fix/EVALUATION-FIXED.md)。
 - `GAP-04` N013 检查器 fail-open 与 D6–D9 漏检；N015 已测边界，检查器通过不能替代独立复核。
 - `GAP-05` N001–N003 复核轮次 3/2/2 对预算 1/1/1，历史偏差未追认。
