@@ -1,14 +1,14 @@
 {
   "meta": {
-    "version": "1.1",
+    "version": "1.2",
     "source_commit": "3f375c076480e4b80e4eb600028c309f7ba2918a",
     "root_intent": "从空白开始，建设一个能够自主、持续实现科学演化的系统。",
-    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs; N057 (2026-12-26 ruling) migrates N051-N056 activities and map coverage, adds capability-inheritance audit (tools used, not scientific capability); I2 not executed; E6b partial; N059 flows back N058 C-line study (REFUTED composite, R9 local support) as network node plus Q_GAP04 next-round question, with N015->N058 and N058->Q_GAP04 edges; no next C study or I2 executed; N061 flows back N060 Q_GAP04 study (engineering PARTIAL, science SUPPORTED_LIMITED limited; D7 unresolved; rules not adopted; GAP-04 open) as network node with Q_GAP04<->N060 edges",
+    "note": "research reasoning network seed; not an autonomous chooser; AI performs reasoning/next-step selection; N043 migrated N032/N033/N036-N042 activities from fixed refs, not full history; N045 adds optional engineering_status/scientific_status/scope with legacy status preserved; lifecycle not implemented; N046 migrates N009 activity; N047 migrates remaining historical activities N001-N003, N010-N018, N023-N025, N029, N034-N035; N048 migrates N043-N047 activities and updates map coverage; N051 migrates N048-N050 activities and map coverage; N052 data-quality fix: dedup known_gaps, current_position.source_refs updated to N050/N051 fixed refs; N057 (2026-12-26 ruling) migrates N051-N056 activities and map coverage, adds capability-inheritance audit (tools used, not scientific capability); I2 not executed; E6b partial; N059 flows back N058 C-line study (REFUTED composite, R9 local support) as network node plus Q_GAP04 next-round question, with N015->N058 and N058->Q_GAP04 edges; no next C study or I2 executed; N061 flows back N060 Q_GAP04 study (engineering PARTIAL, science SUPPORTED_LIMITED limited; D7 unresolved; rules not adopted; GAP-04 open) as network node with Q_GAP04<->N060 edges; N063 flows back N062 third C-line study (engineering PARTIAL, science SUPPORTED_LIMITED limited; R7 narrow; R9_STRONG heuristic; D7 general unresolved; rules not adopted; GAP-04 open) with Q_GAP04<->N062 edges",
     "known_gaps": [
-      "种子网络，非完整历史迁移；N001–N056 历史活动/过程与 N058/N060 C 线研究节点已覆盖（部分以结果/过程节点表示）；N057 迁移/审计节点未入网；未覆盖节点不补造",
+      "种子网络，非完整历史迁移；N001–N056 历史活动/过程与 N058/N060/N062 C 线研究节点已覆盖（部分以结果/过程节点表示）；N057 迁移/审计节点未入网；未覆盖节点不补造",
       "E6b 仅 partial；N049 INCONCLUSIVE/N050 SUPPORTED 限 I1 试验、N053/N055/N056 复核 PARTIAL 修订未再复核；I2 未执行、未证明 E6b met；无前史窗口与目标敏感验证",
-      "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据；C 线首轮 N058 已执行（REFUTED/R9 局部支持）；第二轮 N060 已执行（SUPPORTED_LIMITED 限固定 6 快照/11 注入/候选规则；D7 未解决；规则未采纳；GAP-04 未关闭）；Q_GAP04 仍 open_partial；不证明自主连续闭环",
-      "N051–N056 已入网/地图（N057）；N058 已入网/地图（N059）；N060 已入网/地图（N061）；剩余缺口：N015/N040/N041 工具未入能力清单；lifecycle 未实施；部分分支归属未登记；能力继承仅工具调用审计，跨问题复用未证明；N042/N044/N049/N050 等非阻塞注记保留",
+      "GAP-01 真实领域/外部数据应用未开始；PR001 为固定合成数据；C 线 N058（REFUTED/R9 局部支持）、N060（SUPPORTED_LIMITED 限 6 快照/11 注入/候选规则）、N062（SUPPORTED_LIMITED 限 8 快照/16 注入/候选规则；R7 仅窄；R9_STRONG 启发式；D7 一般语义未解决）已执行；规则未采纳、GAP-04 未关闭；Q_GAP04 仍 open_partial；不证明自主连续闭环",
+      "N051–N056 已入网/地图（N057）；N058 已入网/地图（N059）；N060 已入网/地图（N061）；N062 已入网/地图（N063）；剩余缺口：N015/N040/N041 工具未入能力清单；lifecycle 未实施；部分分支归属未登记；能力继承仅工具调用审计，跨问题复用未证明；N042/N044/N049/N050 等非阻塞注记保留",
       "状态语义仅部分实施：新增 engineering_status/scientific_status/scope；lifecycle 未实施；旧 status 兼容保留；部分分支归属未登记"
     ]
   },
@@ -1194,6 +1194,24 @@
         "f66c71f0e7ed90ec5d818c681f0bf2232f327d98:nodes/N060-q-gap04-checker-rules-study/REVISION.md#sha256:1a8d115c40382fa95faf9df02f9be51fed4f4f7dd9a6991140692800a4862934",
         "f66c71f0e7ed90ec5d818c681f0bf2232f327d98:nodes/N060-q-gap04-checker-rules-study/baseline_supplement.json#sha256:dcfd406ef501b399d4e7d2ffa4ae4da69889b21fdf4a2c719d696235d8caea47"
       ]
+    },
+    {
+      "id": "N062",
+      "kind": "experiment",
+      "title": "N062 Q_GAP04 第三轮 C 线受控研究：R7 一致性、R9 强内容、R6 token 解析与子模块边界（给定条件下）",
+      "status": "completed",
+      "summary": "8 固定快照/16 注入/干净对照：R6_PARSE/R7_CLAIM/R8_LINE/R8_REF/R9_HEAD/R9_CONTENT/R9_STRONG 干净 0 且对应注入检出；R9_CONTENT 漏检 D9_FAKE、R9_STRONG 检出（仍启发式）；R7_CLAIM 仅窄全 PASS 声明矛盾；子模块跳过边界 0 vs 1；D7 一般语义未解决；候选规则未采纳、不改 checker/基线、GAP-04 未关闭；非真实领域",
+      "engineering_status": "PARTIAL",
+      "scientific_status": "SUPPORTED_LIMITED",
+      "scope": "给定条件下固定 8 快照/16 注入受控研究；H1–H6 按预注册限域支持；R7 仅窄全 PASS 声明矛盾；R9_CONTENT 漏检 D9_FAKE、R9_STRONG 检出但不验证真实性；R6_PARSE 与子模块跳过边界；D7 一般语义未解决；复核 PARTIAL 修订未再复核；非真实领域/不证明 E6b/I2/自主闭环",
+      "source_refs": [
+        "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/PREREGISTRATION.md#sha256:de2db7012416907d9250b0d7b2335a15068e1f7c828c5510423cb9f6a3a188ad",
+        "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/RESULT.md#sha256:291eb52a679631dcb79e59569b309d6240d2d44762cf7839d28c89ed9eb51228",
+        "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/REVIEW.md#sha256:86c4bc5d5e2bd5a61c7bced552e05835e58985b4929c91a0b506d6a46dcadfbd",
+        "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/EXPERIMENT.md#sha256:830b2fcc54a0e1e523757c0399248c43a12f0da9323f67e308e5d0e08d544eea",
+        "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/REVISION.md#sha256:859e268338cf8d1df039b87e76e65f5e496ccc643b5ad666e9911750d1cb133b",
+        "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/results.json#sha256:600acea6d6b308a94b291840cabee6e0199847793c5553253e73fd1ce18f4a08"
+      ]
     }
   ],
   "edges": [
@@ -1874,6 +1892,18 @@
       "to": "Q_GAP04",
       "type": "informs",
       "reason": "N060 限域结果部分回应 Q_GAP04（R6/R8/R9 形态在固定快照可区分；D7 未解决）；Q_GAP04 保持 open_partial、GAP-04 未关闭"
+    },
+    {
+      "from": "Q_GAP04",
+      "to": "N062",
+      "type": "derives",
+      "reason": "N062 按 Q_GAP04 与 N061 审计 §6.2 执行第三轮机制边界研究（8 快照/16 注入）；不表示 Q_GAP04 已解决"
+    },
+    {
+      "from": "N062",
+      "to": "Q_GAP04",
+      "type": "informs",
+      "reason": "N062 限域结果部分回应 Q_GAP04（R6_PARSE/R7_CLAIM/R8/R9_STRONG/子模块边界在固定快照可区分；D7 一般语义未解决）；Q_GAP04 保持 open_partial、GAP-04 未关闭"
     }
   ],
   "branches": [
@@ -1929,7 +1959,8 @@
         "N056",
         "N058",
         "Q_GAP04",
-        "N060"
+        "N060",
+        "N062"
       ]
     },
     {
@@ -2034,7 +2065,7 @@
   ],
   "current_position": {
     "mainline": "L001 科学演化系统自身机制/证据/能力演化",
-    "summary": "已有定义/治理/证据骨架、N001–N058 历史活动/研究节点、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N056 迁移、N058 C 线首轮受控研究（复合假设 REFUTED、R9 局部支持）与 N060 第二轮受控研究（SUPPORTED_LIMITED 限 6 快照/11 注入/候选规则；D7 未解决；规则未采纳；GAP-04 未关闭）与 Q_GAP04 开放问题；N049 INCONCLUSIVE/N050 SUPPORTED 仅限 I1 既有记录，E6b 仍 partial（I2 未执行，N053/N055/N056/N057/N058/N059/N060 复核 PARTIAL）、MW-001 RECORDED、GAP-01 未开始；剩余缺口：N015/N040/N041 工具未入能力清单、lifecycle、部分分支归属；能力继承审计仅记录工具/探针调用，跨问题复用未证明；C 线下一轮/B 线复核未执行。",
+    "summary": "已有定义/治理/证据骨架、N001–N058 历史活动/研究节点、N015/N026/N039 固定数据经验、N034/N035/N037/N038 受控机制原型、N048–N056 迁移、N058 首轮（REFUTED/R9 局部支持）、N060 第二轮（SUPPORTED_LIMITED 限 6 快照/11 注入/候选规则）与 N062 第三轮（SUPPORTED_LIMITED 限 8 快照/16 注入/候选规则；R7 仅窄、R9_STRONG 启发式、D7 一般语义未解决；规则未采纳；GAP-04 未关闭）与 Q_GAP04 开放问题；N049 INCONCLUSIVE/N050 SUPPORTED 仅限 I1 既有记录，E6b 仍 partial（I2 未执行，N053/N055/N056/N057/N058/N059/N060/N061/N062 复核 PARTIAL）、MW-001 RECORDED、GAP-01 未开始；剩余缺口：N015/N040/N041 工具未入能力清单、lifecycle、部分分支归属；能力继承审计仅记录工具/探针调用，跨问题复用未证明；C 线下一轮/B 线复核未执行。",
     "open_questions": [
       "Q_E6B",
       "Q_DOMAIN",
@@ -2087,7 +2118,9 @@
       "b2c851e00fd0350134be59523d099274d7043f26:nodes/N058-c-line-checker-detection-study/RESULT.md#sha256:1982deb793a43e37cb8c9cb05152cd20d8cd70634c8b52f03dfa98b03b0063f8",
       "b2c851e00fd0350134be59523d099274d7043f26:nodes/N058-c-line-checker-detection-study/REVIEW.md#sha256:2667304141ea5f6c8c4850261f745336a526d578ee866bf2e251d45f6ebf8aa1",
       "f66c71f0e7ed90ec5d818c681f0bf2232f327d98:nodes/N060-q-gap04-checker-rules-study/RESULT.md#sha256:adc2072353b17afb11183e3d7c0c35a013dd8f81324bf3056960910c116fefa5",
-      "f66c71f0e7ed90ec5d818c681f0bf2232f327d98:nodes/N060-q-gap04-checker-rules-study/REVIEW.md#sha256:ea731e60ec38bbaecda526ca69d723da37971d55e5c35ecb43f9c78b9564de97"
+      "f66c71f0e7ed90ec5d818c681f0bf2232f327d98:nodes/N060-q-gap04-checker-rules-study/REVIEW.md#sha256:ea731e60ec38bbaecda526ca69d723da37971d55e5c35ecb43f9c78b9564de97",
+      "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/RESULT.md#sha256:291eb52a679631dcb79e59569b309d6240d2d44762cf7839d28c89ed9eb51228",
+      "edc7f5a0c2c8f85c9945e621199b270090e2ec4e:nodes/N062-q-gap04-boundaries-study/REVIEW.md#sha256:86c4bc5d5e2bd5a61c7bced552e05835e58985b4929c91a0b506d6a46dcadfbd"
     ]
   }
 }
