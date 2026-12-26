@@ -6,14 +6,14 @@
 
 - 预注册提交：`e92718081acb9d211d0383eae368ab75808e5326`；预注册：`e92718081acb9d211d0383eae368ab75808e5326:nodes/N064-network-validator-fault-injection/PREREGISTRATION.md#sha256:324968280669f1b1f7b9dff3fab5b3bc004e58d4fcd9f9456a7865afd682aebd`。
 - 固定源提交：`504fefa42da4cf475f697a85061a17b52761998e`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`b5ade6179ff7743355752c5a06761d3105907510`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实验与结果（产品提交待固定）
 
-- 实验脚本：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N064-network-validator-fault-injection/run_network_fault_injection.py#sha256:e278d39c9c9f58d2d334dd46ba1e8d943f25c5ff624704aedd63cff29364c3d3`
-- 机器结果：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N064-network-validator-fault-injection/results.json#sha256:0c5e9a7f5038f90c451fae25f50078c617cf27c394b80609d8409673d804d449`
-- 研究报告：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N064-network-validator-fault-injection/EXPERIMENT.md#sha256:9e7d85c8ab5181b3a78dd0ca1f78937eef82208ae473266b0cb8252e3dc1c89f`
+- 实验脚本：`b5ade6179ff7743355752c5a06761d3105907510:nodes/N064-network-validator-fault-injection/run_network_fault_injection.py#sha256:e278d39c9c9f58d2d334dd46ba1e8d943f25c5ff624704aedd63cff29364c3d3`
+- 机器结果：`b5ade6179ff7743355752c5a06761d3105907510:nodes/N064-network-validator-fault-injection/results.json#sha256:0c5e9a7f5038f90c451fae25f50078c617cf27c394b80609d8409673d804d449`
+- 研究报告：`b5ade6179ff7743355752c5a06761d3105907510:nodes/N064-network-validator-fault-injection/EXPERIMENT.md#sha256:9e7d85c8ab5181b3a78dd0ca1f78937eef82208ae473266b0cb8252e3dc1c89f`
 - 被检输入：固定源 `504fefa42da4cf475f697a85061a17b52761998e` 的 `science/network/network.json`（85 节点/115 边/8 分支/7 能力/8 探针，meta 1.2；sha `7183b73a...`）与 `science/network/query.py`（sha `bca1a33e...`）。
 - 结果摘要（`results.json` 21 例）：
   - H1 干净基线：rc=0，`OK: network valid (85 nodes, 115 edges, 8 branches)` → 支持。
