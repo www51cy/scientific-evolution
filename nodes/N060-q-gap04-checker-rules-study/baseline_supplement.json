@@ -1,0 +1,145 @@
+{
+  "study": "N060 baseline supplement for injected cases (post-review)",
+  "source_commit": "4c45b3488823b377af15c5dd7883af854f50666d",
+  "note": "Post-review supplement; original results.json unchanged; not re-reviewed.",
+  "cases": [
+    {
+      "snapshot": "S0",
+      "defect": "D6",
+      "snapshot_commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D8_LINE",
+      "snapshot_commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D8_REF",
+      "snapshot_commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D9_HEAD",
+      "snapshot_commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D9_CONTENT",
+      "snapshot_commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D7",
+      "snapshot_commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D6",
+      "snapshot_commit": "b2c851e00fd0350134be59523d099274d7043f26",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D8_LINE",
+      "snapshot_commit": "b2c851e00fd0350134be59523d099274d7043f26",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D8_REF",
+      "snapshot_commit": "b2c851e00fd0350134be59523d099274d7043f26",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D9_HEAD",
+      "snapshot_commit": "b2c851e00fd0350134be59523d099274d7043f26",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D9_CONTENT",
+      "snapshot_commit": "b2c851e00fd0350134be59523d099274d7043f26",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      }
+    }
+  ],
+  "summary": {
+    "count": 11,
+    "baseline_detected": [],
+    "returncodes": {
+      "S0:D6": 0,
+      "S0:D8_LINE": 0,
+      "S0:D8_REF": 0,
+      "S0:D9_HEAD": 0,
+      "S0:D9_CONTENT": 0,
+      "S0:D7": 0,
+      "S4:D6": 0,
+      "S4:D8_LINE": 0,
+      "S4:D8_REF": 0,
+      "S4:D9_HEAD": 0,
+      "S4:D9_CONTENT": 0
+    }
+  }
+}

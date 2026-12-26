@@ -21,7 +21,7 @@
 | H1（R6_VERSION） | 干净 S0–S5 0 报错；S0/S4 D6 后报错 | 干净合计 R6_VERSION=0；`S0:D6`=1、`S4:D6`=1（core token 缺失/顺序断裂） | **支持（限定）** |
 | H2（R8_LINE） | 干净 0；S0/S4 D8_LINE 后报错 | 干净 R8_LINE=0；`S0:D8_LINE`=1、`S4:D8_LINE`=1 | **支持（限定）** |
 | H3（R8_REF） | 干净 0；S0/S4 D8_REF 后报错 | 干净 R8_REF=0；`S0:D8_REF`=1、`S4:D8_REF`=1 | **支持（限定）** |
-| H4（R9_HEAD vs R9_CONTENT） | 干净两者 0；D9_HEAD 两者均报错；D9_CONTENT 仅 R9_CONTENT 报错（R9_HEAD 通过） | 干净 R9_HEAD=0/R9_CONTENT=0；`S0:D9_HEAD`/`S4:D9_HEAD` 两者=1；`S0:D9_CONTENT`/`S4:D9_CONTENT` 仅 R9_CONTENT=1、R9_HEAD=0 | **支持（限定；证明 R9_HEAD 不足以覆盖内容失效）** |
+| H4（R9_HEAD vs R9_CONTENT） | 干净两者 0；D9_HEAD 两者均报错；D9_CONTENT 仅 R9_CONTENT 报错（R9_HEAD 通过） | 干净 R9_HEAD=0/R9_CONTENT=0；`S0:D9_HEAD`/`S4:D9_HEAD` 两者=1；`S0:D9_CONTENT`/`S4:D9_CONTENT` 仅 R9_CONTENT=1、R9_HEAD=0 | **支持（限定；表明 R9_HEAD 不足以覆盖内容失效，限定于构造注入）** |
 | H5（D7） | S0 D7 后 5 条规则均无特异命中 | `S0:D7` 全部规则=0（未检出） | **支持（负面：D7 未解决）** |
 | H6（基线对照） | S0–S5 快照自身检查器均 exit 0 | 6 快照 baseline rc 全 0 | **支持** |
 
