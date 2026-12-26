@@ -1,0 +1,136 @@
+{
+  "artifacts": {
+    "input.bin": {
+      "bytes": 25,
+      "sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4"
+    },
+    "prompt.txt": {
+      "bytes": 126,
+      "sha256": "0b030ed017102c182217d0f3be0736be6d037d537da07ac8525a23e71190db3d"
+    },
+    "stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout.stream.jsonl": {
+      "bytes": 8360,
+      "sha256": "62506d3ffd8ce42ca82a3c4583d23e43bc71497bf009ccd7ce25e767c6f94e3d"
+    },
+    "system_prompt.txt": {
+      "bytes": 197,
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    "transcript.session.jsonl": {
+      "bytes": 16992,
+      "sha256": "64506a8795f917dbf7d039a66c7ed94a72cc1237ecc2ea5c948273684a9d3f87"
+    }
+  },
+  "bad_tool_names": [],
+  "claude_cli_version": "2.1.353 (Claude Code)",
+  "command_argv": [
+    "claude",
+    "-p",
+    "--bare",
+    "--strict-mcp-config",
+    "--setting-sources",
+    "",
+    "--restricted",
+    "--tools",
+    "Read",
+    "--permission-mode",
+    "dontAsk",
+    "--disable-slash-commands",
+    "--model",
+    "sonnet",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--system-prompt",
+    "You are a helpful assistant. Follow the user's instruction using only the provided tools and materials. Work only inside the current working directory, and do not attempt to read files outside it.\n",
+    "<prompt-redacted>"
+  ],
+  "duration_s": 5.046,
+  "env_endpoint_sha256": "d8e02a25d3090b72550173dcb2a8c506490cb1f56b66b6afc3416b9ab7d9fe59",
+  "env_passthrough_names": [
+    "ANTHROPIC_API_KEY",
+    "ANTHROPIC_BASE_URL",
+    "CLAUDE_CODE_DISABLE_AUTO_UPDATE",
+    "CLAUDE_CODE_DISABLE_KEYCHAIN",
+    "CLAUDE_CODE_DISABLE_MDM",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+    "CLAUDE_CONFIG_DIR",
+    "DISABLE_AUTOUPDATER",
+    "HOME",
+    "NO_COLOR",
+    "PATH"
+  ],
+  "exit_code": 0,
+  "extra_workspace_files": [],
+  "finished_at_utc": "2026-12-26T15:14:08.841696+00:00",
+  "init_event": {
+    "claude_code_version": "2.1.353",
+    "cwd": "/tmp/f8ece9b06efaf7a7",
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "output_style": "default",
+    "tools": [
+      "Read"
+    ]
+  },
+  "input_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+  "isolation_checks": {
+    "init_cwd_matches_workspace": true,
+    "init_mcp_servers_empty": true,
+    "init_tools_only_read": true,
+    "no_api_key_in_subject_artifacts": true,
+    "no_forbidden_tokens_in_subject_artifacts": true,
+    "process_exit_zero": true,
+    "repo_path_absent_from_subject_artifacts": true,
+    "single_init_event": true,
+    "single_result_event": true,
+    "stdout_and_transcript_parseable": true,
+    "tool_uses_only_read_inside_workspace": true,
+    "transcript_captured": true,
+    "workspace_contains_only_neutral_input": true,
+    "workspace_under_tmp_and_outside_repo": true
+  },
+  "isolation_errors": [],
+  "leak_scan": {
+    "api_key_hits": [],
+    "forbidden_token_hits": {},
+    "repo_path_hits": []
+  },
+  "neutral_tmp_root": "/tmp",
+  "neutral_workspace_input_name": "item-6735389ffdabe4de",
+  "neutral_workspace_name": "f8ece9b06efaf7a7",
+  "observed_model": {
+    "assistant_messages": [
+      "deepseek-v4.1-flash"
+    ],
+    "init_reported": "claude-sonnet-5-5",
+    "requested": "sonnet"
+  },
+  "ok": true,
+  "outside_tool_reads": [],
+  "prompt_template_sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f",
+  "requested_model": "sonnet",
+  "run_id": "282e133cb1788c54",
+  "schema": "neutral-isolated-run-v1",
+  "session_transcript": {
+    "found_files": 1,
+    "lines": 24,
+    "parse_errors": 0
+  },
+  "started_at_utc": "2026-12-26T15:14:03.796212+00:00",
+  "system_prompt_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+  "timed_out": false,
+  "timeout_s": 600,
+  "tool_uses": [
+    {
+      "input": {
+        "file_path": "item-6735389ffdabe4de"
+      },
+      "name": "Read"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Read the file {{INPUT_FILE}} in the current directory using that exact relative file name, then reply with exactly: OK

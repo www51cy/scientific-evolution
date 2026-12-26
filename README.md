@@ -168,6 +168,7 @@ nodes/N055-i2-preparation-package/      真正 I2 验证准备包（固定变体
 nodes/N056-i2-package-revision/         N055 I2 准备包后继修订与语义边界/源漂移修复：预注册、包、结果、复核
 tools/check_docs.py                     本地文档一致性检查器（链接/SHA-256/节点状态）
 tools/test_check_docs.py                检查器测试
+tools/neutral_experiment_env/           中性隔离可审计实验执行环境（待独立审计；单次/批量运行、隔离自检、预检证据）
 qlib/                        子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
 nautilus_trader/             子项目（固定 commit；角色 UNKNOWN，见 STRUCTURE.md）
 scientific_evolution_pilot/  子项目（固定 commit；已发生 PR001 证据载体）

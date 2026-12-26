@@ -1,0 +1,74 @@
+{
+  "arms": [
+    {
+      "input_path": "/root/scientific-evolution/tools/neutral_experiment_env/preflight/batch_inputs/probe_one.dat",
+      "input_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+      "label": "probe_one"
+    },
+    {
+      "input_path": "/root/scientific-evolution/tools/neutral_experiment_env/preflight/batch_inputs/probe_two.dat",
+      "input_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+      "label": "probe_two"
+    }
+  ],
+  "design_path": "/root/scientific-evolution/tools/neutral_experiment_env/preflight/batch_design.json",
+  "design_sha256": "a170e4d6cc7d5ca5e19928f9680ef824cfd9489fa9c0125541fa041311e19534",
+  "finished_at_utc": "2026-12-26T15:14:08.842558+00:00",
+  "forbidden_tokens": [
+    "/root/scientific-evolution/tools/neutral_experiment_env/preflight/batch_inputs/probe_one.dat",
+    "/root/scientific-evolution/tools/neutral_experiment_env/preflight/batch_inputs/probe_two.dat",
+    "probe_one",
+    "probe_one.dat",
+    "probe_two",
+    "probe_two.dat"
+  ],
+  "model": "sonnet",
+  "ok": true,
+  "prompt_template_sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f",
+  "repeats": 1,
+  "runs": [
+    {
+      "arm": "probe_one",
+      "artifact_dir": "runs/e6a06978e2b14ea1",
+      "exit_code": 0,
+      "input_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+      "isolation_errors": [],
+      "observed_model": {
+        "assistant_messages": [
+          "deepseek-v4.1-flash"
+        ],
+        "init_reported": "claude-sonnet-5-5",
+        "requested": "sonnet"
+      },
+      "ok": true,
+      "order_index": 0,
+      "repeat": 0,
+      "run_id": "e6a06978e2b14ea1"
+    },
+    {
+      "arm": "probe_two",
+      "artifact_dir": "runs/282e133cb1788c54",
+      "exit_code": 0,
+      "input_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+      "isolation_errors": [],
+      "observed_model": {
+        "assistant_messages": [
+          "deepseek-v4.1-flash"
+        ],
+        "init_reported": "claude-sonnet-5-5",
+        "requested": "sonnet"
+      },
+      "ok": true,
+      "order_index": 1,
+      "repeat": 0,
+      "run_id": "282e133cb1788c54"
+    }
+  ],
+  "schedule_policy": "each repeat block shuffles all arms without replacement; opaque run_id random",
+  "schema": "neutral-isolated-batch-v1",
+  "seed": "preflight-seed",
+  "started_at_utc": "2026-12-26T15:13:57.144225+00:00",
+  "successful_runs": 2,
+  "system_prompt_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+  "total_runs": 2
+}

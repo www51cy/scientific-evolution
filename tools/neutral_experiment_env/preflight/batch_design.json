@@ -1,0 +1,17 @@
+{
+  "model": "sonnet",
+  "prompt_template_file": "batch_prompt_template.txt",
+  "system_prompt_file": "../system_prompt.txt",
+  "repeats": 1,
+  "seed": "preflight-seed",
+  "arms": [
+    {
+      "label": "probe_one",
+      "input": "batch_inputs/probe_one.dat"
+    },
+    {
+      "label": "probe_two",
+      "input": "batch_inputs/probe_two.dat"
+    }
+  ]
+}
