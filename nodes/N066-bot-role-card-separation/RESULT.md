@@ -6,16 +6,16 @@
 
 - 预注册提交：`2d8651102c7792c645b521933d6f8126cbb73dc5`；预注册：`2d8651102c7792c645b521933d6f8126cbb73dc5:nodes/N066-bot-role-card-separation/PREREGISTRATION.md#sha256:c746465dda5ce47d35fc2e7d02caa5c8b7bd621d6b7887baa5c216cce09607f2`。
 - 固定源提交：`a92ecce34298e3945b7969b16019fb5208e58216`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实施摘要与固定引用（产品提交待固定）
 
-- `bots/README.md`：`PRODUCT_COMMIT_PLACEHOLDER:bots/README.md#sha256:32bcedcf6637ada41f5d21edd94efd8c65a3dfe6de3c967797c00bb58bac4620`
-- `bots/research-manager.md`：`PRODUCT_COMMIT_PLACEHOLDER:bots/research-manager.md#sha256:ed75192adbe75dd4b6dc92ce99293c5f4bc779b94f6f80498f5fc69e58f18b8d`
-- `bots/reviewer.md`：`PRODUCT_COMMIT_PLACEHOLDER:bots/reviewer.md#sha256:ea1c29d07a10fe72ea8cfc5a677dda575c2764bf269c919a6a9191512cd469d1`
-- `bots/constructor.md`：`PRODUCT_COMMIT_PLACEHOLDER:bots/constructor.md#sha256:e8bdc6ee7e6f30bbb02016b8a8bc04474e75b2186119a1a85364bef65a390638`
-- `STRUCTURE.md`：`PRODUCT_COMMIT_PLACEHOLDER:STRUCTURE.md#sha256:60b2d82066477c3f5107a2f68dd9dfc41367f87f6976093a947bd2f5f30d0ffb`
+- `bots/README.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/README.md#sha256:32bcedcf6637ada41f5d21edd94efd8c65a3dfe6de3c967797c00bb58bac4620`
+- `bots/research-manager.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/research-manager.md#sha256:ed75192adbe75dd4b6dc92ce99293c5f4bc779b94f6f80498f5fc69e58f18b8d`
+- `bots/reviewer.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/reviewer.md#sha256:ea1c29d07a10fe72ea8cfc5a677dda575c2764bf269c919a6a9191512cd469d1`
+- `bots/constructor.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:bots/constructor.md#sha256:e8bdc6ee7e6f30bbb02016b8a8bc04474e75b2186119a1a85364bef65a390638`
+- `STRUCTURE.md`：`3309e200827ed7f11b2f61e2d4547e4318bb0ce5:STRUCTURE.md#sha256:60b2d82066477c3f5107a2f68dd9dfc41367f87f6976093a947bd2f5f30d0ffb`
 
 修订要点：
 - 删除角色卡中复制的项目特有规范/术语/阈值（E6b、I2/I1 分级、A/B/C 三线、E1–E6、GAP-0x、MW-001、阴性/拒绝性具体规则、文档 MINOR 不阻断等）；改为“项目目标/定义/术语/判据/预算/裁定规则一律从 `CHARTER/DEFINITION/GOVERNANCE/AGENTS/HANDOFF`、模板与固定节点记录读取；角色卡不定义/不复制/不替代规范；冲突以规范为准”。
