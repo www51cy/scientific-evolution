@@ -20,6 +20,7 @@
 - 记录结构/角色变更及其依据；
 - 根项目科研内容、方法经验资产与审计索引（`science/`，见 §2.3）；
 - 远端多窗口协作的 handoff 任务/结果索引与接力约定（`handoffs/`，见 §2.4）。
+- 角色操作职责卡（`bots/`，见 §2.5；非权威，不替代 `GOVERNANCE.md`/`HANDOFF.md`）。
 
 不承担：
 
@@ -78,6 +79,21 @@
 - 覆盖源任务、他人结果或旧记录；保存原始实验数据或机器能力证据（原始证据留在子项目）。
 
 `handoffs/`、`science/` 与 `nodes/` 同属根仓库的入口/索引与过程记录层，均为非权威来源：节点裁定以固定节点记录为准，方法资产以 `science/` 索引与固定证据为准；窗口接力按 `HANDOFF.md` 与 `handoffs/README.md` 执行。
+
+### 2.5 `bots/` 角色操作职责卡
+
+承担：
+
+- 固定科研经理（`bots/research-manager.md`）、独立复核者（`bots/reviewer.md`）、构造窗口（`bots/constructor.md`）的操作职责、输入/输出、审计严重度与质量门槛；
+- 明确科学有效性审查优先、纯文档格式 MINOR 不单独阻断/不自动派生节点、候选后继≥3 与决策 trace、I2/独立性边界。
+
+不承担：
+
+- 替代 `CHARTER.md`、`DEFINITION.md`、`GOVERNANCE.md`、`STRUCTURE.md`、`AGENTS.md`、`HANDOFF.md` 或固定节点裁定；
+- 扩权、自动派发、状态机、平台或预装权重/隐藏优先级；
+- 证明科学能力、E6b、I2 或自主连续闭环。
+
+`bots/` 角色卡为暂定可修订操作工件；与规范冲突时以规范与固定节点记录为准，修订按 `GOVERNANCE.md` §6/§8 保留旧/新记录。
 
 ## 3. 证据绑定与引用
 
