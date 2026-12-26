@@ -164,7 +164,7 @@ class ResearchNetworkTests(unittest.TestCase):
             self.assertIn('"scientific_status": "N/A"', node.stdout)
             self.assertIn('"status": "completed"', node.stdout)
         raw = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
-        self.assertEqual(raw["meta"]["version"], "1.0")
+        self.assertEqual(raw["meta"]["version"], "1.1")
         bmain = [b for b in raw["branches"] if b["id"] == "B_MAIN"][0]
         for nid in ("N051", "N052", "N053", "N054", "N055", "N056"):
             self.assertIn(nid, bmain["node_refs"])
@@ -187,13 +187,34 @@ class ResearchNetworkTests(unittest.TestCase):
         pos = run("position")
         self.assertIn("Q_GAP04", pos.stdout)
         raw = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(raw["nodes"]), 83)
-        self.assertEqual(len(raw["edges"]), 111)
+        self.assertEqual(len(raw["nodes"]), 84)
+        self.assertEqual(len(raw["edges"]), 113)
         self.assertEqual(len(raw["branches"]), 8)
-        self.assertEqual(raw["meta"]["version"], "1.0")
+        self.assertEqual(raw["meta"]["version"], "1.1")
         bmain = [b for b in raw["branches"] if b["id"] == "B_MAIN"][0]
         self.assertIn("N058", bmain["node_refs"])
         self.assertIn("Q_GAP04", bmain["node_refs"])
+
+    def test_n060_network_flowback(self):
+        p = run("path", "--to", "N060")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("Q_GAP04 --derives--> N060", p.stdout)
+        node = run("node", "--id", "N060")
+        self.assertEqual(node.returncode, 0, node.stderr)
+        self.assertIn('"engineering_status": "PARTIAL"', node.stdout)
+        self.assertIn('"scientific_status": "SUPPORTED_LIMITED"', node.stdout)
+        self.assertIn("Q_GAP04", node.stdout)
+        q = run("node", "--id", "Q_GAP04")
+        self.assertEqual(q.returncode, 0, q.stderr)
+        self.assertIn("N060", q.stdout)
+        pos = run("position")
+        self.assertIn("N060", pos.stdout)
+        raw = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(raw["nodes"]), 84)
+        self.assertEqual(len(raw["edges"]), 113)
+        self.assertEqual(raw["meta"]["version"], "1.1")
+        bmain = [b for b in raw["branches"] if b["id"] == "B_MAIN"][0]
+        self.assertIn("N060", bmain["node_refs"])
 
     def test_invalid_status_fields_rejected(self):
         base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
