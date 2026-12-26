@@ -8,7 +8,8 @@
 - 源提交：`6a6f78b8f5abf770d21c037559e78069f4c59926`。
 - 数据质量修正提交：`97936504631cdbfaf5e6622b90fee01921a181dc`。
 - handoff 任务提交：`ae2a4653dbb11f46630fd10df1bafc9195703eb7`。
-- 阶段状态：`PENDING`（待 1 轮独立复核）。
+- 复核对象结果版本：`0312c213dc38c8462cde447590ba3e7c0f6b6c79:nodes/N052-return-flow-data-quality-and-i2-handoff/RESULT.md#sha256:bf5df22d11e3066f8a2578f2a209cc347535c7149616c20f7c14251f67411273`。
+- 复核：1/1 轮独立上下文 AI 复核 **工程/治理 PASS**（无阻塞，8 条非阻塞注记）；科学/经验 `N/A`；详见 [REVIEW.md](REVIEW.md)。
 
 ## 2. 实施摘要与固定引用
 
@@ -37,14 +38,15 @@
 - 本节点不证明 I2 验证已发生；handoff 任务只是为独立窗口准备固定输入与判据；不能把任务存在写成“无前史窗口已验证”。
 - 未改变 N041 `INCONCLUSIVE`、N049 `PARTIAL/INCONCLUSIVE`、N050 `SUPPORTED` 限 I1、N044 `PARTIAL`、E6b `partial`、GAP-01 未开始、MW-001 `RECORDED`；未新增科学能力/真实领域。
 - 未执行更强消融/隐藏开放问题/I2；N050 的 provenance 差异仍部分来自节点删除机械结果，仅限“出处对可用证据不同”。
-- 独立复核尚未进行。
+- 独立复核：1/1 轮 I1 只读复核 **工程/治理 PASS**（无阻塞，8 条非阻塞注记，见 [REVIEW.md](REVIEW.md)）；科学/经验 `N/A`。
 
-## 5. 结果裁定（待独立复核）
+## 5. 结果裁定
 
-- 工程/治理验收：`PENDING`（待 1 轮独立上下文 AI 复核）。
-- 科学/经验裁定：`N/A`（数据质量/交接节点，不产生新经验主张；不改变既有科学裁定）。
-- 复核轮次与预算核对：0 / 1（待复核）。
-- 复核是否覆盖前提、继承假设与出处链：待复核。
+- 工程/治理验收：`PASS`（限定范围：GAP-02 回流/网络数据质量修正/16 项测试/I2 handoff 任务与导航；1 轮独立上下文 AI 复核 PASS；非外部人类/I2）。
+- 科学/经验裁定：`N/A`（数据质量/交接节点，不产生新经验主张；N041 `INCONCLUSIVE`、N044 `PARTIAL`、N049 `PARTIAL/INCONCLUSIVE`、N050 `SUPPORTED` 限 I1、E6b `partial`、GAP-01 未开始、MW-001 `RECORDED` 均未升级）。
+- 复核轮次与预算核对：1 / 1。
+- 复核是否覆盖前提、继承假设与出处链：是；复核核验提交链/11 文件 diff/75-103-8 计数/哈希/GAP-02/known_gaps/source_refs/handoff 任务/16 tests/保护文件未改。
+- 非阻塞注记（保留，见 REVIEW §3）：network known_gaps E6b 措辞可更精确；CURRENT GAP-02 省略真实领域验证；handoff 命令示例短写与固定输入未逐项列 SHA；PREREG 模板字段分散；预复核入口措辞（closure 更新）；RESULT 复评触发未单列；新增测试覆盖有限；handoff 行尾空格。
 - 内部一致与外部/经验有效性分开：文档/网络/任务/测试一致为工程证据；I2/真实领域/E6b 未证明。
 
 ## 6. 认识变化与对现行规则影响
