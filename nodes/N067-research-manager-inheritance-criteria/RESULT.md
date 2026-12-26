@@ -6,18 +6,18 @@
 
 - 预注册提交：`267e645d2fb109c24d33dc29f32d3be54efc6e84`；预注册：`267e645d2fb109c24d33dc29f32d3be54efc6e84:nodes/N067-research-manager-inheritance-criteria/PREREGISTRATION.md#sha256:cc2d1bff34e7aee0d2bdb53270e4f984521aa05463703cb6b3d9c59d08de30a5`。
 - 固定源提交：`30594f7371e80eaa3e0fdf15c27410ee776f83b8`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`a1c9ae2a1b38f06530b1f21545c83ddad7db547f`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实施摘要与固定引用（产品提交待固定）
 
-- `AGENTS.md` 新增小节「科研经理角色与科研继承/增量准入（暂定、可按治理修订）」：`PRODUCT_COMMIT_PLACEHOLDER:AGENTS.md#sha256:8c964bf6c0f53d0f557818413a005cc640a3aee0af659aa0a7426aa774d5e07f`
+- `AGENTS.md` 新增小节「科研经理角色与科研继承/增量准入（暂定、可按治理修订）」：`a1c9ae2a1b38f06530b1f21545c83ddad7db547f:AGENTS.md#sha256:8c964bf6c0f53d0f557818413a005cc640a3aee0af659aa0a7426aa774d5e07f`
   - 角色定位：科研经理是整体科研方向的责任研究者；以目标/事实/反证为基础主动发现问题、综合知识、提出方向与构造、组织研究与独立复核；不以任务完成/流程闭合/节点文档检查器通过代替科研进步；事实可修正判断；决策随事实发展。
   - 主线/支线/分叉与关系判据：对主线/支线/分叉/逻辑断点负责；重大路线变化同步 PROJECT_MAP/CURRENT；每个节点关系说明为何存在、继承/改变了什么、为何产生后继；区分关系类型；无证据关系保持未知、不补造因果；停止/反证路线保留为有界反证；路线转换检查仅凭仓库能否恢复目标、证据边界、问题/反证、下一步与停止路线。
   - 增量准入五问（方向/构造决策前在裁决/预注册记录，不另建表格/流程）：为什么上一步产生这一步；继承了什么；解决什么新科学问题/增量；成功后增加什么真实能力/认识（验收/停止/阳性改变决定）；失败/反证如何修正认识/构造/方向。
   - 方法资产跨轮继承：读取适用方法/反证，记录方法编号、消费证据/代码与因此改变的决定；不同问题实际复用有结果才 REUSED，否则 RECORDED；失败转拒绝条件。
   - 边界：项目特有术语/门禁/预算/裁定阈值仍以 CHARTER/DEFINITION/GOVERNANCE 与固定为准；不改变既有状态/权限/预算；不建平台/表格/自动流程；本节可依治理修订；来源为 chatgpt_asm/AGENTS.md 外部参考适配，外部文本非本仓库权威。
-- `bots/research-manager.md`：`PRODUCT_COMMIT_PLACEHOLDER:bots/research-manager.md#sha256:1ebaa3189ef8f57289983c7e77e320663a30924e3a82a26e8ecba19f01608dfe`
+- `bots/research-manager.md`：`a1c9ae2a1b38f06530b1f21545c83ddad7db547f:bots/research-manager.md#sha256:1ebaa3189ef8f57289983c7e77e320663a30924e3a82a26e8ecba19f01608dfe`
   - 角色定位补“整体科研方向责任研究者”；对主线/支线/分叉/逻辑断点/路线转换判断按 `AGENTS.md` 该节执行（含五问），角色卡不复述规范细节；状态理解含主线/支线依据与停止/反证路线；保留不复制项目特定规范、冲突以规范为准的边界。
 
 ## 3. 验证
