@@ -84,8 +84,8 @@
 
 承担：
 
-- 固定科研经理（`bots/research-manager.md`）、独立复核者（`bots/reviewer.md`）、构造窗口（`bots/constructor.md`）的操作职责、输入/输出、审计严重度与质量门槛；
-- 明确科学有效性审查优先、纯文档格式 MINOR 不单独阻断/不自动派生节点、候选后继≥3 与决策 trace、I2/独立性边界。
+- 定义科研经理（`bots/research-manager.md`）、独立复核者（`bots/reviewer.md`）、构造窗口（`bots/constructor.md`）三个角色各自做什么、输入/输出与一般行为约束；
+- 指向项目权威文档（`CHARTER/DEFINITION/GOVERNANCE/AGENTS/HANDOFF`）供其读取项目目标、术语、判据、预算与裁定规则；角色卡本身不复制这些规范。
 
 不承担：
 
