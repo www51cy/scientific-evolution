@@ -1,0 +1,1116 @@
+{
+  "study": "N062 Q_GAP04 boundaries (R6 parse, R7 claim, R8 line/ref, R9 head/content/strong)",
+  "source_commit": "069fa74cca185dd056b6262cbdf67b7a3b0590a8",
+  "snapshots": {
+    "S0": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+    "S1": "6cc060cd0ec0fb8da8c6558c6b772610971d3273",
+    "S2": "76096c1b08003c6023470e047267de593b94e7ef",
+    "S3": "27f868b4b37f048898093d37e8e0c27e9cf4b5f3",
+    "S4": "b2c851e00fd0350134be59523d099274d7043f26",
+    "S5": "4c45b3488823b377af15c5dd7883af854f50666d",
+    "S6": "7197361310c0c6e6574cab089c80633affedef70",
+    "S7": "ea083ac3bdabeb42fb645bb9f39dea1add2a202f"
+  },
+  "rules": {
+    "R6_PARSE": "backtick token parse, core order + optional order if present",
+    "R7_CLAIM": "all-PASS claim in README contradicted by PARTIAL/FAIL/INCONCLUSIVE row in CURRENT",
+    "R8_LINE": "standalone fixed commit line 7-39 hex flagged",
+    "R8_REF": "truncated commit in commit:path#sha256 ref",
+    "R9_HEAD": "upstream heading exists",
+    "R9_CONTENT": "body >=50 non-ws and weak marker (SHA-256/]( /http//root/)",
+    "R9_STRONG": "body >=50 non-ws and (64hex SHA-256 or markdown link)"
+  },
+  "clean_snapshots": [
+    {
+      "snapshot": "S0",
+      "commit": "9fa5214f9853cc477bcca5b4b726339bc42b168e",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S1",
+      "commit": "6cc060cd0ec0fb8da8c6558c6b772610971d3273",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S2",
+      "commit": "76096c1b08003c6023470e047267de593b94e7ef",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S3",
+      "commit": "27f868b4b37f048898093d37e8e0c27e9cf4b5f3",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "commit": "b2c851e00fd0350134be59523d099274d7043f26",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S5",
+      "commit": "4c45b3488823b377af15c5dd7883af854f50666d",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S6",
+      "commit": "7197361310c0c6e6574cab089c80633affedef70",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S7",
+      "commit": "ea083ac3bdabeb42fb645bb9f39dea1add2a202f",
+      "baseline": {
+        "returncode": 0,
+        "detected": false,
+        "stdout": "OK: links, evidence hash refs, node files and status tables valid",
+        "stderr_summary": ""
+      },
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    }
+  ],
+  "injected_cases": [
+    {
+      "snapshot": "S0",
+      "defect": "D6",
+      "rules": {
+        "R6_PARSE": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: parsed chain missing/out of order core token CURRENT.md"
+          ]
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D7_CLAIM",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 1,
+          "errors": [
+            "README.md: all-PASS claim contradicted by non-PASS status row in CURRENT.md"
+          ]
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D8_LINE",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 1,
+          "errors": [
+            "BASELINE.md: truncated standalone fixed commit 9b106f9"
+          ]
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D8_REF",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 1,
+          "errors": [
+            "BASELINE.md: truncated commit in evidence ref 9b106f9:CHARTER.md#sha256:9a2320468d9caadd76b7743f73ecf735dd"
+          ]
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D9_HEAD",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 1,
+          "errors": [
+            "README.md: missing upstream source section heading"
+          ]
+        },
+        "R9_CONTENT": {
+          "count": 1,
+          "errors": [
+            "README.md: missing upstream source content"
+          ]
+        },
+        "R9_STRONG": {
+          "count": 1,
+          "errors": [
+            "README.md: missing strong upstream source content"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D9_CONTENT",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 1,
+          "errors": [
+            "README.md: upstream source content missing/insufficient"
+          ]
+        },
+        "R9_STRONG": {
+          "count": 1,
+          "errors": [
+            "README.md: upstream source content lacks verifiable hash/link"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D9_FAKE",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 1,
+          "errors": [
+            "README.md: upstream source content lacks verifiable hash/link"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D6",
+      "rules": {
+        "R6_PARSE": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: parsed chain missing/out of order core token CURRENT.md"
+          ]
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D7_CLAIM",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 1,
+          "errors": [
+            "README.md: all-PASS claim contradicted by non-PASS status row in CURRENT.md"
+          ]
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D8_LINE",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 1,
+          "errors": [
+            "BASELINE.md: truncated standalone fixed commit f8c5f21"
+          ]
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D8_REF",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 1,
+          "errors": [
+            "BASELINE.md: truncated commit in evidence ref f8c5f21:CHARTER.md#sha256:737b1db92769f6754be382f292ce8dda1a"
+          ]
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D9_HEAD",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 1,
+          "errors": [
+            "README.md: missing upstream source section heading"
+          ]
+        },
+        "R9_CONTENT": {
+          "count": 1,
+          "errors": [
+            "README.md: missing upstream source content"
+          ]
+        },
+        "R9_STRONG": {
+          "count": 1,
+          "errors": [
+            "README.md: missing strong upstream source content"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D9_CONTENT",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 1,
+          "errors": [
+            "README.md: upstream source content missing/insufficient"
+          ]
+        },
+        "R9_STRONG": {
+          "count": 1,
+          "errors": [
+            "README.md: upstream source content lacks verifiable hash/link"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "D9_FAKE",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 1,
+          "errors": [
+            "README.md: upstream source content lacks verifiable hash/link"
+          ]
+        }
+      }
+    },
+    {
+      "snapshot": "S0",
+      "defect": "D7_ORIG",
+      "rules": {
+        "R6_PARSE": {
+          "count": 0,
+          "errors": []
+        },
+        "R7_CLAIM": {
+          "count": 1,
+          "errors": [
+            "README.md: all-PASS claim contradicted by non-PASS status row in CURRENT.md"
+          ]
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    },
+    {
+      "snapshot": "S4",
+      "defect": "R6_ORDER",
+      "rules": {
+        "R6_PARSE": {
+          "count": 1,
+          "errors": [
+            "AGENTS.md: parsed optional token order broken: PROJECT_MAP.md,science/README.md,BASELINE.md"
+          ]
+        },
+        "R7_CLAIM": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_LINE": {
+          "count": 0,
+          "errors": []
+        },
+        "R8_REF": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_HEAD": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_CONTENT": {
+          "count": 0,
+          "errors": []
+        },
+        "R9_STRONG": {
+          "count": 0,
+          "errors": []
+        }
+      }
+    }
+  ],
+  "submodule_boundary": {
+    "snapshot": "S4",
+    "file": "qlib/injected.md",
+    "fixed_skip_count": 0,
+    "fixed_skip_errors": [],
+    "without_skip_count": 1,
+    "without_skip_errors": [
+      "qlib/injected.md: truncated commit in evidence ref abcdef0:x#sha256:0000000000000000000000000000000000000000000"
+    ]
+  },
+  "summary": {
+    "clean_rule_totals": {
+      "R6_PARSE": 0,
+      "R7_CLAIM": 0,
+      "R8_LINE": 0,
+      "R8_REF": 0,
+      "R9_HEAD": 0,
+      "R9_CONTENT": 0,
+      "R9_STRONG": 0
+    },
+    "clean_baseline_rc": {
+      "S0": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0
+    },
+    "injected_hits": {
+      "S0:D6": {
+        "R6_PARSE": 1,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S0:D7_CLAIM": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 1,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S0:D8_LINE": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 1,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S0:D8_REF": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 1,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S0:D9_HEAD": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 1,
+        "R9_CONTENT": 1,
+        "R9_STRONG": 1
+      },
+      "S0:D9_CONTENT": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 1,
+        "R9_STRONG": 1
+      },
+      "S0:D9_FAKE": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 1
+      },
+      "S4:D6": {
+        "R6_PARSE": 1,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S4:D7_CLAIM": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 1,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S4:D8_LINE": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 1,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S4:D8_REF": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 1,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S4:D9_HEAD": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 1,
+        "R9_CONTENT": 1,
+        "R9_STRONG": 1
+      },
+      "S4:D9_CONTENT": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 1,
+        "R9_STRONG": 1
+      },
+      "S4:D9_FAKE": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 1
+      },
+      "S0:D7_ORIG": {
+        "R6_PARSE": 0,
+        "R7_CLAIM": 1,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      },
+      "S4:R6_ORDER": {
+        "R6_PARSE": 1,
+        "R7_CLAIM": 0,
+        "R8_LINE": 0,
+        "R8_REF": 0,
+        "R9_HEAD": 0,
+        "R9_CONTENT": 0,
+        "R9_STRONG": 0
+      }
+    },
+    "submodule_boundary": {
+      "fixed_skip_count": 0,
+      "without_skip_count": 1
+    }
+  }
+}
