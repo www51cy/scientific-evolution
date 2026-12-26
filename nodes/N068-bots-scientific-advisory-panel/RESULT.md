@@ -6,16 +6,16 @@
 
 - 预注册提交：`056b751ac37e6f98966d2e3b50de43828e451a77`；预注册：`056b751ac37e6f98966d2e3b50de43828e451a77:nodes/N068-bots-scientific-advisory-panel/PREREGISTRATION.md#sha256:605ff42708c9c1054b9a0bcdf1cddb44927e1e3cbce82d8fa89840917af463d6`。
 - 固定源提交：`c066de03ee2b442d78af73af0f0016281f170ec5`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`0088aa3212396315416cb91a8df5d12c6bc93482`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实施摘要与固定引用（产品提交待固定）
 
-- 新增 `bots/scientific-advisory-panel.md`：`PRODUCT_COMMIT_PLACEHOLDER:bots/scientific-advisory-panel.md#sha256:e76082222ff1cc497eb1cbd54e44948063ee9847c1fa09e0689bfe20b4109b18`
+- 新增 `bots/scientific-advisory-panel.md`：`0088aa3212396315416cb91a8df5d12c6bc93482:bots/scientific-advisory-panel.md#sha256:e76082222ff1cc497eb1cbd54e44948063ee9847c1fa09e0689bfe20b4109b18`
   - 五角色：科学顾问（统筹科学判断/评价价值与方向）、独立科学审查员（发现实验设计/证据/推理漏洞）、红队审查员（反例/竞争性解释/隐藏人工依赖）、因果推断分析师（真变量/中介/因果链）、机制分析工程师（追踪程序/指针/寄存器/READ/WRITE/SEAL/BIRTH 等执行路径与机制；本仓库适配为脚本/网络/检查器/状态/证据链）。
   - 工作顺序 1–6：科学顾问明确科学问题 → 独立审查证据充分性 → 红队推翻/反例 → 因果分析师找区分性实验 → 机制工程师落实到实现/执行路径 → 按项目角色指派/授权代替科研经理作正式裁决；未获授权时仅提供建议供科研经理/委方裁决。
   - 权限边界：不擅自授权实验或修改冻结/规范/历史/旧证据；不把用户 PASS 当作独立核验；不为肯定进展弱化阴性结果；区分事实/推断/疑点/建议；与权威文档冲突以权威为准。
-- `bots/README.md` 使用方式新增组合卡入口：`PRODUCT_COMMIT_PLACEHOLDER:bots/README.md#sha256:f0792a7cafa776675887a7f655f558d36c328691967df806b14a9401670bac6e`
+- `bots/README.md` 使用方式新增组合卡入口：`0088aa3212396315416cb91a8df5d12c6bc93482:bots/README.md#sha256:f0792a7cafa776675887a7f655f558d36c328691967df806b14a9401670bac6e`
 
 ## 3. 验证
 
