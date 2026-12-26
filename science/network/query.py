@@ -23,6 +23,17 @@ SCIENTIFIC_STATUSES = {
     "BLOCKED",
     "N/A",
 }
+NODE_KINDS = {"intent", "question", "experiment", "result", "conclusion", "branch", "capability"}
+EDGE_TYPES = {"expands", "derives", "supports", "corrects", "leads_to", "returns_to", "informs"}
+BRANCH_STATUSES = {
+    "active", "returned", "returned_limited", "open_partial", "not_started",
+    "stopped", "stopped_partial", "completed",
+}
+CURRENT_REF_KEYS = (
+    "open_questions", "refuted_paths", "stopped_paths",
+    "verified_capabilities", "prototype_capabilities",
+)
+VERSION_RE = re.compile(r"^\d+\.\d+$")
 
 
 def load(path=None):
@@ -162,10 +173,25 @@ def validate(net, check_hashes=True):
     nodes_by_id = {n.get("id"): n for n in nodes}
     if net.get("meta", {}).get("root_intent") != nodes_by_id.get("ROOT", {}).get("statement"):
         errors.append("root intent mismatch")
+    version = net.get("meta", {}).get("version")
+    if not isinstance(version, str) or not VERSION_RE.match(version):
+        errors.append(f"bad meta.version: {version!r}")
+    seen_edges = set()
     for e in net.get("edges", []):
         if e.get("from") not in nodes_by_id or e.get("to") not in nodes_by_id:
             errors.append(f"edge endpoint missing: {e}")
+        if e.get("type") not in EDGE_TYPES:
+            errors.append(f"bad edge type {e.get('from')}->{e.get('to')}: {e.get('type')!r}")
+        reason = e.get("reason")
+        if not isinstance(reason, str) or not reason.strip():
+            errors.append(f"missing edge reason {e.get('from')}->{e.get('to')}")
+        key = (e.get("from"), e.get("to"), e.get("type"))
+        if key in seen_edges:
+            errors.append(f"duplicate edge {key}")
+        seen_edges.add(key)
     for b in net.get("branches", []):
+        if b.get("status") not in BRANCH_STATUSES:
+            errors.append(f"bad branch status {b.get('id')}: {b.get('status')!r}")
         for ref in b.get("node_refs", []) + b.get("origin_refs", []):
             if ref not in nodes_by_id:
                 errors.append(f"branch {b.get('id')} unknown node {ref}")
@@ -182,6 +208,11 @@ def validate(net, check_hashes=True):
         reach.add(u)
         q.extend(adj.get(u, []))
     for n in nodes:
+        if n.get("kind") not in NODE_KINDS:
+            errors.append(f"bad node kind {n['id']}: {n.get('kind')!r}")
+        title = n.get("title")
+        if not isinstance(title, str) or not title.strip():
+            errors.append(f"missing/empty node title {n['id']}")
         if n.get("kind") != "capability" and n["id"] not in reach:
             errors.append(f"unreachable non-capability node {n['id']}")
         if not n.get("source_refs"):
@@ -201,7 +232,16 @@ def validate(net, check_hashes=True):
             errors.append(f"bad scientific_status {n['id']}: {sci}")
         if "scope" in n and not isinstance(n["scope"], str):
             errors.append(f"bad scope {n['id']}: {n['scope']!r}")
-    for ref in net.get("current_position", {}).get("source_refs", []):
+    pos = net.get("current_position", {})
+    for key in CURRENT_REF_KEYS:
+        vals = pos.get(key, [])
+        if not isinstance(vals, list):
+            errors.append(f"current_position.{key} is not a list")
+            continue
+        for ref in vals:
+            if not isinstance(ref, str) or ref not in nodes_by_id:
+                errors.append(f"current_position.{key} unknown node {ref!r}")
+    for ref in pos.get("source_refs", []):
         if check_hashes:
             err = verify_ref(ref, {})
             if err:

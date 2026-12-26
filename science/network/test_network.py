@@ -237,6 +237,33 @@ class ResearchNetworkTests(unittest.TestCase):
         bmain = [b for b in raw["branches"] if b["id"] == "B_MAIN"][0]
         self.assertIn("N062", bmain["node_refs"])
 
+    def test_validator_strict_checks(self):
+        base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
+        cases = []
+        d = json.loads(json.dumps(base)); d["current_position"]["open_questions"].append("Q_NOSUCH")
+        cases.append((d, "current_position.open_questions unknown node"))
+        d = json.loads(json.dumps(base)); d["edges"][0]["type"] = "bogus_type"
+        cases.append((d, "bad edge type"))
+        d = json.loads(json.dumps(base)); d["edges"][0].pop("reason")
+        cases.append((d, "missing edge reason"))
+        d = json.loads(json.dumps(base)); d["branches"][0]["status"] = "bogus_status"
+        cases.append((d, "bad branch status"))
+        d = json.loads(json.dumps(base)); d["nodes"][0]["kind"] = "wrongkind"
+        cases.append((d, "bad node kind"))
+        d = json.loads(json.dumps(base)); d["nodes"][0].pop("title")
+        cases.append((d, "missing/empty node title"))
+        d = json.loads(json.dumps(base)); d["edges"].append(json.loads(json.dumps(d["edges"][0])))
+        cases.append((d, "duplicate edge"))
+        d = json.loads(json.dumps(base)); d["meta"]["version"] = 999
+        cases.append((d, "bad meta.version"))
+        with tempfile.TemporaryDirectory() as tmp:
+            for i, (data, message) in enumerate(cases):
+                path = Path(tmp) / f"strict_{i}.json"
+                path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+                p = run("--network", str(path), "validate")
+                self.assertNotEqual(p.returncode, 0, message)
+                self.assertIn(message, p.stderr)
+
     def test_invalid_status_fields_rejected(self):
         base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
         cases = [

@@ -13,7 +13,7 @@
   - `capabilities`：可执行能力清单；
   - `next`：当前开放问题与候选方向；
   - `node --id <ID>`：节点及入/出边；
-  - `validate`：结构、可达性、分支引用与证据哈希校验；
+  - `validate`：结构、可达性、分支引用与证据哈希校验；并校验节点 kind/title、边 type/reason/重复边、分支 status、current_position 引用存在性与 meta.version 格式（N069）；
   - `verify-capabilities`：实际运行各能力探针（检查器/单测/N026/N034/N035/N037/N038/N039 脚本）。
 - `make_counterfactual.py`：生成反事实网络变体（如 `--mode ablate_pr001` 移除 PR001/N026/N039 相关节点/边），配合 `query.py --network <path>` 做上下文反事实测试；只生成到指定路径，不修改主网络。
 - `test_network.py`：unittest 覆盖校验、位置、路径、反例、能力与查询 CLI。
