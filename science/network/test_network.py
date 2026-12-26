@@ -71,7 +71,7 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn("N036 --derives--> N037", n.stdout)
         pos = run("position")
         self.assertIn("N036–N042", pos.stdout)
-        self.assertIn("N043 自身未入网", pos.stdout)
+        self.assertIn("N043–N047 自身", pos.stdout)
 
     def test_status_semantics_fields(self):
         p = run("node", "--id", "N041")
@@ -99,6 +99,22 @@ class ResearchNetworkTests(unittest.TestCase):
         self.assertIn('"engineering_status": "PASS"', node.stdout)
         self.assertIn('"scientific_status": "N/A"', node.stdout)
         self.assertIn("N009 --returns_to--> C_GOV", node.stdout)
+
+    def test_remaining_history_migration(self):
+        p = run("path", "--to", "N001")
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("ROOT --expands--> N001", p.stdout)
+        p = run("path", "--to", "N017")
+        self.assertIn("N016 --derives--> N017", p.stdout)
+        p = run("path", "--to", "N034")
+        self.assertIn("N033 --derives--> N034", p.stdout)
+        p = run("path", "--to", "N035")
+        self.assertIn("N034 --derives--> N035", p.stdout)
+        node = run("node", "--id", "N017")
+        self.assertEqual(node.returncode, 0, node.stderr)
+        self.assertIn("N017 --returns_to--> C_DEF", node.stdout)
+        pos = run("position")
+        self.assertIn("N043–N047", pos.stdout)
 
     def test_invalid_status_fields_rejected(self):
         base = json.loads((ROOT / "science" / "network" / "network.json").read_text(encoding="utf-8"))
