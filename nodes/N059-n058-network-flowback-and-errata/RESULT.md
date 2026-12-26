@@ -7,19 +7,19 @@
 - 预注册（原提交）：`49576ff041441157847fdd9013de0799579c78fb:nodes/N059-n058-network-flowback-and-errata/PREREGISTRATION.md#sha256:280e899ca9784962268c627b0524604cc735ac86d17724da14059f9439d1ba04`；
 - 预注册哈希引用订正（提交实施前校验；内容未变，仅改正 PROJECT_MAP 固定引用 `2d5c2612...`→`eeedd2691c59a7b313960382dd51fc7da1ae376568c616eba102c21d471d37c1`；旧版保留于 git 历史）：`76853d7297b45ceaf6ef8e392d3cc57c1c60267f:nodes/N059-n058-network-flowback-and-errata/PREREGISTRATION.md#sha256:268ae0c48eceb443f0cea35ee8b8d535abfb6d81974fac357ae3f229a39bc3e5`。
 - 固定源提交：`b2c851e00fd0350134be59523d099274d7043f26`。
-- 产品/工程提交：`PRODUCT_COMMIT_PLACEHOLDER`。
+- 产品/工程提交：`ad3434b3bea286c836f368092ff2df6a1a0b436c`。
 - 阶段状态：`PENDING`（待 1 轮独立复核）。
 
 ## 2. 实施摘要与固定引用（产品提交待固定）
 
-- 网络：`PRODUCT_COMMIT_PLACEHOLDER:science/network/network.json#sha256:d745687bed3c295e9a3557e8a9a5cdfebb36b1a3f4ca1653b0a9da0c1bcd50a6`
+- 网络：`ad3434b3bea286c836f368092ff2df6a1a0b436c:science/network/network.json#sha256:d745687bed3c295e9a3557e8a9a5cdfebb36b1a3f4ca1653b0a9da0c1bcd50a6`
   - 节点 81→83：新增 `N058`（kind=experiment，status=completed，engineering `PARTIAL`，scientific `REFUTED`，scope「给定条件下固定快照受控研究（S0–S3，10 注入）；复合假设否证；H2 R9 局部支持；复核 1/1 PARTIAL，文档/口径修订未再复核；非真实领域/不证明 E6b/I2」；source_refs 为 `b2c851e...` PREREG/RESULT/REVIEW/EXPERIMENT/REVISION）与 `Q_GAP04`（kind=question，status=open_partial，下一轮问题；source_refs 为 N058 RESULT/EXPERIMENT）。
   - 边 109→111：`N015 --informs--> N058`（N015 D6–D9 漏检/未测误报率构成研究缺口；审计 §8.2 触发 C 线）、`N058 --informs--> Q_GAP04`（N058 REFUTED/局部支持结果引出下一轮问题；未执行）；无其他边；未增能力节点/探针（7/8）。
   - 分支/元数据：`B_MAIN.node_refs` 追加 N058、Q_GAP04；其余 7 分支不变；旧 81 节点/109 边/旧 status/能力/探针不变；`meta.version` 0.9→1.0；`meta.note` 记录 N059；`meta.known_gaps` 更新（N001–N056 历史 + N058 研究节点覆盖；N057 未入网；C 线首轮 N058 已执行/REFUTED/R9 局部支持，下一轮 Q_GAP04 未执行，真实领域 GAP-01 未开始，不证明自主连续闭环；保留工具清单/lifecycle/分支/跨问题能力继承缺口、E6b partial/I2 未执行）；`current_position.summary` 更新；`open_questions` 追加 Q_GAP04；`source_refs` 追加 N058 RESULT/REVIEW。
-- 地图：`PRODUCT_COMMIT_PLACEHOLDER:PROJECT_MAP.md#sha256:da8379bd94e81bf56f1d1cff6927de22f617772ac368cef8ce2bb3aed139cdad`（节点表 +N058；L001 状态/引用 +N058；关系表 +N015→N058、+N058→Q_GAP04；覆盖说明 N001–N056 历史 + N058 研究节点、N057 未入图；§3.2 网络行 83/111/8 与 C 线 N058 行；GAP-04/GAP-07 更新；旧 N001–N056 记录未改）。
-- 测试：`PRODUCT_COMMIT_PLACEHOLDER:science/network/test_network.py#sha256:3e16dba19ea4a769c9014c7e15ef9a4b4ccfb060a9c0ad271f0b71fec8ab4a29` 新增 `test_n058_network_flowback`，同步既有版本/摘要断言；共 18 tests。
-- 说明：`PRODUCT_COMMIT_PLACEHOLDER:science/network/README.md#sha256:1cf51757574164bce7eba0be8a95586134ed60a00e7a6d9793bff9be7ef21cab`、`PRODUCT_COMMIT_PLACEHOLDER:science/README.md#sha256:c905b49980ddc6b8026623c0095915203047f650e0c48f3a6b237a8d22ab0e54`。
-- N058 勘误：`PRODUCT_COMMIT_PLACEHOLDER:nodes/N058-c-line-checker-detection-study/ERRATA.md#sha256:9cdb337e04039882b521d6cba1fbde5d595541b6646da8e86430765915ff1587`（记录审计 §3.3：输出路径表述（临时 worktree 在 `/tmp`，最终 `results.json` 写节点目录）、`extended_detected` 指标语义、R6/R8 实现/范围边界；不改 N058 固定产物；N058 仍 PARTIAL/REFUTED）。
+- 地图：`ad3434b3bea286c836f368092ff2df6a1a0b436c:PROJECT_MAP.md#sha256:da8379bd94e81bf56f1d1cff6927de22f617772ac368cef8ce2bb3aed139cdad`（节点表 +N058；L001 状态/引用 +N058；关系表 +N015→N058、+N058→Q_GAP04；覆盖说明 N001–N056 历史 + N058 研究节点、N057 未入图；§3.2 网络行 83/111/8 与 C 线 N058 行；GAP-04/GAP-07 更新；旧 N001–N056 记录未改）。
+- 测试：`ad3434b3bea286c836f368092ff2df6a1a0b436c:science/network/test_network.py#sha256:3e16dba19ea4a769c9014c7e15ef9a4b4ccfb060a9c0ad271f0b71fec8ab4a29` 新增 `test_n058_network_flowback`，同步既有版本/摘要断言；共 18 tests。
+- 说明：`ad3434b3bea286c836f368092ff2df6a1a0b436c:science/network/README.md#sha256:1cf51757574164bce7eba0be8a95586134ed60a00e7a6d9793bff9be7ef21cab`、`ad3434b3bea286c836f368092ff2df6a1a0b436c:science/README.md#sha256:c905b49980ddc6b8026623c0095915203047f650e0c48f3a6b237a8d22ab0e54`。
+- N058 勘误：`ad3434b3bea286c836f368092ff2df6a1a0b436c:nodes/N058-c-line-checker-detection-study/ERRATA.md#sha256:9cdb337e04039882b521d6cba1fbde5d595541b6646da8e86430765915ff1587`（记录审计 §3.3：输出路径表述（临时 worktree 在 `/tmp`，最终 `results.json` 写节点目录）、`extended_detected` 指标语义、R6/R8 实现/范围边界；不改 N058 固定产物；N058 仍 PARTIAL/REFUTED）。
 
 ## 3. 验证
 
