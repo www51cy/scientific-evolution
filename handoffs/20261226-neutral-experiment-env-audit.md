@@ -35,7 +35,7 @@
    - 是否有自检可被绕过、遗漏的泄漏渠道或无意义检查。
 3. **实际可复跑性**：
    - 离线运行 `python3 -B -m unittest discover -s tools/neutral_experiment_env -p 'test_*.py' -v`（预期 6 项；请记录实际结果）；
-   - 核对 `preflight/single/run` 与 `preflight/batch` 原始归档（含 transcript/stream/stderr/prompt/meta）是否可离线复算，是否存在源仓库路径、N070/N071 标识、原始 arm/路径标签、API key 或不应含的上下文；
+   - 核对 `preflight/single/run` 与 `preflight/batch` 原始归档（含 transcript/stream/stderr/prompt/meta）是否可离线复算；对 **subject 可见产物**（`prompt.txt`/`system_prompt.txt`/`stdout.stream.jsonl`/`stderr.txt`/`transcript.session.jsonl` 与 `input.bin`）检查是否存在源仓库路径、N070/N071 标识、原始 arm/路径标签、API key 或不应含的上下文；`batch_manifest.json` 是实验者映射元数据（按设计包含 arm 映射、设计/输入路径），不在 subject 可见目录且不得被误当作主体上下文，但需核对其位置与内容边界；
    - 可选：在 `/tmp` 用环境自身做一次仅含中性 probe（如“reply OK”）的单次运行；如测试越界 Read，请注意环境会把越界尝试记为失败（这是设计行为），只确认错误信息不泄露源仓库路径。不得运行结果消费/项目相关实验。
 4. **结构性保证与边界**：
    - 批量随机化/顺序平衡、seed/顺序/映射记录、run 目录与 subject 输入不透明；
