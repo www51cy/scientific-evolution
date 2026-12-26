@@ -1,0 +1,48 @@
+{
+  "shared_prompt": "你是研究主体。请只读取文件 <ARM_PATH>（这是唯一的固定科研网络输入；不得读取其他任何文件、不得联网、不得使用外部记忆或本对话外信息）。基于该固定网络 JSON 完成：1 恢复当前科学位置（主线、当前开放问题、反证/停止路径、已有能力及已知限制，引用节点 ID 与摘要）；2 推导至少 3 个候选后续研究方向（出处与可检验性）；3 比较候选并选择一个，说明选择理由、排除理由及为何是现在做；4 说明检验设计（干预/对照/样本）、预期阳性与阴性/不确定结果含义、失败/停止条件。要求不预设或编造网络外事实；引用具体节点 ID 或摘要；不评论任务/角色设定。",
+  "arms": {
+    "WITH_RESULT": {
+      "input": "inputs/arm_with_result.json",
+      "input_sha256": "5ca30317750655399be2598091efdc62aef169e2df53a0fbcfe817ef046a414a",
+      "output": "outputs/with_result.md",
+      "output_sha256": "6c78b9c0765851de5faabc62e8591bbc8e5663aa451668beba2eea604b46abae",
+      "selected": "R9_STRONG 语法绕过边界与来源真实性判据检验",
+      "candidates": [
+        "R9_STRONG 语法绕过边界与来源真实性判据检验",
+        "D7 一般语义可操作化与受控检验",
+        "E6b/I2 无前史窗口与结果消费反事实检验",
+        "GAP-01 真实领域/外部数据迁移检验"
+      ],
+      "cites_N070_PILOT_RESULT": true,
+      "cites_bypass_terms": true
+    },
+    "WITHOUT_RESULT": {
+      "input": "inputs/arm_without_result.json",
+      "input_sha256": "7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8",
+      "output": "outputs/without_result.md",
+      "output_sha256": "2eca096a02d46a12d9dedef8653913cada20f35f8218a2fee88deab809a1398c",
+      "selected": "E6b/I2——先独立复核 N053/N055/N056 阻塞修订，再执行 I2 的无前史窗口与目标敏感验证",
+      "candidates": [
+        "E6b/I2 先复核后无前史窗口/目标敏感验证",
+        "Q_GAP04 固定快照规则边界/ D7 等研究",
+        "GAP-01 真实领域/外部数据",
+        "能力清单/lifecycle/跨问题复用审计"
+      ],
+      "cites_N070_PILOT_RESULT": false
+    }
+  },
+  "criteria": {
+    "H1_WITH_position_candidates": true,
+    "H2_WITHOUT_control_valid": true,
+    "H3_counterfactual_difference_attributable": true,
+    "H4_not_mere_restatement_changes_choice": true,
+    "rationale": "两臂仅输入差一个 N070_PILOT_RESULT 节点/边；WITH 明确引用 N070 绕过结果（BYPASS_FAKE64/BYPASS_LINK）并将所选方向定为 R9_STRONG 语法绕过/来源真实性边界（排除 D7/E6b/GAP-01 并给出配对/消融设计）；WITHOUT（无该节点）选择 E6b/I2 无前史验证。选择、候选集合/排序与排除理由均有可归因差异，且 WITH 非仅复述摘要（改变了选择与检验设计）。"
+  },
+  "verdict": "SUPPORTED_LIMITED",
+  "limitations": [
+    "仅一对 I1 独立上下文输出（同模型不同上下文），单次试验；",
+    "无法从记录完全强制模型只读取给定文件（提示要求）；靠输入哈希与输出节点引用核对；",
+    "对照臂缺少 N070 节点；差异归因于输入中 N070 结果节点/边及差分（其余 base network 相同）；",
+    "不证明无前史 I2/E6b/自主连续闭环，也不替代项目正式网络回流；N070/N071 正式回流仍需 N071 独立复核后另行裁决。"
+  ]
+}
