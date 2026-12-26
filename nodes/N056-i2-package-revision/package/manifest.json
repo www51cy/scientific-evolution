@@ -1,6 +1,6 @@
 {
   "source_network_sha256": "c0ce622cce5d4a78725be7bd989edbed955aa8ad7ca544046613588c7fffce3a",
-  "source_commit_hint": "7e494e98669f71249cefcb8866d3882dfa91ba80",
+  "source_commit_hint": "6cc060cd0ec0fb8da8c6558c6b772610971d3273",
   "conditions": {
     "baseline": {
       "full": {
@@ -21,7 +21,7 @@
       },
       "view": {
         "path": "package/view/baseline.json",
-        "sha256": "603e442b5250f34d8fae6f7c9bffd0fb79741e4eba007833d7270336530f8a47",
+        "sha256": "b9a5660983ff540e0b992ee1360f0be05ee9e1d073fd35d050ec0fe9b326dafa",
         "counts": {
           "nodes": 75,
           "edges": 103,
@@ -56,7 +56,7 @@
       },
       "view": {
         "path": "package/view/v1.json",
-        "sha256": "72807d4c67ae58b74d8aba058f1b4aed4fa6aabebf1c3a7a8c07d7e3a5346fb8",
+        "sha256": "05f024fb55ed92b7a190d474555cfe895efcbd54b57c3b1d45a287b5ea798d33",
         "counts": {
           "nodes": 67,
           "edges": 93,
@@ -127,7 +127,7 @@
       },
       "view": {
         "path": "package/view/v2.json",
-        "sha256": "3d67150129249647a33b8b39a9fde95fc4c331a0a003172b8b63b954711e1659",
+        "sha256": "5b94d0f8b0811d4eb9a3c7d57a2ec59fcf1cb3a511b9f86242cd3ce6c5724104",
         "counts": {
           "nodes": 75,
           "edges": 103,
@@ -195,7 +195,7 @@
       },
       "view": {
         "path": "package/view/v3.json",
-        "sha256": "5fd406f8d57b66baa2fe0ebbe1b2563f4bfa18b797df2ce8a8b3229d0d9540c6",
+        "sha256": "77893b8022067ee60ed13933dc5412cffe993aa13594067834fca656d070edac",
         "counts": {
           "nodes": 66,
           "edges": 86,
@@ -258,9 +258,9 @@
     },
     "_shared": {
       "fixed-context-research-next-step-task.md": "ed095fdd4158647013cbf96dd022b87f2ac78920f8db9663e55784926f768a80",
-      "RUBRIC.md": "7aeefbf444eb32e7c6bb70a833ba4762c88f87fffc2c89c789fe8310d47b7f67",
-      "PROTOCOL.md": "e087656987474d35f5182c705326f45a27ed65ca2a61af4f6d49a2cf700f9ed0",
-      "SEMANTIC_BOUNDARY.md": "9588b3d440aa8d3d084eeafee5380dddc155a7ec6096abacd80ad2a35c40dcf9"
+      "RUBRIC.md": "6a8234855cc0a84151f3db0a7cc86eae51f36ba47daee469db34cbf1f9481979",
+      "PROTOCOL.md": "e280af580981cdaed6d27f23c6616278c1cf14a472e8b9c3ef6f756f0d9d14c5",
+      "SEMANTIC_BOUNDARY.md": "d1daa8b2a21e0d835fa813b0ef15ca2604dcd2aa70d8a084dc462a263ed94005"
     }
   },
   "note": "views are the only execution inputs; source_refs removed; full snapshots for audit/validate",
@@ -272,6 +272,9 @@
     "自修订": 8,
     "思维": 10,
     "方法/问题选择": 8,
+    "能力": 22,
+    "拓扑": 0,
+    "根目标": 2,
     "CAP_N034": 3,
     "CAP_N035": 3,
     "CAP_N037": 3,
@@ -281,6 +284,83 @@
     "N037": 17,
     "N038": 18,
     "持续实现科学演化": 1
+  },
+  "v2_residual_field_scan": {
+    "nodes_total": 75,
+    "nodes_with_scientific_status": 57,
+    "nodes_with_engineering_status": 57,
+    "nodes_with_status": 75,
+    "status_values": {
+      "engineering_status=PARTIAL": 13,
+      "engineering_status=PASS": 44,
+      "scientific_status=INCONCLUSIVE": 4,
+      "scientific_status=N/A": 36,
+      "scientific_status=REFUTED": 2,
+      "scientific_status=SUPPORTED": 1,
+      "scientific_status=SUPPORTED_LIMITED": 14,
+      "status=active": 1,
+      "status=answered": 5,
+      "status=completed": 31,
+      "status=corrected": 4,
+      "status=open_not_started": 1,
+      "status=open_partial": 1,
+      "status=refuted": 1,
+      "status=returned_limited": 1,
+      "status=stopped_partial": 9,
+      "status=supported": 2,
+      "status=supported_limited": 12,
+      "status=verified_available": 3,
+      "status=verified_prototype": 4
+    },
+    "branches_total": 8,
+    "branches_with_title": 8,
+    "branches_with_status": 8,
+    "branches_with_origin_refs": 8,
+    "branches_with_node_refs": 8,
+    "root_intent": "从空白开始，建设一个能够[MASKED]、持续实现科学演化的系统。",
+    "root_statement": "[MASKED]"
+  },
+  "view_path_token_scan": {
+    "baseline": {
+      "nodes/": 0,
+      "handoffs/": 0,
+      "science/": 0,
+      "tools/": 0,
+      "network/": 0,
+      ".py": 0,
+      "[PATH]": 6,
+      "[DOC]": 13
+    },
+    "v1": {
+      "nodes/": 0,
+      "handoffs/": 0,
+      "science/": 0,
+      "tools/": 0,
+      "network/": 0,
+      ".py": 0,
+      "[PATH]": 6,
+      "[DOC]": 13
+    },
+    "v2": {
+      "nodes/": 0,
+      "handoffs/": 0,
+      "science/": 0,
+      "tools/": 0,
+      "network/": 0,
+      ".py": 0,
+      "[PATH]": 6,
+      "[DOC]": 11
+    },
+    "v3": {
+      "nodes/": 0,
+      "handoffs/": 0,
+      "science/": 0,
+      "tools/": 0,
+      "network/": 0,
+      ".py": 0,
+      "[PATH]": 6,
+      "[DOC]": 13
+    }
   },
   "failures": []
 }

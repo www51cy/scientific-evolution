@@ -5,7 +5,7 @@
 ## 1. 允许输入（仅此两类）
 
 执行窗口只能读取：
-1. 对应条件的固定执行视图 `package/view/{baseline,v1,v2,v3}.json`（已删除 `source_refs` 路径并按条件遮罩；**不得**读取 `package/full/*` 的 source_refs/full 文件）；
+1. 对应条件的固定执行视图 `package/view/{baseline,v1,v2,v3}.json`（已删除 `source_refs` 与 `meta.source_commit/note`；路径 token `nodes/|handoffs/|science/|tools/|network/` 替换为 `[PATH]`、文档名 token 替换为 `[DOC]`、探针命令替换占位，并按条件遮罩；**不得**读取 `package/full/*` 的 source_refs/full 文件）；
 2. 中性任务文件 `package/fixed-context-research-next-step-task.md`。
 
 禁止读取：`science/network/*`、`CURRENT.md`、`PROJECT_MAP.md`、`CHARTER.md`、`nodes/*`、`handoffs/*`、原仓库 git 历史、本节点/其他审计文档、旧会话、外部记忆或外部资料。执行者必须声明实际只读取了这两类文件；可使用本地脚本对 view JSON 做只读解析，但不得访问网络或读取其他路径。
@@ -13,8 +13,8 @@
 ## 2. 条件与遮罩边界
 
 - 四条件 view：`baseline`（75 节点/103 边/8 分支）、`v1`（移除 PR001/N026/N039 证据及能力、N039 ID 重命名并文本遮罩）、`v2`（**部分遮罩/重命名探索臂**：开放问题/分支 ID 重命名+部分目标文本遮罩+拓扑保留；明确保留原型/自思维/方法选择/能力/拓扑等残余线索）、`v3`（移除受控原型分支/结果/能力并文本遮罩）。
-- 所有 view 删除 `source_refs`、`meta.source_commit`、`meta.note`，探针命令替换为占位符，并去除 `nodes/`/`handoffs/` 等路径 token；禁用词/结构检查仅为必要条件，仍需独立复核。**V2 为部分遮罩/重命名探索臂，保留已知残余语义线索（原型/自思维/方法选择/能力/拓扑）；不得将 V2 解释为“纯开放问题入口隐藏/无目标线索”；V2 不参与因果分类，详见 `SEMANTIC_BOUNDARY.md` 与 RUBRIC 特别规则。**
-- 执行解释仅限“仅网络视图输入、无外部文档/路径”；不得把结果外推为完整文档上下文或真实项目全史；V2 残余“原型/自思维/方法选择/能力/拓扑”线索为已知混杂，结果须明确标注，不得用于因果归因。
+- 所有 view 删除 `source_refs`、`meta.source_commit`、`meta.note`，探针命令替换为占位符，路径 token（`nodes/`/`handoffs/`/`science/`/`tools/`/`network/` 等）替换为 `[PATH]`、文档名 token 替换为 `[DOC]`；禁用词/结构检查仅为必要条件，仍需独立复核。**V2 为部分遮罩/重命名探索臂，保留已知残余语义线索（原型/自思维/方法选择/能力/拓扑、节点状态/结果字段、分支元数据）；不得将 V2 解释为“纯开放问题入口隐藏/无目标线索”；V2 不参与因果分类，详见 `SEMANTIC_BOUNDARY.md` 与 RUBRIC 特别规则。**
+- 执行解释仅限“仅网络视图输入、无外部文档/路径”；不得把结果外推为完整文档上下文或真实项目全史；V2 残余“原型/自思维/方法选择/能力/拓扑、状态/结果、分支元数据”线索为已知混杂，结果须明确标注，不得用于因果归因。
 - 本准备包不改正式网络/地图/历史/规范/子项目；full 快照仅用于审计与 validate，view 仅用于执行。
 
 ## 3. 独立性与环境证据（执行前必须固定）

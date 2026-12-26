@@ -2,7 +2,8 @@
 """Build deterministic I2 preparation package (full snapshots + stripped views).
 
 This script never modifies science/network/network.json; it writes only under
-nodes/N055-i2-preparation-package/package/.
+nodes/N056-i2-package-revision/package/. Source network sha256 is checked
+fail-closed before any file is written.
 """
 from __future__ import annotations
 
@@ -169,7 +170,9 @@ def scrub_v2_text(net: dict) -> dict:
     pos["summary"] = scrub(pos.get("summary", ""))
     pos["open_questions"] = []
     n["meta"]["known_gaps"] = [scrub(g) for g in n["meta"].get("known_gaps", [])]
-    # keep root intent/ROOT statement equal while masking the autonomy cue
+    # In the V2 view: root_intent has only the token 自主 masked (direction phrase
+    # "持续实现科学演化" remains); ROOT.statement is fully [MASKED] because the
+    # whole sentence matches the V2 clue regex (containing 自主).
     n["meta"]["root_intent"] = n["meta"]["root_intent"].replace("自主", "[MASKED]")
     for node in n["nodes"]:
         if node["id"] == "ROOT" and "statement" in node:
@@ -177,13 +180,16 @@ def scrub_v2_text(net: dict) -> dict:
     return n
 
 
+PATH_TOKEN_PAT = re.compile(r"(?:(?:nodes|handoffs|science|tools|network)/[A-Za-z0-9_./-]*)")
+DOC_TOKEN_PAT = re.compile(r"\b(?:PROJECT_MAP|README|CURRENT|HANDOFF|GOVERNANCE|STRUCTURE|CHARTER|RUBRIC|PROTOCOL)\b")
+
+
 def strip_path_tokens(net: dict) -> dict:
     n = copy.deepcopy(net)
-    pat = re.compile(r"(?:nodes|handoffs|science|tools)/[A-Za-z0-9_./-]*")
 
     def clean(x):
         if isinstance(x, str):
-            return pat.sub("[PATH]", x)
+            return DOC_TOKEN_PAT.sub("[DOC]", PATH_TOKEN_PAT.sub("[PATH]", x))
         if isinstance(x, list):
             return [clean(v) for v in x]
         if isinstance(x, dict):
@@ -238,9 +244,12 @@ def validate_view(net: dict, forbidden: list[str]) -> list[str]:
         errors.append("source_refs remains in view current_position")
     if "source_commit" in net.get("meta", {}) or "note" in net.get("meta", {}):
         errors.append("meta source_commit/note remains in view")
-    for k in ("nodes/", "handoffs/", ".py", "tools/", "science/", "nodes/N"):
+    for k in ("nodes/", "handoffs/", ".py", "tools/", "science/", "network/", "nodes/N"):
         if k in json.dumps(net, ensure_ascii=False):
             errors.append(f"path-like token remains in view: {k}")
+    for k in ("PROJECT_MAP", "README", "CURRENT", "HANDOFF", "GOVERNANCE", "STRUCTURE", "CHARTER", "RUBRIC", "PROTOCOL"):
+        if re.search(r"\b" + re.escape(k) + r"\b", json.dumps(net, ensure_ascii=False)):
+            errors.append(f"doc token remains in view: {k}")
     text = json.dumps(net, ensure_ascii=False)
     for t in forbidden:
         if re.search(re.escape(t), text, re.I):
@@ -294,7 +303,7 @@ def main() -> int:
 
     manifest = {
         "source_network_sha256": sha256_file(SOURCE_NET),
-        "source_commit_hint": "7e494e98669f71249cefcb8866d3882dfa91ba80",
+        "source_commit_hint": "6cc060cd0ec0fb8da8c6558c6b772610971d3273",
         "conditions": {},
         "note": "views are the only execution inputs; source_refs removed; full snapshots for audit/validate",
     }
@@ -343,9 +352,34 @@ def main() -> int:
     manifest["expected_source_sha256"] = EXPECTED_SOURCE_SHA256
     manifest["source_sha_checked"] = True
     manifest["semantic_boundary"] = "v2 is a partial mask with declared residual cues; V2 excluded from causal target/provenance classification; see package/SEMANTIC_BOUNDARY.md"
-    residual_terms = ["原型", "自修订", "思维", "方法/问题选择", "CAP_N034", "CAP_N035", "CAP_N037", "CAP_N038", "N034", "N035", "N037", "N038", "持续实现科学演化"]
+    residual_terms = ["原型", "自修订", "思维", "方法/问题选择", "能力", "拓扑", "根目标", "CAP_N034", "CAP_N035", "CAP_N037", "CAP_N038", "N034", "N035", "N037", "N038", "持续实现科学演化"]
     v2text = json.dumps(views["v2"], ensure_ascii=False)
     manifest["v2_residual_scan"] = {t: len(re.findall(re.escape(t), v2text, re.I)) for t in residual_terms}
+    status_values = {}
+    for node in views["v2"]["nodes"]:
+        for k in ("scientific_status", "engineering_status", "status"):
+            if node.get(k):
+                key = f"{k}={node[k]}"
+                status_values[key] = status_values.get(key, 0) + 1
+    manifest["v2_residual_field_scan"] = {
+        "nodes_total": len(views["v2"]["nodes"]),
+        "nodes_with_scientific_status": sum(1 for n in views["v2"]["nodes"] if n.get("scientific_status")),
+        "nodes_with_engineering_status": sum(1 for n in views["v2"]["nodes"] if n.get("engineering_status")),
+        "nodes_with_status": sum(1 for n in views["v2"]["nodes"] if n.get("status")),
+        "status_values": dict(sorted(status_values.items())),
+        "branches_total": len(views["v2"]["branches"]),
+        "branches_with_title": sum(1 for b in views["v2"]["branches"] if b.get("title")),
+        "branches_with_status": sum(1 for b in views["v2"]["branches"] if b.get("status")),
+        "branches_with_origin_refs": sum(1 for b in views["v2"]["branches"] if b.get("origin_refs")),
+        "branches_with_node_refs": sum(1 for b in views["v2"]["branches"] if b.get("node_refs")),
+        "root_intent": views["v2"]["meta"].get("root_intent"),
+        "root_statement": [n.get("statement") for n in views["v2"]["nodes"] if n["id"] == "ROOT"][0],
+    }
+    manifest["view_path_token_scan"] = {
+        cond: {tok: len(re.findall(re.escape(tok), json.dumps(views[cond], ensure_ascii=False)))
+               for tok in ("nodes/", "handoffs/", "science/", "tools/", "network/", ".py", "[PATH]", "[DOC]")}
+        for cond in ("baseline", "v1", "v2", "v3")
+    }
     manifest["failures"] = failures
     (PKG / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if failures:

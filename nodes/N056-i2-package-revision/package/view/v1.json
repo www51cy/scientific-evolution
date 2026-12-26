@@ -349,7 +349,7 @@
       "kind": "conclusion",
       "title": "N040 科研推演网络核心、查询与能力清单",
       "status": "completed",
-      "summary": "建立 network/query/能力探针；PASS 限定工程，非科学能力",
+      "summary": "建立 [PATH]能力探针；PASS 限定工程，非科学能力",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
       "scope": "科研推演网络种子、查询与能力探针（工程限定）"
@@ -382,7 +382,7 @@
       "summary": "加入暂定判断、拒绝性结论否证/复评条件与复核检查；规则并入治理/模板，返回主线（工程 PASS；科学 N/A）",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "修订开放性/拒绝性判断否证规则（N009 PASS；规则并入 GOVERNANCE §6.4/AGENTS/模板 §11）"
+      "scope": "修订开放性/拒绝性判断否证规则（N009 PASS；规则并入 [DOC] §6.4/AGENTS/模板 §11）"
     },
     {
       "id": "N001",
@@ -489,7 +489,7 @@
       "kind": "conclusion",
       "title": "N017 双维度修订生效与基线 v2",
       "status": "completed",
-      "summary": "修复 README/CURRENT 并建基线 v2；工程 PASS，科学 N/A",
+      "summary": "修复 [DOC]/[DOC] 并建基线 v2；工程 PASS，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
       "scope": "双维度修订生效/入口同步/基线 v2"
@@ -509,7 +509,7 @@
       "kind": "conclusion",
       "title": "N023 science 资产层与基线 v5",
       "status": "completed",
-      "summary": "建立 science 资产层、MW-001 RECORDED、科研 CURRENT/HANDOFF 与基线 v5；工程 PASS，科学 N/A",
+      "summary": "建立 science 资产层、MW-001 RECORDED、科研 [DOC]/[DOC] 与基线 v5；工程 PASS，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
       "scope": "science 资产层/MW-001 RECORDED/基线 v5"
@@ -527,12 +527,12 @@
     {
       "id": "N025",
       "kind": "conclusion",
-      "title": "N025 STRUCTURE [PATH] 职责",
+      "title": "N025 [DOC] [PATH] 职责",
       "status": "completed",
-      "summary": "在 STRUCTURE 增加 [PATH] 职责与非替代边界；工程 PASS 限定，科学 N/A",
+      "summary": "在 [DOC] 增加 [PATH] 职责与非替代边界；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "STRUCTURE [PATH] 职责最小修订（限定）"
+      "scope": "[DOC] [PATH] 职责最小修订（限定）"
     },
     {
       "id": "N029",
@@ -572,7 +572,7 @@
       "summary": "N036–N042 活动节点迁入地图/网络、测试与入口同步；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "N036–N042 历史迁入 PROJECT_MAP/科研推演网络（限定工程）"
+      "scope": "N036–N042 历史迁入 [DOC]/科研推演网络（限定工程）"
     },
     {
       "id": "N044",
@@ -622,7 +622,7 @@
       "summary": "N043–N047 活动/边/地图覆盖/测试；工程 PASS 限定，科学 N/A",
       "engineering_status": "PASS",
       "scientific_status": "N/A",
-      "scope": "N043–N047 迁入网络与 PROJECT_MAP 覆盖更新（工程限定）"
+      "scope": "N043–N047 迁入网络与 [DOC] 覆盖更新（工程限定）"
     },
     {
       "id": "N049",
@@ -974,7 +974,7 @@
       "from": "N009",
       "to": "C_GOV",
       "type": "returns_to",
-      "reason": "N009 将暂定判断/拒绝性结论否证与复评规则并入 GOVERNANCE §6.4/AGENTS/模板 §11，返回治理主线"
+      "reason": "N009 将暂定判断/拒绝性结论否证与复评规则并入 [DOC] §6.4/AGENTS/模板 §11，返回治理主线"
     },
     {
       "from": "ROOT",
@@ -1106,7 +1106,7 @@
       "from": "N024",
       "to": "N025",
       "type": "derives",
-      "reason": "N024 复核/结果指出 STRUCTURE 未定义 [PATH]，N025 补职责"
+      "reason": "N024 复核/结果指出 [DOC] 未定义 [PATH]，N025 补职责"
     },
     {
       "from": "N024",
@@ -1178,7 +1178,7 @@
       "from": "N047",
       "to": "N048",
       "type": "derives",
-      "reason": "N048 执行 N047 下一步：N043–N047 迁入网络与 PROJECT_MAP 覆盖"
+      "reason": "N048 执行 N047 下一步：N043–N047 迁入网络与 [DOC] 覆盖"
     },
     {
       "from": "N048",
