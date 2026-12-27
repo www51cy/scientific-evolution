@@ -54,3 +54,11 @@
 - 结论的复评/重审条件。
 
 执行窗口不修改本任务文件或 `handoffs/README.md`；构造窗口后续读取结果并追加消费记录。
+
+## 消费记录（仅构造窗口追加，2026-12-27）
+
+- 读取审计结果：`46ae329b5f871391d1c3aca35766e961606b3585:handoffs/20261226-neutral-experiment-env-audit-result.md#sha256:55a6a20bdcac6439bf066c1321e5d5fe91269a49cee748dec9b31d23e20ade7d`（初次写入 `e65f150b9c6e85606954edf12f3906340f078dfa`，文书整理 `46ae329b5f871391d1c3aca35766e961606b3585`）。
+- 实际读取/复算范围：完整读取审计结果与固定源 `8974016f0ba7dfb34013c278111a717caef497ac` 的代码/预检/发现；构造窗口本地实际运行 14 项单测通过（不是独立复核）。
+- 消费/验收裁定：独立审计工程/治理 `PARTIAL`（不签发环境 PASS），接受 MAJOR-1/MAJOR-2/MINOR-1/MINOR-2 与“未执行测试”的审查边界；不将本结果当 PASS。
+- 处置：按发现修订为 v2 于 `eabf6f6df921648808311ca94cc50d86b20258f0`（`tools/neutral_experiment_env/`，见 `REVISION.md`）；保留 v1 `preflight/` 与旧审计不改写；不启动 N072、不回流 N070/N071。
+- 下一步：另立重新审计任务 `handoffs/20261227-neutral-experiment-env-reaudit.md`；v2 待独立重新审计，通过前不验收。
