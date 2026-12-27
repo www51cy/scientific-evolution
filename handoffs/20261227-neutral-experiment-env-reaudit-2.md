@@ -44,3 +44,14 @@
 ## 4. 结果文件要求
 
 `handoffs/20261227-neutral-experiment-env-reaudit-2-result.md` 须包含：固定源提交、读取/核验文件与 SHA-256、独立性范围；实际运行命令/输出摘要与未运行边界；MAJOR-3 修复核验及回归核验；工程/治理裁定与发现；明确未改源环境、未启动 N072、未批准回流；结论可被新证据修订。构造窗口后续读取并追加消费记录；结果存在不等于验收通过。
+
+## 消费记录（仅构造窗口追加，2026-12-27）
+
+- 读取审计结果：`cbeaa1921f36b373f9254692bc7730bbe2341abe:handoffs/20261227-neutral-experiment-env-reaudit-2-result.md#sha256:343207d4d721e557b9719c734dc323303be84054169c9d0c9f92f6374ee73120`（工程/治理 `PARTIAL`；静态确认 MAJOR-3 修复成立、无新增代码修复要求；因独立窗口无仓库访问/未动态复跑而未升级）。
+- 实际读取/执行范围：完整读取审计结果；确认无需新增环境代码修改；构造窗口在可访问 GitHub 的干净克隆（`git clone --no-checkout git@github.com:www51cy/scientific-evolution.git`，checkout `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`，`git status --porcelain` 0 行）实际运行 16 项 unittest（退出码 0，完整原始输出已保存），并逐一复算 `preflight_v2` 的 6 个 meta、33 个 artifact 的 SHA-256/字节数（33/33 匹配，0 缺失/未登记），完整清单已保存。
+- 动态证据固定文件：
+  - `514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-evidence.md#sha256:68394039cf6dd87ef3a685f78d06c48bcc0225c3dc0b5416d8d7721f09319dc7`
+  - `514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-unittest.txt#sha256:75f0ff1f9baff3b362de4ac84862b8712e92b99ae8596c16d10510a58425a5d2`
+  - `514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-hashes.json#sha256:0a9cfb60e2160c6803f72e8b2e9fdfefdc71c20a05b3cf029e698f28b5a2f46a`
+- 消费/验收裁定：接受审计 `PARTIAL` 与“无新增代码修复”的判断；不把构造窗口动态执行当作独立审计 PASS；环境仍待独立窗口消费动态证据。
+- 处置：不改环境代码/旧预检/旧审计；另立独立消费任务 `handoffs/20261227-neutral-experiment-env-dynamic-evidence-audit.md`；不启动 N072、不回流 N070/N071。
