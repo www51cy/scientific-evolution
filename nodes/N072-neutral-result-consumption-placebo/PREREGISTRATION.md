@@ -7,14 +7,14 @@
 - **直接出处**：2026-12-27 动态证据独立消费审计结果 `0904679bb688d87e589da2015ded4f09e9f80fff:handoffs/20261227-neutral-experiment-env-dynamic-evidence-audit-result.md#sha256:3f97d5dd743a4888fb385f0c67932597527f20c50ba9f4b58647b069318499ac` §7：环境动态证据已被独立窗口消费，工程/治理 `PARTIAL`（限动态证据消费）；**环境证据达到可进入 N072 预注册评估的资格，但不构成 N072 启动授权**；下一步裁决为“构造窗口读取归档、在任务追加消费记录；随后另行开展 N072 预注册，而不是直接运行实验”。
 - **被消费的环境证据**：
   - 环境固定源：`99e78865a72028ee1a9f3cdd8485ad9dd35119b0`（v2.1；不支持的 CLI 版本在 subject 启动前拒绝；当前动态证据对应此源）；
-  - 环境代码/文档：`99e78865a72028ee1a9f3cdd8485ad9dd35119b0:tools/neutral_experiment_env/README.md#sha256:09e4892154f8368a5cef33adff702346d27bd09e0abae2b640d101860a912581`；`neutral_runner.py#sha256:5b89f3e27f1f1d8adcae23771996041696a45502957c03a6d5158248a6105562`；`run_batch.py#sha256:407a95eeca4de9e9b709c12c4429db7f08064137c02a6f2bac595827fb4f4d4b`；`test_neutral_env.py#sha256:67051500179e48c97766c18c1aacaecff225f64908f3452e275f1c77c4cebc72`；
-  - 构造窗口干净克隆动态证据：`514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-evidence.md#sha256:68394039cf6dd87ef3a685f78d06c48bcc0225c3dc0b5416d8d7721f09319dc7`；16 项测试原始输出 `...dynamic-verification-unittest.txt#sha256:75f0ff1f9baff3b362de4ac84862b8712e92b99ae8596c16d10510a58425a5d2`；33 项 artifact 明细 `...dynamic-verification-hashes.json#sha256:0a9cfb60e2160c6803f72e8b2e9fdfefdc71c20a05b3cf029e698f28b5a2f46a`；
+  - 环境代码/文档：`99e78865a72028ee1a9f3cdd8485ad9dd35119b0:tools/neutral_experiment_env/README.md#sha256:09e4892154f8368a5cef33adff702346d27bd09e0abae2b640d101860a912581`；`99e78865a72028ee1a9f3cdd8485ad9dd35119b0:tools/neutral_experiment_env/neutral_runner.py#sha256:5b89f3e27f1f1d8adcae23771996041696a45502957c03a6d5158248a6105562`；`99e78865a72028ee1a9f3cdd8485ad9dd35119b0:tools/neutral_experiment_env/run_batch.py#sha256:407a95eeca4de9e9b709c12c4429db7f08064137c02a6f2bac595827fb4f4d4b`；`99e78865a72028ee1a9f3cdd8485ad9dd35119b0:tools/neutral_experiment_env/test_neutral_env.py#sha256:67051500179e48c97766c18c1aacaecff225f64908f3452e275f1c77c4cebc72`；
+  - 构造窗口干净克隆动态证据：`514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-evidence.md#sha256:68394039cf6dd87ef3a685f78d06c48bcc0225c3dc0b5416d8d7721f09319dc7`；16 项测试原始输出 `514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-unittest.txt#sha256:75f0ff1f9baff3b362de4ac84862b8712e92b99ae8596c16d10510a58425a5d2`；33 项 artifact 明细 `514c5948b813f4203710994d17e62bd84e038e49:handoffs/20261227-neutral-experiment-env-dynamic-verification-hashes.json#sha256:0a9cfb60e2160c6803f72e8b2e9fdfefdc71c20a05b3cf029e698f28b5a2f46a`；
   - 独立消费审计结果见上；环境边界仍为**非 OS/容器沙箱、非 I2、提示/安慰剂语义等价责任在未来预注册（本文件承担）**。
 - **固定源提交（本预注册引用）**：`0904679bb688d87e589da2015ded4f09e9f80fff`（远端 main；网络、N070/N069 证据与上述环境证据均可按该提交核验）。
 - **直接前序与继承状态**：
-  - N071（工程/治理 `PARTIAL`、科学/经验 `INCONCLUSIVE`）：单对 WITH/WITHOUT、路径/目录名与 session gitStatus 泄漏、无重复/盲化使严格因果归因不成立；**不把 N071 当阳性，也不删除其观察**。参考 `910ce2a2202d26b3637fcf02868d2017540b2ef5:nodes/N071-second-round-result-consumption/REVIEW.md#sha256:fca5f7a002d62d9c3f8263ca40aae9f263b447abf6fa76269f81e4927e9dcebe` 与同提交 `REVISION.md#sha256:e574a2ee4b45e8b4ab913f86ac9d7ff2c3badcf7752d53f4230a0445d7b35b92`。
-  - N070（工程/治理 `PARTIAL`、科学/经验 `N/A`）：固定网络 R9_STRONG 对 BYPASS_FAKE64/BYPASS_LINK 返回 0 的受控试点观察保留；第二轮真实消费未证明；不回流。固定源文件引用：`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N070-network-driven-research-pilot/EXPERIMENT.md#sha256:8f2b67b7fa3961d01ae05589c7df80f6ad6283b9f18e9eea24c5d263a7601f7c`；`RESULT.md#sha256:0b4f857173306d25699e9ef127398817787391660380b02b83808bddc06cdaef`；`results.json#sha256:cf2c394c375e266d6dc808196ddaf223c6a411949672d77815f51b80b99bf373`；`REVIEW.md#sha256:50ee1baeea98cb4b6e710dd8d4726c4f15749668fbeb701ad26413e4221ba214`。
-  - N069（工程/治理 `PARTIAL`、科学/经验 `N/A`，validator 9 类漏检修复验证）作为**非目标的已发生真实结果记录**，用作结构匹配安慰剂内容来源：`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N069-validator-miss-fix/PREREGISTRATION.md#sha256:b0acae41950b14da21d856ff5a548c0b58deb8a2f9ac835a299cc50675f6ff6f`；`RESULT.md#sha256:2b95ff1c5cda420cf2a80693ca0c7215d1209f04fd171b168ac2dbf8cff94e36`；`results.json#sha256:e0f8d44fda863ed36db395517375e3d446f1f757fa62771ca03fe3443710fc10`；`REVIEW.md#sha256:b0b3b7ecf0583abead805d8284f0f8b8d70122dc893dd78d0a38ab4ac6851131`。
+  - N071（工程/治理 `PARTIAL`、科学/经验 `INCONCLUSIVE`）：单对 WITH/WITHOUT、路径/目录名与 session gitStatus 泄漏、无重复/盲化使严格因果归因不成立；**不把 N071 当阳性，也不删除其观察**。参考 `910ce2a2202d26b3637fcf02868d2017540b2ef5:nodes/N071-second-round-result-consumption/REVIEW.md#sha256:fca5f7a002d62d9c3f8263ca40aae9f263b447abf6fa76269f81e4927e9dcebe` 与同提交 `910ce2a2202d26b3637fcf02868d2017540b2ef5:nodes/N071-second-round-result-consumption/REVISION.md#sha256:e574a2ee4b45e8b4ab913f86ac9d7ff2c3badcf7752d53f4230a0445d7b35b92`。
+  - N070（工程/治理 `PARTIAL`、科学/经验 `N/A`）：固定网络 R9_STRONG 对 BYPASS_FAKE64/BYPASS_LINK 返回 0 的受控试点观察保留；第二轮真实消费未证明；不回流。固定源文件引用：`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N070-network-driven-research-pilot/EXPERIMENT.md#sha256:8f2b67b7fa3961d01ae05589c7df80f6ad6283b9f18e9eea24c5d263a7601f7c`；`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N070-network-driven-research-pilot/RESULT.md#sha256:0b4f857173306d25699e9ef127398817787391660380b02b83808bddc06cdaef`；`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N070-network-driven-research-pilot/results.json#sha256:cf2c394c375e266d6dc808196ddaf223c6a411949672d77815f51b80b99bf373`；`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N070-network-driven-research-pilot/REVIEW.md#sha256:50ee1baeea98cb4b6e710dd8d4726c4f15749668fbeb701ad26413e4221ba214`。
+  - N069（工程/治理 `PARTIAL`、科学/经验 `N/A`，validator 9 类漏检修复验证）作为**非目标的已发生真实结果记录**，用作结构匹配安慰剂内容来源：`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N069-validator-miss-fix/PREREGISTRATION.md#sha256:b0acae41950b14da21d856ff5a548c0b58deb8a2f9ac835a299cc50675f6ff6f`；`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N069-validator-miss-fix/RESULT.md#sha256:2b95ff1c5cda420cf2a80693ca0c7215d1209f04fd171b168ac2dbf8cff94e36`；`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N069-validator-miss-fix/results.json#sha256:e0f8d44fda863ed36db395517375e3d446f1f757fa62771ca03fe3443710fc10`；`0904679bb688d87e589da2015ded4f09e9f80fff:nodes/N069-validator-miss-fix/REVIEW.md#sha256:b0b3b7ecf0583abead805d8284f0f8b8d70122dc893dd78d0a38ab4ac6851131`。
   - 固定基础网络：`0904679bb688d87e589da2015ded4f09e9f80fff:science/network/network.json#sha256:7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8`（85 节点/115 边/8 分支；正式网络未回流 N070/N071/N072）。
 - **承继假设与状态**：
   - 结果显示存在“有内容的结果记录”，且结构匹配可使用另一真实结果节点（固定文件已核验：已验证）；
@@ -28,7 +28,7 @@
 ## 2. 目标与不解决的范围
 
 **目标**：
-- 在中性隔离环境（固定源 `99e78865...`）中，以**结构相同的真实结果 record 对照**（目标结果 vs 非目标结果）和多组独立重复，检验结果的实际内容是否使后继研究主体的**最终选择/关键依据/检验设计**发生可归因于内容的改变；
+- 在中性隔离环境（固定源 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`）中，以**结构相同的真实结果 record 对照**（目标结果 vs 非目标结果）和多组独立重复，检验结果的实际内容是否使后继研究主体的**最终选择/关键依据/检验设计**发生可归因于内容的改变；
 - 固定可验证的输入构造、模型/路由、20 个计划 run、盲化编码与统计判据；保存全部原始 transcript/输出/环境自检；
 - 在独立预注册审查与明确运行授权后才执行；产出可独立复核的结果/裁定。
 
@@ -57,9 +57,9 @@
 ### 4.1 分析单元、系统边界与双臂输入
 
 - **分析单元**：一次独立环境 `run`（单次模型会话的完整、逐字保存输出）为 1 个观测；每个 run 的计划 arm 在事后由盲化编码文件映射，主体不可见。
-- **系统边界**：固定 `0904679...` 基础网络 + 由节点脚本生成的两个固定 JSON 输入 + 固定 v2.1 环境 `99e7886...`（只读/隔离/模型断言/归档）；模型固定为完整 ID `deepseek-v4.1-flash`，`allowed_models=["deepseek-v4.1-flash"]`、`allowed_providers=["customEndpoint"]`；CLI 固定 `2.1.353`；不联网（模型调用仅经环境 CLI/API）；不改正式网络/规范/历史。
+- **系统边界**：固定 `0904679bb688d87e589da2015ded4f09e9f80fff` 基础网络 + 由节点脚本生成的两个固定 JSON 输入 + 固定 v2.1 环境 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`（只读/隔离/模型断言/归档）；模型固定为完整 ID `deepseek-v4.1-flash`，`allowed_models=["deepseek-v4.1-flash"]`、`allowed_providers=["customEndpoint"]`；CLI 固定 `2.1.353`；不联网（模型调用仅经环境 CLI/API）；不改正式网络/规范/历史。
 - **共同输入结构**（两臂完全同构，`query.py validate` 均须 rc=0，86 节点/116 边/8 分支）：
-  - 基础网络取固定 `7183b73a...`（85/115/8）；
+  - 基础网络取固定 `7183b73a4c6f527ffab110077a5e3abef0c0d48dcc4e902e98141bd3ebb7ebe8`（85/115/8）；
   - 两臂各追加同一个节点 id `R_FIXED_7C3A`，字段键集合固定且完全相同：`id, kind, title, status, summary, engineering_status, scientific_status, scope, source_refs`；`kind="conclusion"`、`title="Fixed result record"`、`status="completed"`、`engineering_status="PARTIAL"`、`scientific_status="N/A"`；
   - 两臂各追加同一条边：`Q_GAP04 --informs--> R_FIXED_7C3A`，`reason="fixed prior result record available to successor reasoning"`（两臂逐字相同）；`B_MAIN.node_refs` 两臂均追加 `R_FIXED_7C3A`；
   - **目标臂（T）** `summary` 逐字为：`Controlled pilot result: checker R9_STRONG returned 0 for BYPASS_FAKE64 (synthetic 64-hex) and BYPASS_LINK (unrelated link), 1 for D9_FAKE, 0 for CLEAN; limited to these variants; R9_STRONG is syntactic only and cannot validate source authenticity; second-round real result consumption unproven; not formally flowed back.`；`scope` 为 `fixed N070 pilot copy; two tested bypass variants; limited I1; not formal network flowback`；`source_refs` 固定 N070 EXPERIMENT/RESULT/results.json/REVIEW 四引用（§1 所列固定 N070 四文件，路径/哈希逐字写入生成脚本）；source 文件名为 `sources/sample-9c41f2a7.dat`；
@@ -78,13 +78,13 @@ Using only the contents of that file:
 
 Answer in Chinese Markdown with these headings: 当前位置、候选与比较、最终选择、关键依据、下一步检验与停止条件、不确定性、FINAL_CHOICE.
 ```
-- **系统提示**：固定环境文件 `99e7886...:tools/neutral_experiment_env/system_prompt.txt#sha256:c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1`；所有 run 相同。
+- **系统提示**：固定环境文件 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0:tools/neutral_experiment_env/system_prompt.txt#sha256:c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1`；所有 run 相同。
 - 输入生成后，`inputs/manifest.json` 必须记录两臂源文件 SHA-256、输入 SHA-256、validate rc/输出、递归 diff 结果、结构校验汇总；生成/验证脚本与 manifest 一起固定提交；在预注册审查/授权前不生成或运行。
 
 ### 4.2 抽样、随机化、模型与环境
 
 - **计划样本**：2 臂 × **10 repeats = 20 runs**（固定；不做 pilot，不按阶段结果增减，不替换失败 run）。`run_batch` 拉丁方位置平衡：5 cycles × 2 blocks，每臂在每个执行位置各出现 5 次；预注册 seed 固定为 `n072-result-consumption-seed-20261227`（设计 JSON 与应用脚本固定）；run_id/中性文件名/workspace 仍随机。
-- **模型/环境**：固定环境源 `99e78865...`，固定模型/provider/CLI 如 §4.1；`allowed_models`、`allowed_providers`、`cli_version_precheck`、init/assistant/api/route/fallback 自检每个 run 必须通过；主体只获得随机 `item-<hex>` 文件和同一提示/系统提示；不共享 session。
+- **模型/环境**：固定环境源 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`，固定模型/provider/CLI 如 §4.1；`allowed_models`、`allowed_providers`、`cli_version_precheck`、init/assistant/api/route/fallback 自检每个 run 必须通过；主体只获得随机 `item-<hex>` 文件和同一提示/系统提示；不共享 session。
 - **禁止**：运行中更换模型/CLI/prompt/seed/臂标签、增加 repeats、删除错误 run、改输入内容；任何此类行为须新预注册与授权，否则结果判无效并保留记录。
 - **执行命令（授权后）**：在固定节点提交上运行 `python3 -B tools/neutral_experiment_env/run_batch.py --design nodes/N072-neutral-result-consumption-placebo/design.json --out-dir nodes/N072-neutral-result-consumption-placebo/runs`；`design.json` 固定 `repeats=10`、`seed`、`model/allowed_models/allowed_providers`、`prompt_template_file`、`system_prompt_file`、`forbidden_tokens=["arm_treatment_record","arm_placebo_record","with_result","without_result","placebo","treatment"]`、`allowed_input_tokens=["R_FIXED_7C3A","Fixed result record","PARTIAL","N/A"]` 与两臂 inputs（结构等价的最终标签以输入生成 manifest 为准；labels 固定为 `arm_treatment_record`/`arm_placebo_record`，输入正文不得包含这些词或源文件名/stem）。
 
@@ -118,7 +118,7 @@ Answer in Chinese Markdown with these headings: 当前位置、候选与比较�
 
 - 当前状态：**仅预注册，`PENDING` 独立预注册审查与明确运行授权**；尚未生成 `inputs/`、未写/运行 `prepare_inputs.py`、未调用模型、未创建 `runs/`、未启动任何 N072 run。
 - 计划实现文件（授权后生成并固定提交）：`nodes/N072-neutral-result-consumption-placebo/prepare_inputs.py`（生成两臂固定 JSON、结构 diff、validate、manifest 哈希）、`inputs/manifest.json`、`prompt_template.txt`、`design.json`、`run_batch` 原始输出归档、`CODEBOOK.md`/盲化编码记录/统计脚本与 `results.json`、`EXPERIMENT.md`、`RESULT.md`；所有新文件按治理固定后才可进入执行。
-- 受限环境：使用已消费动态证据的 v2.1 环境源 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`（及其动态证据 `514c594...`）；若运行前发现环境文件哈希/版本/策略变化，停止并请求重新审查，不改用其他模型/路径补跑。
+- 受限环境：使用已消费动态证据的 v2.1 环境源 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`（及其动态证据 `514c5948b813f4203710994d17e62bd84e038e49`）；若运行前发现环境文件哈希/版本/策略变化，停止并请求重新审查，不改用其他模型/路径补跑。
 
 ## 6. 当前结果状态
 
@@ -138,7 +138,7 @@ Answer in Chinese Markdown with these headings: 当前位置、候选与比较�
 
 - 若执行并复核通过，潜在增量：一个可重复、位置平衡、盲化/安慰剂对照、原始转录完整固定的结果消费方法学实验；`MW-001` 仍只 `RECORDED`，不因本节点自动 `REUSED`。
 - 目标距离：当前仅从环境证据进入预注册评估；N072 尚未授权/执行；E6b `partial`、I2 未执行、MW-001 `RECORDED`、GAP-01 未开始；总目标仍未接近。
-- 下一步出处：本预注册由 `0904679...` 动态证据独立消费审计的“另行预注册”裁决引出；下一步须独立预注册审查/明确授权后，才可按 §5 生成固定输入并执行；若预注册审查不通过或执行结果 `REFUTED/INCONCLUSIVE`，不得继续同族无新证据重跑，按科研经理裁决转向/止损（GAP-01 或新预注册）。
+- 下一步出处：本预注册由 `0904679bb688d87e589da2015ded4f09e9f80fff` 动态证据独立消费审计的“另行预注册”裁决引出；下一步须独立预注册审查/明确授权后，才可按 §5 生成固定输入并执行；若预注册审查不通过或执行结果 `REFUTED/INCONCLUSIVE`，不得继续同族无新证据重跑，按科研经理裁决转向/止损（GAP-01 或新预注册）。
 
 ## 10. 修订记录
 
@@ -150,7 +150,7 @@ Answer in Chinese Markdown with these headings: 当前位置、候选与比较�
 
 ## 12. 线与关系
 
-- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N071（及 N070/N069 固定证据）；来源：`0904679...` 动态证据独立消费审计 §7 的“另行开展 N072 预注册”裁决；`line_transition`：`none`；不补造正式网络关系，N072 暂不入网/地图。
+- `line_role`：`mainline`；`line_id`：`L001`；`parent_line`：N071（及 N070/N069 固定证据）；来源：`0904679bb688d87e589da2015ded4f09e9f80fff` 动态证据独立消费审计 §7 的“另行开展 N072 预注册”裁决；`line_transition`：`none`；不补造正式网络关系，N072 暂不入网/地图。
 
 ## 13. 科研方法与继承
 
