@@ -5,6 +5,7 @@
 ## 当前状态
 
 - 2026-12-27：N072 预注册已建立（另见 [PREREGISTRATION.md](PREREGISTRATION.md)）；当前仅为预注册阶段。
+- 2026-12-27 修订：首版独立预注册审查（`0ed9b9d82be66d0a7722e28c05d5e7271aa47131:handoffs/20261227-n072-prereg-review-result.md#sha256:2d8e16d8a0f5b53ce77355aee6f220d3bde12b3e056b725d9c9483753bf2dd2a`）为工程/治理 `PARTIAL`（不建议 v1 直接进入运行授权）；已按发现修订为预注册 v2（见 [PREREGISTRATION.md](PREREGISTRATION.md)、[PREREGISTRATION_REVISION.md](PREREGISTRATION_REVISION.md)、[CODEBOOK.md](CODEBOOK.md)），**待新的独立预注册审查**。
 - 尚未生成固定输入、未运行 `prepare_inputs.py`、未调用任何模型、未启动环境 `.run_batch`、未写实验输出。
 - 启动依据：`0904679bb688d87e589da2015ded4f09e9f80fff:handoffs/20261227-neutral-experiment-env-dynamic-evidence-audit-result.md#sha256:3f97d5dd743a4888fb385f0c67932597527f20c50ba9f4b58647b069318499ac` §7：环境动态证据可供 N072 预注册评估，但不构成 N072 启动授权。
 - 下一步闸门：独立预注册审查（1 轮，I1）与委方/科研经理明确运行授权；通过前不生成/运行实验；未授权不启动 N072、不回流 N070/N071。
