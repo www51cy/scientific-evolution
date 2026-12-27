@@ -1,0 +1,21 @@
+test_allowed_input_tokens_must_be_separate_from_identity_and_forbidden (test_neutral_env.NeutralEnvTests.test_allowed_input_tokens_must_be_separate_from_identity_and_forbidden) ... ok
+test_batch_balanced_latin_square_opaque_and_ok (test_neutral_env.NeutralEnvTests.test_batch_balanced_latin_square_opaque_and_ok) ... ok
+test_batch_integration_fails_on_cross_arm_model_mismatch (test_neutral_env.NeutralEnvTests.test_batch_integration_fails_on_cross_arm_model_mismatch) ... ok
+test_batch_model_consistency_helper_detects_cross_arm_mismatch (test_neutral_env.NeutralEnvTests.test_batch_model_consistency_helper_detects_cross_arm_mismatch) ... ok
+test_batch_requires_repeats_multiple_of_arms (test_neutral_env.NeutralEnvTests.test_batch_requires_repeats_multiple_of_arms) ... ok
+test_cli_init_version_mismatch_flagged_after_run (test_neutral_env.NeutralEnvTests.test_cli_init_version_mismatch_flagged_after_run) ... ok
+test_cli_version_unsupported_rejected_before_subject_launch (test_neutral_env.NeutralEnvTests.test_cli_version_unsupported_rejected_before_subject_launch) ... ok
+test_context_metadata_rejections (test_neutral_env.NeutralEnvTests.test_context_metadata_rejections) ... ok
+test_model_and_provider_constraints_fail_closed (test_neutral_env.NeutralEnvTests.test_model_and_provider_constraints_fail_closed) ... ok
+test_outside_and_traversal_tool_reads_flagged (test_neutral_env.NeutralEnvTests.test_outside_and_traversal_tool_reads_flagged) ... ok
+test_prelaunch_input_arm_label_rejected_without_launch (test_neutral_env.NeutralEnvTests.test_prelaunch_input_arm_label_rejected_without_launch) ... ok
+test_prelaunch_input_source_identity_and_repo_path_rejected (test_neutral_env.NeutralEnvTests.test_prelaunch_input_source_identity_and_repo_path_rejected) ... ok
+test_repo_path_leak_after_run_detected (test_neutral_env.NeutralEnvTests.test_repo_path_leak_after_run_detected) ... ok
+test_run_once_ok_neutral_artifacts_and_input_scan (test_neutral_env.NeutralEnvTests.test_run_once_ok_neutral_artifacts_and_input_scan) ... ok
+test_symlink_escape_and_extra_workspace_flagged (test_neutral_env.NeutralEnvTests.test_symlink_escape_and_extra_workspace_flagged) ... ok
+test_timeout_kills_and_cleans_workspace (test_neutral_env.NeutralEnvTests.test_timeout_kills_and_cleans_workspace) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.697s
+
+OK

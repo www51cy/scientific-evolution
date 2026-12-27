@@ -1,0 +1,601 @@
+{
+  "all_artifacts_match": true,
+  "artifact_entries": 33,
+  "artifact_matches": 33,
+  "artifact_mismatches": 0,
+  "meta_files": 6,
+  "preflight_root": "tools/neutral_experiment_env/preflight_v2",
+  "records": [
+    {
+      "actual_artifact_file_count": 6,
+      "artifacts": [
+        {
+          "actual_bytes": 25,
+          "actual_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+          "expected_bytes": 25,
+          "expected_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+          "match": true,
+          "name": "input.bin"
+        },
+        {
+          "actual_bytes": 126,
+          "actual_sha256": "51d18beb17634e9335ac0ea81d4ad5595d93d99fca259e964dbadf17ab7618e7",
+          "expected_bytes": 126,
+          "expected_sha256": "51d18beb17634e9335ac0ea81d4ad5595d93d99fca259e964dbadf17ab7618e7",
+          "match": true,
+          "name": "prompt.txt"
+        },
+        {
+          "actual_bytes": 86,
+          "actual_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "expected_bytes": 86,
+          "expected_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "match": true,
+          "name": "stderr.txt"
+        },
+        {
+          "actual_bytes": 11536,
+          "actual_sha256": "42dce36c5a49db0080e990661dc2209e19d8738ea7d06fc0c1cc2f5dacba04d5",
+          "expected_bytes": 11536,
+          "expected_sha256": "42dce36c5a49db0080e990661dc2209e19d8738ea7d06fc0c1cc2f5dacba04d5",
+          "match": true,
+          "name": "stdout.stream.jsonl"
+        },
+        {
+          "actual_bytes": 197,
+          "actual_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "expected_bytes": 197,
+          "expected_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "match": true,
+          "name": "system_prompt.txt"
+        },
+        {
+          "actual_bytes": 13796,
+          "actual_sha256": "60af1c03fe57d785ab5be6ddbefc3b5e39f6bb0c6868ebd873c416b0da64d04d",
+          "expected_bytes": 13796,
+          "expected_sha256": "60af1c03fe57d785ab5be6ddbefc3b5e39f6bb0c6868ebd873c416b0da64d04d",
+          "match": true,
+          "name": "transcript.session.jsonl"
+        }
+      ],
+      "expected_artifact_count": 6,
+      "launched": true,
+      "meta_bytes": 7145,
+      "meta_path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/meta.json",
+      "meta_sha256": "65e27ef0d1c1c6656890339aead3518acd8d0c708d6b7250d820a792a1292007",
+      "missing_files": [],
+      "ok": true,
+      "run_id": "0ea4a18c8275dbb4",
+      "unlisted_files": []
+    },
+    {
+      "actual_artifact_file_count": 6,
+      "artifacts": [
+        {
+          "actual_bytes": 26,
+          "actual_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+          "expected_bytes": 26,
+          "expected_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+          "match": true,
+          "name": "input.bin"
+        },
+        {
+          "actual_bytes": 126,
+          "actual_sha256": "71e71fe76e6741de99b39acfb06c856b7ff2a7a957a728600179698740c83e54",
+          "expected_bytes": 126,
+          "expected_sha256": "71e71fe76e6741de99b39acfb06c856b7ff2a7a957a728600179698740c83e54",
+          "match": true,
+          "name": "prompt.txt"
+        },
+        {
+          "actual_bytes": 86,
+          "actual_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "expected_bytes": 86,
+          "expected_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "match": true,
+          "name": "stderr.txt"
+        },
+        {
+          "actual_bytes": 6408,
+          "actual_sha256": "a678ad5453887bafc9802c1815829a00ff85e4b96349465c771b8661dfd6d6d7",
+          "expected_bytes": 6408,
+          "expected_sha256": "a678ad5453887bafc9802c1815829a00ff85e4b96349465c771b8661dfd6d6d7",
+          "match": true,
+          "name": "stdout.stream.jsonl"
+        },
+        {
+          "actual_bytes": 197,
+          "actual_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "expected_bytes": 197,
+          "expected_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "match": true,
+          "name": "system_prompt.txt"
+        },
+        {
+          "actual_bytes": 10663,
+          "actual_sha256": "ef417b5898987f1c2da374cce24a530d49728577dd4908cdf17d6451fe4b9c88",
+          "expected_bytes": 10663,
+          "expected_sha256": "ef417b5898987f1c2da374cce24a530d49728577dd4908cdf17d6451fe4b9c88",
+          "match": true,
+          "name": "transcript.session.jsonl"
+        }
+      ],
+      "expected_artifact_count": 6,
+      "launched": true,
+      "meta_bytes": 7145,
+      "meta_path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/meta.json",
+      "meta_sha256": "5c5d08724d7a2f64787ede1bd95b26dc0ed0af5f3e9cd1c4c2add7925370c707",
+      "missing_files": [],
+      "ok": true,
+      "run_id": "7a2994c527c1dc84",
+      "unlisted_files": []
+    },
+    {
+      "actual_artifact_file_count": 6,
+      "artifacts": [
+        {
+          "actual_bytes": 26,
+          "actual_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+          "expected_bytes": 26,
+          "expected_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+          "match": true,
+          "name": "input.bin"
+        },
+        {
+          "actual_bytes": 126,
+          "actual_sha256": "0b8fa3a83b49b77842c0d9034f9ad61dcbfe1508f6fbcc8514be7fd55c787098",
+          "expected_bytes": 126,
+          "expected_sha256": "0b8fa3a83b49b77842c0d9034f9ad61dcbfe1508f6fbcc8514be7fd55c787098",
+          "match": true,
+          "name": "prompt.txt"
+        },
+        {
+          "actual_bytes": 86,
+          "actual_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "expected_bytes": 86,
+          "expected_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "match": true,
+          "name": "stderr.txt"
+        },
+        {
+          "actual_bytes": 7894,
+          "actual_sha256": "086a295696f0afb27a6dc5d779599ffddd868eab4e9f055bb663cab431acbca9",
+          "expected_bytes": 7894,
+          "expected_sha256": "086a295696f0afb27a6dc5d779599ffddd868eab4e9f055bb663cab431acbca9",
+          "match": true,
+          "name": "stdout.stream.jsonl"
+        },
+        {
+          "actual_bytes": 197,
+          "actual_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "expected_bytes": 197,
+          "expected_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "match": true,
+          "name": "system_prompt.txt"
+        },
+        {
+          "actual_bytes": 12024,
+          "actual_sha256": "c957820a0213c77d423f6003f5f975bd15ddd0641535fe7ca168e040c0242b6f",
+          "expected_bytes": 12024,
+          "expected_sha256": "c957820a0213c77d423f6003f5f975bd15ddd0641535fe7ca168e040c0242b6f",
+          "match": true,
+          "name": "transcript.session.jsonl"
+        }
+      ],
+      "expected_artifact_count": 6,
+      "launched": true,
+      "meta_bytes": 7145,
+      "meta_path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/meta.json",
+      "meta_sha256": "fe4f7b4a526c87646505406e8678661c01283cf3ea718d52582614027a24555e",
+      "missing_files": [],
+      "ok": true,
+      "run_id": "a2264838cd3c492d",
+      "unlisted_files": []
+    },
+    {
+      "actual_artifact_file_count": 6,
+      "artifacts": [
+        {
+          "actual_bytes": 25,
+          "actual_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+          "expected_bytes": 25,
+          "expected_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+          "match": true,
+          "name": "input.bin"
+        },
+        {
+          "actual_bytes": 126,
+          "actual_sha256": "aca14fc4466cec425e3e7ea416ed97e0e21ea5ba82238a05073d1f2b3c9a4d3a",
+          "expected_bytes": 126,
+          "expected_sha256": "aca14fc4466cec425e3e7ea416ed97e0e21ea5ba82238a05073d1f2b3c9a4d3a",
+          "match": true,
+          "name": "prompt.txt"
+        },
+        {
+          "actual_bytes": 86,
+          "actual_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "expected_bytes": 86,
+          "expected_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "match": true,
+          "name": "stderr.txt"
+        },
+        {
+          "actual_bytes": 11486,
+          "actual_sha256": "45b72eee02a80cca5f8135ca357012994006e8ad7eaa485342d1fb80d5ab1417",
+          "expected_bytes": 11486,
+          "expected_sha256": "45b72eee02a80cca5f8135ca357012994006e8ad7eaa485342d1fb80d5ab1417",
+          "match": true,
+          "name": "stdout.stream.jsonl"
+        },
+        {
+          "actual_bytes": 197,
+          "actual_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "expected_bytes": 197,
+          "expected_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "match": true,
+          "name": "system_prompt.txt"
+        },
+        {
+          "actual_bytes": 12688,
+          "actual_sha256": "5bf3b26a199dd081b442234422174457c8fc978669c95605c369f5961f55bbd4",
+          "expected_bytes": 12688,
+          "expected_sha256": "5bf3b26a199dd081b442234422174457c8fc978669c95605c369f5961f55bbd4",
+          "match": true,
+          "name": "transcript.session.jsonl"
+        }
+      ],
+      "expected_artifact_count": 6,
+      "launched": true,
+      "meta_bytes": 7146,
+      "meta_path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/meta.json",
+      "meta_sha256": "1f032650b201b3f0cb452f98b3e66708babe114614bf461a7a574a2dff03189a",
+      "missing_files": [],
+      "ok": true,
+      "run_id": "f1922a901aa67fbb",
+      "unlisted_files": []
+    },
+    {
+      "actual_artifact_file_count": 3,
+      "artifacts": [
+        {
+          "actual_bytes": 57,
+          "actual_sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b",
+          "expected_bytes": 57,
+          "expected_sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b",
+          "match": true,
+          "name": "input.bin"
+        },
+        {
+          "actual_bytes": 126,
+          "actual_sha256": "b7e689473c9e4dbedc9489d287fab539891bf01ba031b938b6a6af8bc4cdcd14",
+          "expected_bytes": 126,
+          "expected_sha256": "b7e689473c9e4dbedc9489d287fab539891bf01ba031b938b6a6af8bc4cdcd14",
+          "match": true,
+          "name": "prompt.txt"
+        },
+        {
+          "actual_bytes": 197,
+          "actual_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "expected_bytes": 197,
+          "expected_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "match": true,
+          "name": "system_prompt.txt"
+        }
+      ],
+      "expected_artifact_count": 3,
+      "launched": false,
+      "meta_bytes": 2324,
+      "meta_path": "tools/neutral_experiment_env/preflight_v2/rejected/run/meta.json",
+      "meta_sha256": "6b3ad6255968432b77663738131f51ad2feb0661717dac0bfeaca7901efd9766",
+      "missing_files": [],
+      "ok": false,
+      "run_id": "546e2484bb06716e",
+      "unlisted_files": []
+    },
+    {
+      "actual_artifact_file_count": 6,
+      "artifacts": [
+        {
+          "actual_bytes": 20,
+          "actual_sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a",
+          "expected_bytes": 20,
+          "expected_sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a",
+          "match": true,
+          "name": "input.bin"
+        },
+        {
+          "actual_bytes": 126,
+          "actual_sha256": "d0107824dc3daa347c62d3f110fe5300fe023469ed2718696e86bbe5c6f5b0b7",
+          "expected_bytes": 126,
+          "expected_sha256": "d0107824dc3daa347c62d3f110fe5300fe023469ed2718696e86bbe5c6f5b0b7",
+          "match": true,
+          "name": "prompt.txt"
+        },
+        {
+          "actual_bytes": 86,
+          "actual_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "expected_bytes": 86,
+          "expected_sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8",
+          "match": true,
+          "name": "stderr.txt"
+        },
+        {
+          "actual_bytes": 10341,
+          "actual_sha256": "0ff624e80ae7d160be44eb11bec147b9c4587755b3567080836b0345a8fe5d39",
+          "expected_bytes": 10341,
+          "expected_sha256": "0ff624e80ae7d160be44eb11bec147b9c4587755b3567080836b0345a8fe5d39",
+          "match": true,
+          "name": "stdout.stream.jsonl"
+        },
+        {
+          "actual_bytes": 197,
+          "actual_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "expected_bytes": 197,
+          "expected_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+          "match": true,
+          "name": "system_prompt.txt"
+        },
+        {
+          "actual_bytes": 13556,
+          "actual_sha256": "24694ecb0f9bc7bb56f3bdf53a573ebf5cdf8b7a0d6147a0599368f54418dbe2",
+          "expected_bytes": 13556,
+          "expected_sha256": "24694ecb0f9bc7bb56f3bdf53a573ebf5cdf8b7a0d6147a0599368f54418dbe2",
+          "match": true,
+          "name": "transcript.session.jsonl"
+        }
+      ],
+      "expected_artifact_count": 6,
+      "launched": true,
+      "meta_bytes": 7074,
+      "meta_path": "tools/neutral_experiment_env/preflight_v2/single/run/meta.json",
+      "meta_sha256": "d51adab8a3c685142fb7240f88a41217369e459d14905aa31f8d460e42d1e4ff",
+      "missing_files": [],
+      "ok": true,
+      "run_id": "e16d990b21a27261",
+      "unlisted_files": []
+    }
+  ],
+  "tree": [
+    {
+      "bytes": 6299,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/batch_manifest.json",
+      "sha256": "ea5cd2c64b6a5f82c45fcfa3488a4f540cec8c2869d3ac5a68986b6ed55b200a"
+    },
+    {
+      "bytes": 25,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/input.bin",
+      "sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4"
+    },
+    {
+      "bytes": 7145,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/meta.json",
+      "sha256": "65e27ef0d1c1c6656890339aead3518acd8d0c708d6b7250d820a792a1292007"
+    },
+    {
+      "bytes": 126,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/prompt.txt",
+      "sha256": "51d18beb17634e9335ac0ea81d4ad5595d93d99fca259e964dbadf17ab7618e7"
+    },
+    {
+      "bytes": 86,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/stderr.txt",
+      "sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8"
+    },
+    {
+      "bytes": 11536,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/stdout.stream.jsonl",
+      "sha256": "42dce36c5a49db0080e990661dc2209e19d8738ea7d06fc0c1cc2f5dacba04d5"
+    },
+    {
+      "bytes": 197,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/system_prompt.txt",
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    {
+      "bytes": 13796,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/0ea4a18c8275dbb4/transcript.session.jsonl",
+      "sha256": "60af1c03fe57d785ab5be6ddbefc3b5e39f6bb0c6868ebd873c416b0da64d04d"
+    },
+    {
+      "bytes": 26,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/input.bin",
+      "sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403"
+    },
+    {
+      "bytes": 7145,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/meta.json",
+      "sha256": "5c5d08724d7a2f64787ede1bd95b26dc0ed0af5f3e9cd1c4c2add7925370c707"
+    },
+    {
+      "bytes": 126,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/prompt.txt",
+      "sha256": "71e71fe76e6741de99b39acfb06c856b7ff2a7a957a728600179698740c83e54"
+    },
+    {
+      "bytes": 86,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/stderr.txt",
+      "sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8"
+    },
+    {
+      "bytes": 6408,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/stdout.stream.jsonl",
+      "sha256": "a678ad5453887bafc9802c1815829a00ff85e4b96349465c771b8661dfd6d6d7"
+    },
+    {
+      "bytes": 197,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/system_prompt.txt",
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    {
+      "bytes": 10663,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/7a2994c527c1dc84/transcript.session.jsonl",
+      "sha256": "ef417b5898987f1c2da374cce24a530d49728577dd4908cdf17d6451fe4b9c88"
+    },
+    {
+      "bytes": 26,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/input.bin",
+      "sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403"
+    },
+    {
+      "bytes": 7145,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/meta.json",
+      "sha256": "fe4f7b4a526c87646505406e8678661c01283cf3ea718d52582614027a24555e"
+    },
+    {
+      "bytes": 126,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/prompt.txt",
+      "sha256": "0b8fa3a83b49b77842c0d9034f9ad61dcbfe1508f6fbcc8514be7fd55c787098"
+    },
+    {
+      "bytes": 86,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/stderr.txt",
+      "sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8"
+    },
+    {
+      "bytes": 7894,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/stdout.stream.jsonl",
+      "sha256": "086a295696f0afb27a6dc5d779599ffddd868eab4e9f055bb663cab431acbca9"
+    },
+    {
+      "bytes": 197,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/system_prompt.txt",
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    {
+      "bytes": 12024,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/a2264838cd3c492d/transcript.session.jsonl",
+      "sha256": "c957820a0213c77d423f6003f5f975bd15ddd0641535fe7ca168e040c0242b6f"
+    },
+    {
+      "bytes": 25,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/input.bin",
+      "sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4"
+    },
+    {
+      "bytes": 7146,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/meta.json",
+      "sha256": "1f032650b201b3f0cb452f98b3e66708babe114614bf461a7a574a2dff03189a"
+    },
+    {
+      "bytes": 126,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/prompt.txt",
+      "sha256": "aca14fc4466cec425e3e7ea416ed97e0e21ea5ba82238a05073d1f2b3c9a4d3a"
+    },
+    {
+      "bytes": 86,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/stderr.txt",
+      "sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8"
+    },
+    {
+      "bytes": 11486,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/stdout.stream.jsonl",
+      "sha256": "45b72eee02a80cca5f8135ca357012994006e8ad7eaa485342d1fb80d5ab1417"
+    },
+    {
+      "bytes": 197,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/system_prompt.txt",
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    {
+      "bytes": 12688,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch/runs/f1922a901aa67fbb/transcript.session.jsonl",
+      "sha256": "5bf3b26a199dd081b442234422174457c8fc978669c95605c369f5961f55bbd4"
+    },
+    {
+      "bytes": 547,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch_design.json",
+      "sha256": "5e40d9d496ffba622b9bd63eb5ce7a5899420f4d39733629d28a656d058870bf"
+    },
+    {
+      "bytes": 26,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch_inputs/sample-aa11bb22.dat",
+      "sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403"
+    },
+    {
+      "bytes": 25,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch_inputs/sample-cc33dd44.dat",
+      "sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4"
+    },
+    {
+      "bytes": 119,
+      "path": "tools/neutral_experiment_env/preflight_v2/batch_prompt_template.txt",
+      "sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f"
+    },
+    {
+      "bytes": 119,
+      "path": "tools/neutral_experiment_env/preflight_v2/rejected/prompt_template.txt",
+      "sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f"
+    },
+    {
+      "bytes": 57,
+      "path": "tools/neutral_experiment_env/preflight_v2/rejected/run/input.bin",
+      "sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b"
+    },
+    {
+      "bytes": 2324,
+      "path": "tools/neutral_experiment_env/preflight_v2/rejected/run/meta.json",
+      "sha256": "6b3ad6255968432b77663738131f51ad2feb0661717dac0bfeaca7901efd9766"
+    },
+    {
+      "bytes": 126,
+      "path": "tools/neutral_experiment_env/preflight_v2/rejected/run/prompt.txt",
+      "sha256": "b7e689473c9e4dbedc9489d287fab539891bf01ba031b938b6a6af8bc4cdcd14"
+    },
+    {
+      "bytes": 197,
+      "path": "tools/neutral_experiment_env/preflight_v2/rejected/run/system_prompt.txt",
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    {
+      "bytes": 57,
+      "path": "tools/neutral_experiment_env/preflight_v2/rejected/sample-ffeeddcc.dat",
+      "sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b"
+    },
+    {
+      "bytes": 119,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/prompt_template.txt",
+      "sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f"
+    },
+    {
+      "bytes": 20,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/input.bin",
+      "sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a"
+    },
+    {
+      "bytes": 7074,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/meta.json",
+      "sha256": "d51adab8a3c685142fb7240f88a41217369e459d14905aa31f8d460e42d1e4ff"
+    },
+    {
+      "bytes": 126,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/prompt.txt",
+      "sha256": "d0107824dc3daa347c62d3f110fe5300fe023469ed2718696e86bbe5c6f5b0b7"
+    },
+    {
+      "bytes": 86,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/stderr.txt",
+      "sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8"
+    },
+    {
+      "bytes": 10341,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/stdout.stream.jsonl",
+      "sha256": "0ff624e80ae7d160be44eb11bec147b9c4587755b3567080836b0345a8fe5d39"
+    },
+    {
+      "bytes": 197,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/system_prompt.txt",
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    {
+      "bytes": 13556,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/run/transcript.session.jsonl",
+      "sha256": "24694ecb0f9bc7bb56f3bdf53a573ebf5cdf8b7a0d6147a0599368f54418dbe2"
+    },
+    {
+      "bytes": 20,
+      "path": "tools/neutral_experiment_env/preflight_v2/single/sample-a1b2c3d4.dat",
+      "sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a"
+    }
+  ],
+  "tree_file_count": 48
+}
