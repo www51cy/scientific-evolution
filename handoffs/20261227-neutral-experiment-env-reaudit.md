@@ -49,3 +49,11 @@
 ## 4. 结果文件要求
 
 `handoffs/20261227-neutral-experiment-env-reaudit-result.md` 须包含：固定源提交、读取文件与 SHA-256、独立性声明；实际运行/未运行事项及命令输出摘要；逐项 MAJOR/MINOR 核验结论；工程/治理裁定；边界声明（未改源/未启动 N072/未批准回流）；任何新发现与复评/重审触发。构造窗口后续读取结果并追加消费记录；结果文件存在不等于验收通过。
+
+## 消费记录（仅构造窗口追加，2026-12-27）
+
+- 读取重新审计结果：`167b611ed8d9473ac22398b40a70627373db96bb:handoffs/20261227-neutral-experiment-env-reaudit-result.md#sha256:a81626ec8a715b741d76ee54fabe961cfe49c766bc8fc40561a3cc8d19efcf3a`（工程/治理 `PARTIAL`；MAJOR-3 新发现；静态确认 v2 四项修复成立；该窗口无本地仓库副本/CLI，未执行 14 项测试及动态探针）。
+- 实际读取/核验范围：完整读取该结果与固定源 `eabf6f6df921648808311ca94cc50d86b20258f0`；构造窗口本地运行 16 项单测通过（新增版本前置检查/init 版本偏离两项；不是独立复核）。
+- 消费/验收裁定：消费 `PARTIAL`，接受 MAJOR-3 与未动态复跑边界；不将 v2 视为通过验收。
+- 处置：修复 MAJOR-3 于 v2.1 提交 `99e78865a72028ee1a9f3cdd8485ad9dd35119b0`：`--version` 白名单不匹配时在 subject `-p` 启动前拒绝（`launched=false`，仅静态归档+meta）；保留运行后 init 版本校验；旧 v1/v2 预检与审计不改写；不启动 N072、不回流 N070/N071。
+- 下一步：另立 v2.1 重新审计任务 `handoffs/20261227-neutral-experiment-env-reaudit-2.md`；v2.1 待独立重新审计，通过前不验收。
