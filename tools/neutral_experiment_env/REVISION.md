@@ -29,3 +29,13 @@
 - 旧 v1 代码/文档/测试/预检仍在 git 历史与旧 commit `8974016...` 可查；旧审计 `46ae329...` 不改写；本修订不改变 N071 `PARTIAL/INCONCLUSIVE`、不启动 N072、不做 N070/N071 正式网络/PROJECT_MAP 回流、不改变规范/基线/网络/地图。
 - 已知限制（非 OS 沙箱、非 I2、模型/路由仅基于可观察字段、提示/安慰剂语义等价留给未来预注册、扫描字节精确且可能误拒）见 README §6；不把本地测试通过当作独立审计通过。
 - 下一步：为 v2 新固定提交另立新一轮独立审计；通过前环境保持待审计、不得用于 N072/结果消费实验。
+
+## 5. 第二轮独立重新审计（2026-12-27）与 MAJOR-3 修复
+
+- 第二轮审计结果：`167b611ed8d9473ac22398b40a70627373db96bb:handoffs/20261227-neutral-experiment-env-reaudit-result.md#sha256:a81626ec8a715b741d76ee54fabe961cfe49c766bc8fc40561a3cc8d19efcf3a`（工程/治理 `PARTIAL`）：静态确认 v2 对 MAJOR-1/2、MINOR-1/2 的修订成立，但发现 **MAJOR-3**：CLI `--version` 不受支持时，runner 仍会先启动 subject `-p` 进程、事后再标失败，不是启动前 fail-closed；且该审计窗口无仓库副本/CLI，未执行当时要求的 14 项测试与预检 artifact 逐一复算（未运行边界如实保留）。
+- **旧状态（被审 v2 固定源 `eabf6f6df921648808311ca94cc50d86b20258f0`）**：`_claude_version` 在 `Popen` 前调用，但仅将版本检查放在主体结束后的 `cli_version_ok`/`cli_version_supported`，不支持版本仍可能读取输入并运行主体。
+- **新状态（本修订）**：在 `--version` 结果返回后、构造/启动 subject `-p` 前判断 `precheck_version_num in SUPPORTED_CLI_VERSIONS`；不匹配立即返回拒绝 meta（`launched=false`、`exit_code=null`、`cli_version_precheck.passed=false`、`isolation_errors=["cli_version_unsupported_before_launch"]`，仅静态输入/prompt/system/meta，无 stdout/transcript），并在正常运行 meta 中保留 `cli_version_precheck`；运行后仍单独断言 init `claude_code_version` 与同一固定白名单。
+- **新增测试**：`test_cli_version_unsupported_rejected_before_subject_launch`（假 CLI `--version` 返回 2.1.999，断言主体 marker 不出现、无 stdout/transcript、仅 3 静态 artifact + meta）与 `test_cli_init_version_mismatch_flagged_after_run`（`--version` 支持但 init 报告 2.1.999，运行后 `cli_version_supported` 失败）；当前本地共 16 项单测通过（构造者本地运行，非独立复核）。
+- **保留**：旧 v1/v2 文件、旧 `preflight/` 与 `preflight_v2/` 均不改写；旧审计不改写；v2.1 仅新增版本启动前闸门，受支持版本下的预检行为不变。N071 `PARTIAL/INCONCLUSIVE`、N070/N071 回流暂缓、不启动 N072 的边界不变。
+- **待重新审计**：v2.1 新固定提交需由新的独立窗口审计；通过前环境仍不得用于 N072/结果消费实验。
+

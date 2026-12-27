@@ -552,6 +552,55 @@ def run_once(
 
         env = _minimal_env(home, config)
         cli_version = _claude_version(cli_bin, env, ws)
+        precheck_version_num = _version_number(cli_version)
+        cli_version_precheck = {
+            "observed": cli_version,
+            "parsed": precheck_version_num,
+            "supported_versions": list(SUPPORTED_CLI_VERSIONS),
+            "passed": precheck_version_num in SUPPORTED_CLI_VERSIONS,
+        }
+        if not cli_version_precheck["passed"]:
+            checks = {"cli_version_supported_before_launch": False}
+            errors = ["cli_version_unsupported_before_launch"]
+            meta = {
+                "schema": SCHEMA,
+                "run_id": run_id,
+                "launched": False,
+                "started_at_utc": started_at,
+                "finished_at_utc": datetime.now(timezone.utc).isoformat(),
+                "duration_s": round(time.monotonic() - t0, 3),
+                "timeout_s": timeout_s,
+                "timed_out": False,
+                "exit_code": None,
+                "claude_cli_version": cli_version,
+                "cli_version_precheck": cli_version_precheck,
+                "model_constraints": model_constraints,
+                "observed_model": {
+                    "requested": model,
+                    "init_reported": None,
+                    "stream_assistant": [],
+                    "transcript_assistant": [],
+                    "api_request_models": [],
+                    "provider_routes": [],
+                    "fallback_events": [],
+                },
+                "neutral_workspace_name": None,
+                "neutral_workspace_input_name": neutral_name,
+                "neutral_tmp_root": str(tmp_root),
+                "prompt_template_sha256": sha256_bytes(prompt_template_text.encode("utf-8")),
+                "system_prompt_sha256": sha256_bytes(system_prompt_text.encode("utf-8")),
+                "input_sha256": sha256_bytes(input_bytes),
+                "input_scan": input_scan,
+                "isolation_checks": checks,
+                "isolation_errors": errors,
+                "ok": False,
+                "artifacts": _write_artifacts_manifest(out_dir),
+            }
+            (out_dir / "meta.json").write_text(
+                json.dumps(meta, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+                encoding="utf-8",
+            )
+            return meta
 
         argv = [
             cli_bin,
@@ -826,6 +875,7 @@ def run_once(
             "timed_out": timed_out,
             "exit_code": rc,
             "claude_cli_version": cli_version,
+            "cli_version_precheck": cli_version_precheck,
             "model_constraints": model_constraints,
             "observed_model": {
                 "requested": model,

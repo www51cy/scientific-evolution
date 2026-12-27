@@ -27,11 +27,11 @@ MODE = __MODE__
 REPO = __REPO__
 MARKER = __MARKER__
 
-Path(MARKER).write_text("invoked\\n", encoding="utf-8")
-
 if "--version" in sys.argv:
-    print("fake-claude 2.1.353")
+    print("fake-claude 2.1.999" if MODE == "bad_version" else "fake-claude 2.1.353")
     raise SystemExit(0)
+
+Path(MARKER).write_text("invoked\\n", encoding="utf-8")
 
 argv = sys.argv[1:]
 requested = argv[argv.index("--model") + 1] if "--model" in argv else "missing-model"
@@ -100,7 +100,8 @@ init_event = {
     "type": "system", "subtype": "init", "cwd": cwd, "original_cwd": cwd,
     "tools": ["Read"], "mcp_servers": [], "slash_commands": slash_commands,
     "terminal_slash_commands": None, "skills": skills, "plugins": plugins,
-    "agents": agents, "model": model_out, "claude_code_version": "2.1.353",
+    "agents": agents, "model": model_out,
+    "claude_code_version": "2.1.999" if MODE == "init_bad_version" else "2.1.353",
     "apiKeySource": "ANTHROPIC_API_KEY", "output_style": "default",
     "served_by_anthropic": False, "permissionMode": "dontAsk",
     "sandbox_enabled": False, "additional_directories": [],
@@ -320,6 +321,29 @@ class NeutralEnvTests(unittest.TestCase):
                 self.assertIn(expected, meta["isolation_errors"])
         meta_fallback, _, _ = self._run("fallback", out_name="out-fallback-again")
         self.assertTrue(meta_fallback["observed_model"]["fallback_events"])
+
+    def test_cli_version_unsupported_rejected_before_subject_launch(self):
+        meta, out, marker = self._run("bad_version", out_name="out-bad-version")
+        self.assertFalse(meta["ok"])
+        self.assertFalse(meta["launched"])
+        self.assertIsNone(meta["exit_code"])
+        self.assertIn("cli_version_unsupported_before_launch", meta["isolation_errors"])
+        self.assertFalse(meta["cli_version_precheck"]["passed"])
+        self.assertEqual(meta["cli_version_precheck"]["parsed"], "2.1.999")
+        self.assertFalse(marker.exists(), "--version may run, but subject -p must not start")
+        self.assertFalse((out / "stdout.stream.jsonl").exists())
+        self.assertFalse((out / "transcript.session.jsonl").exists())
+        self.assertEqual(
+            sorted(p.name for p in out.iterdir()),
+            ["input.bin", "meta.json", "prompt.txt", "system_prompt.txt"],
+        )
+
+    def test_cli_init_version_mismatch_flagged_after_run(self):
+        meta, _, marker = self._run("init_bad_version", out_name="out-init-bad-version")
+        self.assertFalse(meta["ok"])
+        self.assertTrue(meta["launched"])
+        self.assertTrue(marker.exists())
+        self.assertIn("cli_version_supported", meta["isolation_errors"])
 
     def test_timeout_kills_and_cleans_workspace(self):
         meta, out, _ = self._run(

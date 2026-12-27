@@ -1,12 +1,12 @@
-# 中性隔离可审计实验执行环境 v2（基础设施；待重新独立审计）
+# 中性隔离可审计实验执行环境 v2.1（基础设施；待重新独立审计）
 
-> **对象契约**：类型=实验执行基础设施代码/文档（非科学节点、非结论、非运行授权）；初衷=修复 2026-12-27 独立审计（工程/治理 `PARTIAL`）指出的 MAJOR-1（输入字节启动前盲化扫描缺失）、MAJOR-2（实际模型/供应路由偏差未 fail-closed）、MINOR-1（位置平衡）、MINOR-2（CLI 上下文自检），继续保持中性、隔离、可审计与证据归档；职责=为未来新预注册实验提供单次与平衡随机批量运行、启动前输入扫描、显式模型/路由约束、上下文元数据断言、受限 Read 与完整归档；边界=不启动 N072、不定义 N072 假设/安慰剂内容/判据、不运行结果消费实验、不做正式网络/PROJECT_MAP 回流、不证明 E6b/I2/无前史自主，不替代独立审计。
+> **对象契约**：类型=实验执行基础设施代码/文档（非科学节点、非结论、非运行授权）；初衷=修复 2026-12-27 两轮独立审计（工程/治理 `PARTIAL`）指出的 MAJOR-1（输入字节启动前盲化扫描缺失）、MAJOR-2（实际模型/供应路由偏差未 fail-closed）、MINOR-1（位置平衡）、MINOR-2（CLI 上下文自检）及 MAJOR-3（不支持 CLI 版本未在 subject 启动前拒绝），继续保持中性、隔离、可审计与证据归档；职责=为未来新预注册实验提供单次与平衡随机批量运行、启动前输入扫描、显式模型/路由约束、上下文元数据断言、受限 Read 与完整归档；边界=不启动 N072、不定义 N072 假设/安慰剂内容/判据、不运行结果消费实验、不做正式网络/PROJECT_MAP 回流、不证明 E6b/I2/无前史自主，不替代独立审计。
 
 ## 1. 状态与来源
 
-- 来源裁决：`46ae329b5f871391d1c3aca35766e961606b3585:handoffs/20261226-neutral-experiment-env-audit-result.md#sha256:55a6a20bdcac6439bf066c1321e5d5fe91269a49cee748dec9b31d23e20ade7d`（独立审计 `PARTIAL`，要求修复 2 MAJOR + 2 MINOR 后重新审计）。
+- 来源裁决：v2 修订来自 `46ae329b5f871391d1c3aca35766e961606b3585:handoffs/20261226-neutral-experiment-env-audit-result.md#sha256:55a6a20bdcac6439bf066c1321e5d5fe91269a49cee748dec9b31d23e20ade7d`（第一轮独立审计 `PARTIAL`）；第二轮重新审计 `167b611ed8d9473ac22398b40a70627373db96bb:handoffs/20261227-neutral-experiment-env-reaudit-result.md#sha256:a81626ec8a715b741d76ee54fabe961cfe49c766bc8fc40561a3cc8d19efcf3a` 判 v2 工程/治理 `PARTIAL`，发现 MAJOR-3（不支持 CLI 版本未在主体启动前拒绝）并要求修复后重新独立审计。
 - 被审计上一版固定源提交：`8974016f0ba7dfb34013c278111a717caef497ac`（v1；其原始 `preflight/` 目录保留为历史证据，不再代表当前代码）。
-- 当前状态：**v2 修订完成，待独立重新审计**；未获重新审计通过前不构成环境 `PASS`、不启动 N072、不回流 N070/N071、不把本地/构造者测试当作独立审计结果。
+- 当前状态：**v2.1 修订完成（修复 MAJOR-3），待独立重新审计**；未获独立审计通过前不构成环境 `PASS`、不启动 N072、不回流 N070/N071、不把本地/构造者测试当作独立审计结果。
 - 修订记录与旧/新对照：见 [REVISION.md](REVISION.md)。
 
 ## 2. v2 修订要点（对照审计发现）
@@ -15,7 +15,8 @@
 2. **MAJOR-2 模型/路由 fail-closed**：单次 runner 要求显式 `allowed_models`（必须含请求模型）和 `allowed_providers`；校验 init 报告模型、stream assistant 模型、transcript assistant 模型、session `api-request` 参数模型、请求模型完全一致且唯一；要求恰好一个 provider 路由且在允许列表；任何 `model_fallback` 事件即失败。批量层再检查所有 run 的 assistant 模型集合和 provider 路由集合一致、匹配请求模型/允许列表、无 fallback；任何缺失/变化/偏差令批次 `ok=false`。
 3. **MINOR-1 位置平衡**：`run_batch.py` 按 `n_arms` 个 repeat 为一 cycle 生成随机化的拉丁方排列（每 block 每臂一次，且每 cycle 每臂在每个执行位置恰出现一次）；`repeats` 必须为 arm 数的整数倍（否则设计拒绝）。`batch_manifest.json` 保存 `cycles`、`position_counts`、`position_balance_exact` 及每个 run 的 `position`/`order_index`。
 4. **MINOR-2 CLI 上下文断言**：固定并检查受测 CLI 版本 `2.1.353`；断言 init 的 `tools == ["Read"]`、`mcp_servers == []`、`slash_commands == []`、`terminal_slash_commands` 为空、`skills == []`、`plugins` 全部为允许的内置项（`builtin` path + `*@builtin` source）、`agents` 全部为允许的内置 agents、`additional_directories == []`、`cwd` 与 `original_cwd` 都等于中性工作目录、`apiKeySource == ANTHROPIC_API_KEY`；并断言 stream/transcript 中无 hook 事件。允许的内置 plugins/agents 列表见代码常量与 `REVISION.md`；版本/列表变化须重新审计并更新固定值。
-5. **负向/补强测试**：14 项离线单测（假 CLI）覆盖启动前臂标签/源身份/仓库路径拒绝且不启动、允许列表与身份/禁止词重叠拒绝、运行后路径泄漏、越界/相对穿越/symlink 逃逸、额外工作区文件、插件/agent/slash/skill/hook 上下文拒绝、模型偏差/fallback/provider 偏差拒绝、超时清理、批量拉丁方位置平衡与不透明目录、批量跨臂模型不一致拒绝、repeats 非倍数拒绝。
+5. **MAJOR-3 版本启动前闸门**：在运行 `--version` 后、构造/启动 subject `-p` 进程前校验版本是否在固定白名单 `2.1.353`；不匹配则 `launched=false`、`ok=false`、`exit_code=null`，仅归档静态输入/prompt/system/meta，不启动主体；运行后再单独核对 init `claude_code_version` 与同一固定白名单。
+6. **负向/补强测试**：16 项离线单测（假 CLI）覆盖上述所有拒绝路径，并新增“不支持 CLI 版本仅调用 `--version`、主体 marker 不出现”与“init 版本偏离在运行后失败”两项。
 
 ## 3. 环境契约（v2）
 
@@ -42,6 +43,7 @@
 - 运行后必须满足：stream assistant 模型集合、transcript assistant 模型集合、session `api-request.params.model` 集合均唯一且等于请求模型；init 报告模型等于请求模型；全部在 allowed 列表；provider 路由集合唯一（`api-request-route`）且在 allowed；stream/transcript 无 `model_fallback` 事件。缺失任意元数据、多模型、模型偏差、provider 偏差或 fallback 均 fail-closed。
 - 批量设计要求 `model` 属于 `allowed_models`，`allowed_providers` 非空；批处理再对整个批次执行跨 run 模型/路由一致性与 fallback 检查。若实验本身比较模型或供应路由，必须按显式分层分别运行不同批次，不得混入同一对照批次。
 - 预检 v2 使用完整实际模型 ID `deepseek-v4.1-flash`（当前 customEndpoint 路由），预检中 init/assistant/api 三层一致且无 fallback；历史 v1 的 `sonnet` 路由偏差记录保留在旧 `preflight/`，作为被修复缺陷的证据。
+- **启动前版本闸门**：先以隔离 env 调用 `cli --version`，只有解析出的版本在 `SUPPORTED_CLI_VERSIONS` 内才允许构造/启动 subject 进程；不支持版本直接拒绝，写入 `cli_version_precheck` 与 `isolation_errors=["cli_version_unsupported_before_launch"]`，不产生 stdout/transcript。运行后继续核对 init 版本与同一固定白名单。
 
 ### 3.4 归档产物
 
@@ -52,7 +54,7 @@
 - `input.bin`：输入字节原样；
 - `stdout.stream.jsonl`、`stderr.txt`：CLI 原始 stream/stderr；
 - `transcript.session.jsonl`：隔离 config 中的完整会话 transcript（恰好一个会话文件且非空可解析才通过）；
-- `meta.json`：`schema=neutral-isolated-run-v2`、`launched`、时间/耗时/退出码/超时、CLI 版本、模型约束与三层观察模型（requested/init/stream/transcript/api/providers/fallbacks）、启动前 `input_scan`（passed/hits/allowlist/forbidden/hard categories）、`init_event` 上下文元数据、tool_uses、session transcript 行数、hook events、`isolation_checks`、`isolation_errors`、`leak_scan`、workspace 随机名/中性输入名、环境变量名列表（值不含）、endpoint SHA-256（不含 URL/key）、命令 argv（prompt 占位）、模板/系统/输入 SHA-256、全部归档 artifact SHA-256/字节数。启动前拒绝的 meta 只含静态输入与扫描结果，`launched=false`、`exit_code=null`。
+- `meta.json`：`schema=neutral-isolated-run-v2`、`launched`、时间/耗时/退出码/超时、CLI 版本与 `cli_version_precheck`（--version 观察值/解析值/允许版本/是否通过）、模型约束与三层观察模型（requested/init/stream/transcript/api/providers/fallbacks）、启动前 `input_scan`（passed/hits/allowlist/forbidden/hard categories）、`init_event` 上下文元数据、tool_uses、session transcript 行数、hook events、`isolation_checks`、`isolation_errors`、`leak_scan`、workspace 随机名/中性输入名、环境变量名列表（值不含）、endpoint SHA-256（不含 URL/key）、命令 argv（prompt 占位）、模板/系统/输入 SHA-256、全部归档 artifact SHA-256/字节数。启动前拒绝的 meta 只含静态输入与扫描结果，`launched=false`、`exit_code=null`。
 
 批量输出根目录 `batch_manifest.json`：设计路径/SHA、模型与 allowed 约束、prompt/system 提示 SHA、repeats、seed、拉丁方策略/cycles/position_counts/position_balance_exact、arms（标签/输入路径/输入 SHA）、forbidden/allowed 语义 tokens、按顺序 runs（order/repeat/position/run_id/arm/input_sha/artifact_dir/launched/ok/errors/exit_code/observed_model/input_scan 摘要）、`batch_checks`、`batch_model_checks`、`batch_errors`、成功/总数。manifest 位于输出根、不在 subject 工作目录；它按设计包含 arm 映射与实验者路径。
 
@@ -60,8 +62,8 @@
 
 任一不满足即 `ok=false`（批量再有 `batch_checks`）：
 
-- 启动前扫描通过；工作目录位于 tmp root 且不在源仓库；init cwd/original_cwd 均等于中性工作目录；
-- 工具仅 `Read`、MCP 空、slash/terminal slash 空、skills 空、plugins 仅允许内置、agents 仅允许内置、additional_directories 空、apiKeySource 为 `ANTHROPIC_API_KEY`、CLI 版本受支持；
+- 启动前扫描通过且启动前 CLI 版本白名单通过；工作目录位于 tmp root 且不在源仓库；init cwd/original_cwd 均等于中性工作目录；
+- 工具仅 `Read`、MCP 空、slash/terminal slash 空、skills 空、plugins 仅允许内置、agents 仅允许内置、additional_directories 空、apiKeySource 为 `ANTHROPIC_API_KEY`、init CLI 版本与启动前预检同属受支持固定版本；
 - 所有 tool_use 名 `Read` 且解析后位于工作目录内（相对/绝对/`..`/symlink 最终解析均检查）；工作目录无额外文件；
 - 单一 init/result 事件；stdout/transcript 可解析；transcript 捕获且非空；无 hook 事件；
 - 模型/路由约束全部通过；无 fallback；
@@ -113,7 +115,7 @@ python3 -B tools/neutral_experiment_env/run_batch.py \
 - `neutral_runner.py`：v2 单次执行/启动前扫描/模型与上下文自检/归档；
 - `run_batch.py`：v2 设计校验、拉丁方位置平衡随机化、跨 run 模型/路由一致性、输入扫描汇总与 manifest；
 - `system_prompt.txt`：默认中性系统提示；
-- `test_neutral_env.py`：14 项离线假 CLI 单测；
+- `test_neutral_env.py`：16 项离线假 CLI 单测；
 - `preflight_v2/`：**v2 环境冒烟证据（不是科学实验）**：
   - `single/run/meta.json`：`ok=true`、`launched=true`；请求/init/stream/transcript/api 模型均为 `deepseek-v4.1-flash`，provider `customEndpoint`，无 fallback；所有上下文检查为真；input_scan passed，allowed_input_tokens `["neutral"]`；
   - `rejected/run/meta.json`：输入含 `leak_label_probe` 且 `--arm-label leak_label_probe`；`ok=false`、`launched=false`、命令退出 2；input_hits `["arm_label:leak_label_probe"]`；仅保存 `input.bin`/`prompt.txt`/`system_prompt.txt`/`meta.json`，无 stdout/transcript；
@@ -121,7 +123,7 @@ python3 -B tools/neutral_experiment_env/run_batch.py \
   - 原始 prompt/system/input/stdout/stderr/transcript/meta 与哈希均在 `preflight_v2/` 固定文件内，可复算。
 - `preflight/`：**v1 历史证据**（`8974016...` 代码产生）；保留用于追溯审计发现的请求模型 `sonnet`→实际 `deepseek-v4.1-flash` 偏差与旧自检缺口；不代表 v2 行为。
 
-离线测试（构造者本地已跑 14 项通过；独立审计仍须在固定仓库副本实际执行）：
+离线测试（构造者本地已跑 16 项通过；独立审计仍须在固定仓库副本实际执行）：
 
 ```bash
 python3 -B -m unittest discover -s tools/neutral_experiment_env -p 'test_*.py' -v
@@ -135,16 +137,16 @@ python3 -B -m unittest discover -s tools/neutral_experiment_env -p 'test_*.py' -
 4. **非 I2/非科学结论**：只保证本地会话/路径/上下文中性隔离与证据归档；不建立 I2 无前史窗口、不证明 E6b/无前史自主/科学演化能力。
 5. **提示与安慰剂语义**：环境能拒绝身份/路径/臂标签泄漏与模型路由偏差，但不能判断实验者提示是否含语义暗示，也不能证明两个 arm 输入的信息结构等价；这些必须由 N072 预注册与独立审查负责。
 6. **扫描精度**：启动前/运行后扫描为字节精确子串匹配（区分大小写）；名字很短的源文件/标签可能造成误报式拒绝（fail-closed）。无需把源文件名放入正文；允许的语义内容用显式 `allowed_input_tokens` 声明，不得用它绕过身份禁止词。
-7. **自检非独立审计**：代码、本地 14 项测试与预检均由构造者产生，可能仍有遗漏；必须经新的独立审计通过后才可用于 N072。
+7. **自检非独立审计**：代码、本地 16 项测试与预检均由构造者产生，可能仍有遗漏；必须经新的独立审计通过后才可用于 N072。
 8. **非科学结果**：`preflight_v2/` 仅为环境冒烟，不是结果消费/网络回流/科学发现证据；不得写入正式网络或 PROJECT_MAP。
 
 ## 7. 重新独立审计清单
 
-1. 锁定新完整 commit 与文件哈希；核对 `preflight_v2/` 各 meta/batch manifest 的 artifact SHA-256 与字节数；确认 `preflight/` 保持 v1 未改动。
-2. 在固定仓库副本实际运行 `python3 -B -m unittest discover -s tools/neutral_experiment_env -p 'test_*.py' -v`（14 项），记录输出；审阅测试是否真正覆盖 MAJOR-1/2、位置平衡、上下文负例与超时/路径/symlink。
+1. 锁定新完整 commit 与文件哈希；核对 `preflight_v2/` 各 meta/batch manifest 的 artifact SHA-256 与字节数（它们由 `eabf6f6...` 生成，旧记录保留；v2.1 仅新增版本启动前闸门）；确认 `preflight/` 保持 v1 未改动。
+2. 在固定仓库副本实际运行 `python3 -B -m unittest discover -s tools/neutral_experiment_env -p 'test_*.py' -v`（16 项），记录输出；审阅测试是否真正覆盖 MAJOR-1/2/3、位置平衡、上下文负例与超时/路径/symlink。
 3. 静态审查启动前扫描：是否在启动 CLI 前拒绝臂标签/源路径/文件名/stem/仓库路径/API key/forbidden；allowlist 是否与身份/禁止词分离且不能覆盖/关闭；源输入路径/文件名/stem 与输入字节是否确实纳入 subject-visible。
 4. 审查模型/路由 fail-closed：allowed 模型/provider 必填、请求必须 allowed、init/assistant/api/route/fallback 检查；批处理跨 run 一致性；确认 `allowed_models` 非空时仍拒绝 observed 偏差。
-5. 审查位置平衡：拉丁方算法、`repeats % n_arms` 强制、`position_counts` 正确性与 seed 可复现性。
+5. 审查位置平衡：拉丁方算法、`repeats % n_arms` 强制、`position_counts` 正确性与 seed 可复现性；审查启动前 CLI 版本拒绝路径是否确实在 subject `-p` 前返回（不启动主体）。
 6. 审查上下文自检：版本固定、内置 plugins/agents 白名单、slash/skills/MCP/tools/additional_dirs/cwd/apiKeySource/hook 事件；注意其可观察边界与文档限制是否诚实。
 7. 实际/独立复跑中性 probe（可选；若运行，建议 `--model deepseek-v4.1-flash --allowed-model deepseek-v4.1-flash --allowed-provider customEndpoint`），核对 init/assistant/route/transcript；可复跑启动前拒绝探针（含臂标签的输入）验证不启动 CLI。
 8. 检查文档是否仍过度声明（非 OS 沙箱、非 I2/E6b、非科学结果、非授权）并核对旧/新修订记录保留。
