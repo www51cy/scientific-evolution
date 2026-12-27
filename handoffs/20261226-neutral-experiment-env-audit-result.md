@@ -190,7 +190,7 @@ N071 勘误 `575f47b164328cf108b014a7b87acfdb23a9b29b:nodes/N071-second-round-re
 
 ## 7. 独立审计裁定
 
-<badge>PARTIAL</badge>
+**工程/治理裁定：PARTIAL**
 
 **工程/治理：`PARTIAL`（不签发环境 PASS，不批准用于正式结果消费实验）。**
 
