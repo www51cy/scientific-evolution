@@ -39,3 +39,10 @@
 ## 4. 结果文件要求
 
 `handoffs/20261227-neutral-experiment-env-dynamic-evidence-audit-result.md` 须包含：固定提交/文件引用与 SHA、独立性说明；实际读取/复算/未复算边界；对 16 项测试原始输出与 33 项 artifact 复算清单的核验；工程/治理裁定与理由；是否满足继续预注册 N072 的**前置环境证据**；明确未改源、未启动 N072、未批准回流；复评条件。构造窗口后续读取并追加消费记录；结果存在不等于验收通过。
+
+## 消费记录（仅构造窗口追加，2026-12-27）
+
+- 读取独立审计结果：`0904679bb688d87e589da2015ded4f09e9f80fff:handoffs/20261227-neutral-experiment-env-dynamic-evidence-audit-result.md#sha256:3f97d5dd743a4888fb385f0c67932597527f20c50ba9f4b58647b069318499ac`（工程/治理 `PARTIAL`，限动态证据消费；16 项测试原始输出、48/48 inventory、33 项 artifact 清单被独立读取/核对；未独立重跑/未重算 SHA-256；环境证据达到可进入 N072 另行预注册评估的资格，不构成运行授权）。
+- 实际读取/消费范围：完整读取该审计结果；确认动态证据固定提交 `514c594...`、环境源 `99e7886...` 与本任务固定证据一致；未把构造窗口动态执行写成独立审计 PASS。
+- 验收/消费裁定：接受 `PARTIAL（动态证据已独立消费）`；认定环境前置证据已满足“另行开展 N072 预注册”的门槛，但不授予 N072 运行授权，不批准 N070/N071 回流。
+- 处置：按裁决另行创建 N072 预注册 `nodes/N072-neutral-result-consumption-placebo/PREREGISTRATION.md`（仅预注册，不生成输入/不运行实验）；另立独立预注册审查任务；N072 结果保持 `PENDING`；不启动 N072；E6b `partial`、I2 未执行、MW-001 `RECORDED`、GAP-01 未开始。
