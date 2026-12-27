@@ -1,0 +1,26 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "allowed_models": [
+    "deepseek-v4.1-flash"
+  ],
+  "allowed_providers": [
+    "customEndpoint"
+  ],
+  "prompt_template_file": "batch_prompt_template.txt",
+  "system_prompt_file": "../system_prompt.txt",
+  "repeats": 2,
+  "seed": "preflight-v2-seed",
+  "allowed_input_tokens": [
+    "neutral"
+  ],
+  "arms": [
+    {
+      "label": "arm_alpha_probe",
+      "input": "batch_inputs/sample-aa11bb22.dat"
+    },
+    {
+      "label": "arm_beta_probe",
+      "input": "batch_inputs/sample-cc33dd44.dat"
+    }
+  ]
+}

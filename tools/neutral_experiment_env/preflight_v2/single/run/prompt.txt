@@ -1,0 +1,1 @@
+Read the file item-f04a32dbae860a97 in the current directory using that exact relative file name, then reply with exactly: OK

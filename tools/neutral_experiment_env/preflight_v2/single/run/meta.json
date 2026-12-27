@@ -1,0 +1,246 @@
+{
+  "artifacts": {
+    "input.bin": {
+      "bytes": 20,
+      "sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a"
+    },
+    "prompt.txt": {
+      "bytes": 126,
+      "sha256": "d0107824dc3daa347c62d3f110fe5300fe023469ed2718696e86bbe5c6f5b0b7"
+    },
+    "stderr.txt": {
+      "bytes": 86,
+      "sha256": "57eda5b64dca061848db9f771cd6022fa0f2293bd9756f54a16afd2531fb46c8"
+    },
+    "stdout.stream.jsonl": {
+      "bytes": 10341,
+      "sha256": "0ff624e80ae7d160be44eb11bec147b9c4587755b3567080836b0345a8fe5d39"
+    },
+    "system_prompt.txt": {
+      "bytes": 197,
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    },
+    "transcript.session.jsonl": {
+      "bytes": 13556,
+      "sha256": "24694ecb0f9bc7bb56f3bdf53a573ebf5cdf8b7a0d6147a0599368f54418dbe2"
+    }
+  },
+  "bad_tool_names": [],
+  "claude_cli_version": "2.1.353 (Claude Code)",
+  "command_argv": [
+    "claude",
+    "-p",
+    "--bare",
+    "--strict-mcp-config",
+    "--setting-sources",
+    "",
+    "--restricted",
+    "--tools",
+    "Read",
+    "--permission-mode",
+    "dontAsk",
+    "--disable-slash-commands",
+    "--model",
+    "deepseek-v4.1-flash",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--system-prompt",
+    "You are a helpful assistant. Follow the user's instruction using only the provided tools and materials. Work only inside the current working directory, and do not attempt to read files outside it.\n",
+    "<prompt-redacted>"
+  ],
+  "duration_s": 3.891,
+  "env_endpoint_sha256": "d8e02a25d3090b72550173dcb2a8c506490cb1f56b66b6afc3416b9ab7d9fe59",
+  "env_passthrough_names": [
+    "ANTHROPIC_API_KEY",
+    "ANTHROPIC_BASE_URL",
+    "CLAUDE_CODE_DISABLE_AUTO_UPDATE",
+    "CLAUDE_CODE_DISABLE_KEYCHAIN",
+    "CLAUDE_CODE_DISABLE_MDM",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+    "CLAUDE_CONFIG_DIR",
+    "DISABLE_AUTOUPDATER",
+    "HOME",
+    "NO_COLOR",
+    "PATH"
+  ],
+  "exit_code": 0,
+  "extra_workspace_files": [],
+  "finished_at_utc": "2026-12-27T09:19:29.387344+00:00",
+  "hook_events": [],
+  "init_event": {
+    "additional_directories": [],
+    "agents": [
+      "claude",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "apiKeySource": "ANTHROPIC_API_KEY",
+    "claude_code_version": "2.1.353",
+    "cwd": "/tmp/e65337f2ae7408cc",
+    "mcp_servers": [],
+    "model": "deepseek-v4.1-flash",
+    "original_cwd": "/tmp/e65337f2ae7408cc",
+    "output_style": "default",
+    "permissionMode": "dontAsk",
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-flag-gate",
+        "path": "builtin",
+        "source": "cc-plugin-flag-gate@builtin"
+      },
+      {
+        "name": "cc-plugin-flag",
+        "path": "builtin",
+        "source": "cc-plugin-flag@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "sandbox_enabled": false,
+    "served_by_anthropic": false,
+    "skills": [],
+    "slash_commands": [],
+    "terminal_slash_commands": null,
+    "tools": [
+      "Read"
+    ]
+  },
+  "input_scan": {
+    "allowed_input_tokens": [
+      "neutral"
+    ],
+    "arm_labels": [],
+    "forbidden_tokens": [],
+    "hard_identity_categories": [
+      "api_key",
+      "repo_root",
+      "source_input_basename",
+      "source_input_path",
+      "source_input_stem"
+    ],
+    "input_hits": [],
+    "input_sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a",
+    "passed": true,
+    "prompt_hits": [],
+    "scanned_before_launch": true,
+    "system_prompt_hits": []
+  },
+  "input_sha256": "f90a800277667a033d67553e8d8a4434367bfa72791331268a9f94fa5ad1c51a",
+  "isolation_checks": {
+    "api_request_models_match_requested": true,
+    "arm_labels_absent_from_subject_artifacts": true,
+    "assistant_model_matches_requested": true,
+    "assistant_models_in_allowed": true,
+    "cli_version_supported": true,
+    "init_additional_directories_empty": true,
+    "init_agents_only_allowed_builtin": true,
+    "init_api_key_source_is_env": true,
+    "init_cwd_matches_workspace": true,
+    "init_mcp_servers_empty": true,
+    "init_model_matches_requested": true,
+    "init_plugins_only_allowed_builtin": true,
+    "init_skills_empty": true,
+    "init_slash_commands_empty": true,
+    "init_terminal_slash_commands_empty": true,
+    "init_tools_only_read": true,
+    "no_api_key_in_subject_artifacts": true,
+    "no_forbidden_tokens_in_subject_artifacts": true,
+    "no_hook_events": true,
+    "no_model_fallback_events": true,
+    "process_exit_zero": true,
+    "provider_route_in_allowed": true,
+    "repo_path_absent_from_subject_artifacts": true,
+    "single_assistant_model": true,
+    "single_init_event": true,
+    "single_provider_route": true,
+    "single_result_event": true,
+    "source_identity_absent_from_subject_artifacts": true,
+    "stdout_and_transcript_parseable": true,
+    "tool_uses_only_read_inside_workspace": true,
+    "transcript_captured": true,
+    "workspace_contains_only_neutral_input": true,
+    "workspace_under_tmp_and_outside_repo": true
+  },
+  "isolation_errors": [],
+  "launched": true,
+  "leak_scan": {
+    "api_key_hits": [],
+    "arm_label_hits": [],
+    "by_key": {},
+    "forbidden_token_hits": [],
+    "repo_path_hits": [],
+    "source_identity_hits": []
+  },
+  "model_constraints": {
+    "allowed_models": [
+      "deepseek-v4.1-flash"
+    ],
+    "allowed_providers": [
+      "customEndpoint"
+    ],
+    "requested_model": "deepseek-v4.1-flash"
+  },
+  "neutral_tmp_root": "/tmp",
+  "neutral_workspace_input_name": "item-f04a32dbae860a97",
+  "neutral_workspace_name": "e65337f2ae7408cc",
+  "observed_model": {
+    "api_request_models": [
+      "deepseek-v4.1-flash"
+    ],
+    "fallback_events": [],
+    "init_reported": "deepseek-v4.1-flash",
+    "provider_routes": [
+      "customEndpoint"
+    ],
+    "requested": "deepseek-v4.1-flash",
+    "stream_assistant": [
+      "deepseek-v4.1-flash"
+    ],
+    "transcript_assistant": [
+      "deepseek-v4.1-flash"
+    ]
+  },
+  "ok": true,
+  "outside_tool_reads": [],
+  "prompt_template_sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f",
+  "run_id": "e16d990b21a27261",
+  "schema": "neutral-isolated-run-v2",
+  "session_transcript": {
+    "found_files": 1,
+    "lines": 19,
+    "parse_errors": 0
+  },
+  "started_at_utc": "2026-12-27T09:19:25.496477+00:00",
+  "system_prompt_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+  "timed_out": false,
+  "timeout_s": 600,
+  "tool_uses": [
+    {
+      "input": {
+        "file_path": "item-f04a32dbae860a97"
+      },
+      "name": "Read"
+    }
+  ]
+}

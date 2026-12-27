@@ -1,0 +1,81 @@
+{
+  "artifacts": {
+    "input.bin": {
+      "bytes": 57,
+      "sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b"
+    },
+    "prompt.txt": {
+      "bytes": 126,
+      "sha256": "b7e689473c9e4dbedc9489d287fab539891bf01ba031b938b6a6af8bc4cdcd14"
+    },
+    "system_prompt.txt": {
+      "bytes": 197,
+      "sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1"
+    }
+  },
+  "claude_cli_version": null,
+  "duration_s": 0.0,
+  "exit_code": null,
+  "finished_at_utc": "2026-12-27T09:19:29.473160+00:00",
+  "input_scan": {
+    "allowed_input_tokens": [],
+    "arm_labels": [
+      "leak_label_probe"
+    ],
+    "forbidden_tokens": [],
+    "hard_identity_categories": [
+      "api_key",
+      "arm_label",
+      "repo_root",
+      "source_input_basename",
+      "source_input_path",
+      "source_input_stem"
+    ],
+    "input_hits": [
+      "arm_label:leak_label_probe"
+    ],
+    "input_sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b",
+    "passed": false,
+    "prompt_hits": [],
+    "scanned_before_launch": true,
+    "system_prompt_hits": []
+  },
+  "input_sha256": "2f56da0b5748a52959906a12c123bf860bda8b392efa4602d2e09dee1d99180b",
+  "isolation_checks": {
+    "prelaunch_leak_scan_passed": false
+  },
+  "isolation_errors": [
+    "prelaunch_leak_scan_failed",
+    "input:arm_label:leak_label_probe"
+  ],
+  "launched": false,
+  "model_constraints": {
+    "allowed_models": [
+      "deepseek-v4.1-flash"
+    ],
+    "allowed_providers": [
+      "customEndpoint"
+    ],
+    "requested_model": "deepseek-v4.1-flash"
+  },
+  "neutral_tmp_root": "/tmp",
+  "neutral_workspace_input_name": "item-879e0850115efff7",
+  "neutral_workspace_name": null,
+  "observed_model": {
+    "api_request_models": [],
+    "fallback_events": [],
+    "init_reported": null,
+    "provider_routes": [],
+    "requested": "deepseek-v4.1-flash",
+    "stream_assistant": [],
+    "transcript_assistant": []
+  },
+  "ok": false,
+  "prompt_template_sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f",
+  "run_id": "546e2484bb06716e",
+  "schema": "neutral-isolated-run-v2",
+  "started_at_utc": "2026-12-27T09:19:29.472793+00:00",
+  "system_prompt_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+  "timed_out": false,
+  "timeout_s": 600
+}

@@ -1,0 +1,220 @@
+{
+  "allowed_input_tokens": [
+    "neutral"
+  ],
+  "allowed_models": [
+    "deepseek-v4.1-flash"
+  ],
+  "allowed_providers": [
+    "customEndpoint"
+  ],
+  "arms": [
+    {
+      "input_path": "/root/scientific-evolution/tools/neutral_experiment_env/preflight_v2/batch_inputs/sample-aa11bb22.dat",
+      "input_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+      "label": "arm_alpha_probe"
+    },
+    {
+      "input_path": "/root/scientific-evolution/tools/neutral_experiment_env/preflight_v2/batch_inputs/sample-cc33dd44.dat",
+      "input_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+      "label": "arm_beta_probe"
+    }
+  ],
+  "batch_checks": {
+    "all_input_scans_passed": true,
+    "all_runs_ok": true,
+    "model_and_provider_consistency": true,
+    "position_balance_exact": true
+  },
+  "batch_errors": [],
+  "batch_model_checks": {
+    "all_assistant_models_in_allowed": true,
+    "all_assistant_models_match_requested": true,
+    "all_launched": true,
+    "all_provider_routes_in_allowed": true,
+    "assistant_model_union": [
+      "deepseek-v4.1-flash"
+    ],
+    "fallback_event_count": 0,
+    "no_fallback_events_across_runs": true,
+    "ok": true,
+    "provider_route_union": [
+      "customEndpoint"
+    ],
+    "single_assistant_model_across_runs": true,
+    "single_provider_route_across_runs": true
+  },
+  "cycles": 1,
+  "design_path": "/root/scientific-evolution/tools/neutral_experiment_env/preflight_v2/batch_design.json",
+  "design_sha256": "5e40d9d496ffba622b9bd63eb5ce7a5899420f4d39733629d28a656d058870bf",
+  "finished_at_utc": "2026-12-27T09:19:43.563077+00:00",
+  "forbidden_tokens": [],
+  "model": "deepseek-v4.1-flash",
+  "ok": true,
+  "position_balance_exact": true,
+  "position_counts": {
+    "arm_alpha_probe": [
+      1,
+      1
+    ],
+    "arm_beta_probe": [
+      1,
+      1
+    ]
+  },
+  "prompt_template_sha256": "d1275473faaa2e7798aee59a4795f5740abc156fb634f9612e9fe7825565f54f",
+  "repeats": 2,
+  "runs": [
+    {
+      "arm": "arm_beta_probe",
+      "artifact_dir": "runs/0ea4a18c8275dbb4",
+      "exit_code": 0,
+      "input_scan": {
+        "input_hits": [],
+        "passed": true,
+        "prompt_hits": [],
+        "system_prompt_hits": []
+      },
+      "input_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+      "isolation_errors": [],
+      "launched": true,
+      "observed_model": {
+        "api_request_models": [
+          "deepseek-v4.1-flash"
+        ],
+        "fallback_events": [],
+        "init_reported": "deepseek-v4.1-flash",
+        "provider_routes": [
+          "customEndpoint"
+        ],
+        "requested": "deepseek-v4.1-flash",
+        "stream_assistant": [
+          "deepseek-v4.1-flash"
+        ],
+        "transcript_assistant": [
+          "deepseek-v4.1-flash"
+        ]
+      },
+      "ok": true,
+      "order_index": 0,
+      "position": 0,
+      "repeat": 0,
+      "run_id": "0ea4a18c8275dbb4"
+    },
+    {
+      "arm": "arm_alpha_probe",
+      "artifact_dir": "runs/a2264838cd3c492d",
+      "exit_code": 0,
+      "input_scan": {
+        "input_hits": [],
+        "passed": true,
+        "prompt_hits": [],
+        "system_prompt_hits": []
+      },
+      "input_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+      "isolation_errors": [],
+      "launched": true,
+      "observed_model": {
+        "api_request_models": [
+          "deepseek-v4.1-flash"
+        ],
+        "fallback_events": [],
+        "init_reported": "deepseek-v4.1-flash",
+        "provider_routes": [
+          "customEndpoint"
+        ],
+        "requested": "deepseek-v4.1-flash",
+        "stream_assistant": [
+          "deepseek-v4.1-flash"
+        ],
+        "transcript_assistant": [
+          "deepseek-v4.1-flash"
+        ]
+      },
+      "ok": true,
+      "order_index": 1,
+      "position": 1,
+      "repeat": 0,
+      "run_id": "a2264838cd3c492d"
+    },
+    {
+      "arm": "arm_alpha_probe",
+      "artifact_dir": "runs/7a2994c527c1dc84",
+      "exit_code": 0,
+      "input_scan": {
+        "input_hits": [],
+        "passed": true,
+        "prompt_hits": [],
+        "system_prompt_hits": []
+      },
+      "input_sha256": "f70ae8f416a5de0d1c183bec7b7a64f15e5c446660a8687c78e56f3569b5b403",
+      "isolation_errors": [],
+      "launched": true,
+      "observed_model": {
+        "api_request_models": [
+          "deepseek-v4.1-flash"
+        ],
+        "fallback_events": [],
+        "init_reported": "deepseek-v4.1-flash",
+        "provider_routes": [
+          "customEndpoint"
+        ],
+        "requested": "deepseek-v4.1-flash",
+        "stream_assistant": [
+          "deepseek-v4.1-flash"
+        ],
+        "transcript_assistant": [
+          "deepseek-v4.1-flash"
+        ]
+      },
+      "ok": true,
+      "order_index": 2,
+      "position": 0,
+      "repeat": 1,
+      "run_id": "7a2994c527c1dc84"
+    },
+    {
+      "arm": "arm_beta_probe",
+      "artifact_dir": "runs/f1922a901aa67fbb",
+      "exit_code": 0,
+      "input_scan": {
+        "input_hits": [],
+        "passed": true,
+        "prompt_hits": [],
+        "system_prompt_hits": []
+      },
+      "input_sha256": "763d96da2aee5df03bacdac06dd8ebbbdc68fb1faedab95797390fbb86abf5e4",
+      "isolation_errors": [],
+      "launched": true,
+      "observed_model": {
+        "api_request_models": [
+          "deepseek-v4.1-flash"
+        ],
+        "fallback_events": [],
+        "init_reported": "deepseek-v4.1-flash",
+        "provider_routes": [
+          "customEndpoint"
+        ],
+        "requested": "deepseek-v4.1-flash",
+        "stream_assistant": [
+          "deepseek-v4.1-flash"
+        ],
+        "transcript_assistant": [
+          "deepseek-v4.1-flash"
+        ]
+      },
+      "ok": true,
+      "order_index": 3,
+      "position": 1,
+      "repeat": 1,
+      "run_id": "f1922a901aa67fbb"
+    }
+  ],
+  "schedule_policy": "cycles of n_arms repeats; randomized Latin-square permutation per cycle; every arm appears once per block and equally often at each position",
+  "schema": "neutral-isolated-batch-v2",
+  "seed": "preflight-v2-seed",
+  "started_at_utc": "2026-12-27T09:19:29.596487+00:00",
+  "successful_runs": 4,
+  "system_prompt_sha256": "c89fc7837365e91a119be006e8a854128e93b81b311ced367094ad283499c1b1",
+  "total_runs": 4
+}
